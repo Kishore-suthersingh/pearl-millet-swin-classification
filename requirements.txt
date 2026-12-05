@@ -1,0 +1,17 @@
+# Core (already present in the target environment; pinned loosely for reproducibility)
+torch>=2.1
+torchvision>=0.16
+timm>=1.0.0
+segmentation-models-pytorch>=0.3
+numpy
+scipy
+scikit-learn
+scikit-image
+opencv-python
+pandas
+matplotlib
+albumentations>=1.4
+ptflops           # FLOPs counting for the attention-module comparison
+roboflow          # dataset download only
+tqdm
+pyyaml

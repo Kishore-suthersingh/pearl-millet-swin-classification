@@ -1,0 +1,22 @@
+{
+  "n_test": 567,
+  "distribution": {
+    "Healthy": 79,
+    "Mild": 460,
+    "Moderate": 28,
+    "Severe": 0
+  },
+  "percent": {
+    "Healthy": 13.9,
+    "Mild": 81.1,
+    "Moderate": 4.9,
+    "Severe": 0.0
+  },
+  "by_class": {
+    "Downy Mildew": 0.2957,
+    "Healthy": 0.1673,
+    "Rust": 0.4129
+  },
+  "separation_auc": 0.885,
+  "mannwhitney_p": 2.499094316731972e-43
+}

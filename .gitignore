@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+/data/
+/runs/
+*.pt
+*.pth
+.ipynb_checkpoints/
+.env
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
+kaggle/_upload_*/
+kaggle/out/
+powershell.cmd
+.venv/

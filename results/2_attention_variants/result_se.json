@@ -1,0 +1,53 @@
+{
+  "classification": {
+    "accuracy": 99.29453262786596,
+    "macro_precision": 99.11509610876699,
+    "macro_recall": 99.32837118159263,
+    "macro_f1": 99.21964555542169,
+    "per_class": {
+      "Downy Mildew": {
+        "precision": 98.73417721518987,
+        "recall": 98.73417721518987,
+        "f1": 98.73417721518987,
+        "support": 158
+      },
+      "Rust": {
+        "precision": 100.0,
+        "recall": 99.25093632958801,
+        "f1": 99.62406015037594,
+        "support": 267
+      },
+      "Healthy": {
+        "precision": 98.61111111111111,
+        "recall": 100.0,
+        "f1": 99.3006993006993,
+        "support": 142
+      }
+    },
+    "auc": {
+      "Downy Mildew": 0.9999071523629723,
+      "Rust": 1.0,
+      "Healthy": 1.0
+    },
+    "confusion_matrix": [
+      [
+        156,
+        0,
+        2
+      ],
+      [
+        2,
+        265,
+        0
+      ],
+      [
+        0,
+        0,
+        142
+      ]
+    ]
+  },
+  "n_test": 567,
+  "n_train": 4362,
+  "n_val": 557
+}

@@ -1,0 +1,48 @@
+{
+  "accuracy": 100.0,
+  "macro_precision": 100.0,
+  "macro_recall": 100.0,
+  "macro_f1": 100.0,
+  "per_class": {
+    "Downy Mildew": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 158
+    },
+    "Rust": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 267
+    },
+    "Healthy": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "support": 142
+    }
+  },
+  "auc": {
+    "Downy Mildew": 1.0,
+    "Rust": 1.0,
+    "Healthy": 1.0
+  },
+  "confusion_matrix": [
+    [
+      158,
+      0,
+      0
+    ],
+    [
+      0,
+      267,
+      0
+    ],
+    [
+      0,
+      0,
+      142
+    ]
+  ]
+}

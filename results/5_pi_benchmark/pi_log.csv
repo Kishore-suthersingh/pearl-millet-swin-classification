@@ -1,0 +1,709 @@
+session,idx,file,true,pred,pytorch_pred,confidence,p_downy,p_rust,p_healthy,decode_ms,preprocess_ms,inference_ms,end_to_end_ms,soc_temp_c,power_mw_mean,energy_mj
+1,0,downy/Copy-of-IMG20210827103809_jpg.rf.4c2156b3db6341ec1e13622a0d004b0f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.8,5.606,551.221,562.627,64.3,nan,nan
+1,1,downy/Copy-of-IMG20210827104504_jpg.rf.d455806e1d068b770e8de56b2881bd73.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.508,5.851,534.286,545.645,,nan,nan
+1,2,downy/IMG_20210827_104448_jpg.rf.243f2b8e310e53318864903049a75fdd.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,2e-05,5.531,5.547,529.014,540.092,,nan,nan
+1,3,downy/IMG_20210827_104611_jpg.rf.0bc42a51945fd356f8511d1d70c7768b.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99985,0.99985,9e-05,6e-05,5.608,5.646,527.513,538.767,,nan,nan
+1,4,downy/IMG_20210827_105024_jpg.rf.fdbc2f7d239eba1917475e44ecb8575c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9997,0.9997,2e-05,0.00028,6.38,5.826,532.755,544.962,,nan,nan
+1,5,downy/IMG_20210827_105029_jpg.rf.f038f3d29313d493d9a1c528bbdfa6ed.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99979,0.99979,2e-05,0.00019,5.825,5.512,544.058,555.395,,nan,nan
+1,6,downy/IMG_20210827_105134_jpg.rf.7fce8f7df017dbde95ed293797a64d5f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,9e-05,5e-05,5.876,5.491,531.483,542.851,,nan,nan
+1,7,downy/IMG_20210827_105223_jpg.rf.65a67150d3a05821e6a194fafb5e7b9e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.508,5.624,597.227,608.359,,nan,nan
+1,8,healthy/20210825_095922_jpg.rf.53997165069f20fe9ea2514345e59886.jpg,Healthy,Healthy,Healthy,0.9998,0.00011,9e-05,0.9998,6.012,6.23,582.366,594.607,,nan,nan
+1,9,healthy/20210825_095950_jpg.rf.19f359c760d96e39c1acf5284826f6e6.jpg,Healthy,Healthy,Healthy,0.9998,0.00014,6e-05,0.9998,6.188,5.5,563.602,575.289,,nan,nan
+1,10,healthy/20210825_100009_jpg.rf.d514fb1880578cf82850f00a481a1461.jpg,Healthy,Healthy,Healthy,0.99816,0.0018,4e-05,0.99816,5.921,5.524,541.122,552.567,,nan,nan
+1,11,healthy/20210827_111245_jpg.rf.f76d55e64a3091b42f5d8bb347eedb32.jpg,Healthy,Healthy,Healthy,0.99984,0.0001,6e-05,0.99984,5.448,5.69,531.944,543.081,,nan,nan
+1,12,healthy/20210827_111256_jpg.rf.d8799fe82bb007d9e278b66dd9304f7c.jpg,Healthy,Healthy,Healthy,0.99951,0.00035,0.00014,0.99951,6.012,5.719,532.908,544.64,,nan,nan
+1,13,healthy/20210827_111442_jpg.rf.1eb964e523ff9ddf5e6c0c03c30c0db5.jpg,Healthy,Healthy,Healthy,0.99985,8e-05,7e-05,0.99985,5.352,5.479,561.239,572.069,,nan,nan
+1,14,healthy/20210827_111443_jpg.rf.2a3555c2dfc21a53029ecf223967ddfe.jpg,Healthy,Healthy,Healthy,0.99983,0.00013,4e-05,0.99983,5.543,5.436,535.972,546.95,,nan,nan
+1,15,healthy/20210827_111811_jpg.rf.4ecc8ece266d23efa1b5e5d5c3f6a42b.jpg,Healthy,Healthy,Healthy,0.99983,8e-05,9e-05,0.99983,5.348,6.122,535.692,547.161,,nan,nan
+1,16,healthy/20210827_112012_jpg.rf.0cd1646bb43f0c66dc89fc80699f1bc8.jpg,Healthy,Healthy,Healthy,0.99942,0.00054,4e-05,0.99942,5.322,5.714,527.959,538.996,,nan,nan
+1,17,rust/20150428_101847_jpg.rf.a7ebb28e791c76d0ee01ad4747fac6bf.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.584,5.57,580.903,592.058,,nan,nan
+1,18,rust/20150429_093849_jpg.rf.68e9fc0cad7d7385002b4f95504adc99.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.476,5.577,559.323,570.376,,nan,nan
+1,19,rust/20150429_093955_jpg.rf.a48c2ac7c3ae0046498581bbc3319d30.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.276,5.879,556.481,567.636,,nan,nan
+1,20,rust/20201019_091956_jpg.rf.93c822e19c12d7f7789dd04c9879d834.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,6.195,5.627,554.525,566.346,,nan,nan
+1,21,rust/20201019_092348_jpg.rf.fce0f1839074051aada5135566d8f26c.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.836,5.85,526.992,538.678,,nan,nan
+1,22,rust/20201019_092543_jpg.rf.9c843233a6144bb84c6a09b2ba97160d.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.705,5.588,540.337,551.63,,nan,nan
+1,23,rust/20210708_093629_jpg.rf.d93b699bbdb444317153b663ef9bff58.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.836,5.92,532.458,544.215,,nan,nan
+1,24,rust/20210708_094302_jpg.rf.00ee105831a34773b60a048243d1ce19.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.557,5.46,540.564,552.581,,nan,nan
+1,25,rust/20210831_093814_jpg.rf.ba255f807b48b9f97845f3588bef1ed5.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,6.055,5.602,520.19,531.847,66.2,nan,nan
+1,26,rust/20210917_095114_jpg.rf.2a42bc4d5fad261dab5046dccf939be0.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.626,20.569,560.804,586.998,,nan,nan
+1,27,rust/20210917_095235_jpg.rf.680c37c4c828c86ca9070097b57634e6.jpg,Rust,Rust,Rust,0.99995,3e-05,0.99995,2e-05,6.022,5.644,532.11,543.776,,nan,nan
+1,28,rust/20210917_095450_jpg.rf.abb5dd3266c75df6ddedd96bdda5bd80.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.014,5.615,567.47,579.099,,nan,nan
+1,29,rust/20210917_095539_jpg.rf.4079c7ba34bc9fbc93341c68123bb908.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.82,5.542,532.999,544.361,,nan,nan
+1,30,rust/20210917_095635_jpg.rf.d5fe5e8444eec9ba96537a5cab72f449.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.923,7.952,527.747,541.622,,nan,nan
+1,31,rust/20210917_095856_jpg.rf.919aacc44e165bc114f3742c3d2ff53b.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.807,5.562,574.285,585.654,,nan,nan
+1,32,downy/20150410_093724-1-_jpg.rf.92b8845ffbd937822fef93de335e89d0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99943,0.99943,0.00054,3e-05,5.562,5.694,577.291,588.548,,nan,nan
+1,33,downy/20150410_093724-1-_jpg.rf.a12a33143c59422eb227c282428153ae.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99954,0.99954,0.00043,3e-05,6.165,5.596,525.426,537.187,,nan,nan
+1,34,downy/20150410_093724-1-_jpg.rf.cf75dc4614c279cdbb14bba46d7dd605.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99953,0.99953,0.00043,4e-05,5.733,5.449,529.037,540.219,,nan,nan
+1,35,downy/20150410_093735_jpg.rf.19cb234e9d1114ce8da8cc0269c994e2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.633,5.457,554.887,565.977,,nan,nan
+1,36,downy/20150410_093735_jpg.rf.c3e9ba6f4c53d1356244f220ced5a46d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99978,0.99978,0.00019,3e-05,5.651,5.54,532.751,543.942,,nan,nan
+1,37,downy/20150410_093735_jpg.rf.f252ef006cfff98f134c6320717ac777.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,6e-05,2e-05,5.695,5.745,559.912,571.352,,nan,nan
+1,38,downy/20210824_094557-0-_jpg.rf.1fb4ae0f8f448a75ceeea7f8f410be94.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,0.0001,2e-05,5.994,5.672,530.693,542.359,,nan,nan
+1,39,downy/20210824_094557-0-_jpg.rf.478de66fe6b260f3f9cdeeaf97d8c190.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,6e-05,3e-05,5.843,5.558,530.452,541.853,,nan,nan
+1,40,downy/20210824_094557-0-_jpg.rf.84d584f822b66b6c6bd846eb9278342c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,6e-05,2e-05,6.201,5.477,541.016,552.694,,nan,nan
+1,41,downy/20210824_094939_jpg.rf.12ac8a53f45732a42e1431352bd93f02.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,9e-05,5e-05,5.735,5.517,540.186,551.439,,nan,nan
+1,42,downy/20210824_094939_jpg.rf.a69213ec3f1f8ae0eb3dfc64dbeb3e6a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,9e-05,4e-05,5.732,6.794,523.374,535.9,,nan,nan
+1,43,downy/20210824_094939_jpg.rf.c94b47a55860b643bac6be855ddb9692.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,8e-05,4e-05,5.671,5.528,580.126,591.325,,nan,nan
+1,44,downy/20210824_095007_jpg.rf.60c34585c4c85a060434e95017632d94.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,2e-05,6e-05,5.021,5.824,577.227,588.071,,nan,nan
+1,45,downy/20210824_095007_jpg.rf.d797d62493274649cb41e28b71093159.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,2e-05,6e-05,5.237,5.6,536.643,547.48,,nan,nan
+1,46,downy/20210824_095007_jpg.rf.e71d1c50de5cc267b880463e5eda5267.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,2e-05,0.00012,5.368,5.501,573.741,584.61,,nan,nan
+1,47,downy/20210824_095054_jpg.rf.7303a51a7cf473923a826aef694ecf7c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,2e-05,5.121,5.545,538.549,549.215,,nan,nan
+1,48,downy/20210824_095054_jpg.rf.c26591f7e61b32a872d6efbd1976b359.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,7.714,5.81,535.52,549.044,,nan,nan
+1,49,downy/20210824_095054_jpg.rf.ffa186fab84220a2bbaf0748f7fd233a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,3e-05,5.585,5.425,573.779,584.788,,nan,nan
+1,50,downy/20210825_093358_jpg.rf.343b8745a44d4fa110e9f3fa2c513112.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.811,5.641,545.851,557.303,69.1,nan,nan
+1,51,downy/20210825_093358_jpg.rf.6d6d8ea17ac8ba773e2c21bf805f7e49.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99987,0.99987,0.00011,2e-05,5.881,5.689,543.611,555.181,,nan,nan
+1,52,downy/20210825_093358_jpg.rf.c3a6591b70f29769e5e97065cb983149.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,6e-05,2e-05,6.045,5.536,524.91,536.491,,nan,nan
+1,53,downy/20210827_091754_jpg.rf.0d7359d2335be9b55b9d57e1e34f9a6a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,9e-05,2e-05,6.334,5.464,563.777,575.575,,nan,nan
+1,54,downy/20210827_091754_jpg.rf.c3588b40d29d736cdc41eaae77a71fc8.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,9e-05,2e-05,6.16,5.416,534.761,546.336,,nan,nan
+1,55,downy/20210827_091754_jpg.rf.e86b6fbd6ede5b2668f12f3b10aafbee.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,8e-05,2e-05,6.331,5.554,569.574,581.459,,nan,nan
+1,56,downy/20210827_093724_jpg.rf.27913e9b47e895091ab455199b2d35c6.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.596,5.413,529.832,540.842,,nan,nan
+1,57,downy/20210827_093724_jpg.rf.2e7d336840d690c474c79e95de52369c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,3e-05,5.526,5.486,536.065,547.076,,nan,nan
+1,58,downy/20210827_093724_jpg.rf.e24d355248d029e229ab37260b6a209f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.607,5.655,535.459,546.721,,nan,nan
+1,59,downy/20210827_093803_jpg.rf.680b62f14ca79498f056f6cfe9104f89.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,5e-05,5e-05,5.867,5.598,537.983,549.447,,nan,nan
+1,60,downy/20210827_093803_jpg.rf.9efe8a9ef1fdb5ff79fb0064ef5773ff.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,5e-05,6.063,5.708,523.32,535.091,,nan,nan
+1,61,downy/20210827_093803_jpg.rf.fc1ae9bc84c94625038f291db53892dd.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,4e-05,4e-05,6.101,5.459,547.197,558.756,,nan,nan
+1,62,downy/20210827_100641_jpg.rf.193ad4cd027745866d2314d155550026.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99985,0.99985,0.00013,2e-05,5.733,5.392,572.647,583.772,,nan,nan
+1,63,downy/20210827_100641_jpg.rf.5cc6f990460d2d5e12ba71bf4da18ff2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,9e-05,2e-05,5.598,5.513,533.453,544.563,,nan,nan
+1,64,downy/20210827_100641_jpg.rf.f14da3d425df1e2ff4030458e80aae21.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,7e-05,2e-05,5.698,5.444,551.945,563.087,,nan,nan
+1,65,downy/20210827_101238_jpg.rf.0b4d3fdc9c8ffb5629a80ddb01b113b9.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.552,5.477,530.303,541.332,,nan,nan
+1,66,downy/20210827_101238_jpg.rf.5e4a8502d46c96a9387946755db096a2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,3e-05,5.738,5.487,542.03,553.255,,nan,nan
+1,67,downy/20210827_101238_jpg.rf.9d955fb9726ae1dfcfb3e62ecfd3a54b.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,2e-05,5.704,5.743,559.428,570.875,,nan,nan
+1,68,downy/20210827_102122_jpg.rf.3f7676a17c1d5d6de1a2261e4812559a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.521,5.603,534.539,545.663,,nan,nan
+1,69,downy/20210827_102122_jpg.rf.aba2f281f11585530d42eb3a3bc97808.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.563,5.626,526.711,537.9,,nan,nan
+1,70,downy/20210827_102122_jpg.rf.f5fc7ef041044cbaf296db6664c6497d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,6.1,5.423,532.43,543.953,,nan,nan
+1,71,downy/20210827_102152_jpg.rf.068a1de174471b927b0e8338caaf06cc.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99959,0.99959,0.00037,4e-05,5.751,5.528,638.102,649.38,,nan,nan
+1,72,downy/20210827_102152_jpg.rf.a74bfdd2112399842ce4031fb2bf112c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99945,0.99945,0.0005,5e-05,7.912,5.434,543.936,557.283,,nan,nan
+1,73,downy/20210827_102152_jpg.rf.c000d962ec6b0806b1004c47d5a24c0f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99912,0.99912,0.00083,5e-05,5.773,5.53,562.815,574.118,,nan,nan
+1,74,downy/20210827_103037_jpg.rf.11b79b378498c085c35720f263076480.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,2e-05,5e-05,5.447,5.384,527.365,538.196,,nan,nan
+1,75,downy/20210827_103037_jpg.rf.4235235fb822a788a37550b39dcf353e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,6.065,6.642,525.706,538.413,70.6,nan,nan
+1,76,downy/20210827_103037_jpg.rf.bc72694e2d6c75b172ea51778bb58a81.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,2e-05,4e-05,5.369,5.452,536.933,547.754,,nan,nan
+1,77,downy/20210827_103319_jpg.rf.5bc8bdc0e7b561cd18456d57e5357a60.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,3e-05,8e-05,5.253,5.475,523.145,533.873,,nan,nan
+1,78,downy/20210827_103319_jpg.rf.89317fe8fc8082abbfea9f53fe70c53d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,3e-05,7e-05,7.461,6.276,523.865,537.602,,nan,nan
+1,79,downy/20210827_103319_jpg.rf.b8cbf2f94b547e3205fce897ea94855f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,3e-05,6e-05,5.246,5.439,548.317,559.003,,nan,nan
+1,80,downy/20210827_104748_jpg.rf.406d334ab7cbd559b761f59b022bcbe0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99969,0.99969,0.00025,6e-05,6.144,5.725,564.407,576.276,,nan,nan
+1,81,downy/20210827_104748_jpg.rf.53a9fad60b26a983d25014b5501485f5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,7e-05,6e-05,5.875,5.485,533.667,545.026,,nan,nan
+1,82,downy/20210827_104748_jpg.rf.c817369f2690332454713f5900c80aa2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99983,0.99983,7e-05,0.0001,5.94,8.492,554.247,568.68,,nan,nan
+1,83,downy/20210831_095043_jpg.rf.1d38f30f11a423da10bfffbd5bd9fcc5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.689,5.876,529.602,541.166,,nan,nan
+1,84,downy/20210831_095043_jpg.rf.f3a41789ea1e7242c3e720fd2fae5b8f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.876,5.481,543.037,554.395,,nan,nan
+1,85,downy/20210831_095043_jpg.rf.f51e0b2289338aedfa404c7b279ca8fa.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.863,5.646,557.985,569.494,,nan,nan
+1,86,downy/Copy-of-20210827_102655_jpg.rf.158ceacd46b1e24edc6cf2b61fdf1087.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9982,0.9982,4e-05,0.00176,5.422,5.429,533.495,544.347,,nan,nan
+1,87,downy/Copy-of-20210827_102655_jpg.rf.3cc6d3e67faa7500fbe2372a14d1decc.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99723,0.99723,4e-05,0.00273,5.556,5.498,528.512,539.566,,nan,nan
+1,88,downy/Copy-of-20210827_102655_jpg.rf.c33e5480ef1ff6b33d8b71f3c1dac987.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99923,0.99923,3e-05,0.00075,5.345,5.49,532.653,543.488,,nan,nan
+1,89,downy/Copy-of-IMG_20210827_104334_jpg.rf.56ad80940ed7499c91395095bdddad87.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.491,5.732,522.328,533.551,,nan,nan
+1,90,downy/Copy-of-IMG_20210827_104334_jpg.rf.928735e1a76d4fd012312b7d253267a6.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.47,5.527,568.276,579.272,,nan,nan
+1,91,downy/Copy-of-IMG_20210827_104334_jpg.rf.f099b991ac1d086d843e93e228104f65.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.766,5.522,556.325,567.612,,nan,nan
+1,92,downy/Copy-of-IMG_20210827_104421_jpg.rf.38a4df01042d41d343bf6458dcfa8332.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.623,5.504,550.688,561.815,,nan,nan
+1,93,downy/Copy-of-IMG_20210827_104421_jpg.rf.7799ca839cd17be3df06defe708ab7d8.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.66,5.685,525.31,536.655,,nan,nan
+1,94,downy/Copy-of-IMG_20210827_104421_jpg.rf.e05d4f057e7450992b5bdc8e40854791.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.617,5.817,530.426,541.861,,nan,nan
+1,95,downy/Copy-of-IMG_20210827_104807_jpg.rf.cf0e89f7dc7e47ff5835f8960c06c73a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.548,5.529,541.636,552.712,,nan,nan
+1,96,downy/Copy-of-IMG_20210827_104807_jpg.rf.d1229a0c63040a5a34b3cd7bdb255082.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,4e-05,2e-05,5.447,5.528,539.444,550.418,,nan,nan
+1,97,downy/Copy-of-IMG_20210827_104807_jpg.rf.e45858d8c18143e34b59d7664e196567.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.521,5.579,557.196,568.296,,nan,nan
+1,98,downy/Copy-of-IMG_20210827_105041-2-_jpg.rf.0e000aab8cfad0cd7c0545c05555cdff.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.414,7.926,523.128,536.468,,nan,nan
+1,99,downy/Copy-of-IMG_20210827_105041-2-_jpg.rf.77254d917b0c01000fdaac7a6d6e1636.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.428,5.579,568.078,579.085,,nan,nan
+1,100,downy/Copy-of-IMG_20210827_105041-2-_jpg.rf.e10428e6bead35b867dcc997e375e7ba.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.511,5.542,561.289,572.342,71.6,nan,nan
+1,101,downy/Copy-of-IMG_20210827_105155_jpg.rf.2b35358d40513e0da3df4ec40198bdea.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.121,5.636,536.07,546.828,,nan,nan
+1,102,downy/Copy-of-IMG_20210827_105155_jpg.rf.2bcfec78e7d607bedd831f6892e0eac7.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.412,5.469,528.64,539.521,,nan,nan
+1,103,downy/Copy-of-IMG_20210827_105155_jpg.rf.716cbcf91e94e9eb8e4306ab25cdf93c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.16,5.48,573.793,584.432,,nan,nan
+1,104,downy/Copy-of-IMG_20210827_105157-2-_jpg.rf.532946c2f30a9ff334d916e7c1e9eca5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.371,5.57,528.817,539.758,,nan,nan
+1,105,downy/Copy-of-IMG_20210827_105157-2-_jpg.rf.7f5c7ed5b15a3a10e5caba33a90945d4.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,3e-05,5.2,5.581,541.689,552.47,,nan,nan
+1,106,downy/Copy-of-IMG_20210827_105157-2-_jpg.rf.897b975851be6cd394697ffe74ca6f48.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,3e-05,5.349,5.906,531.932,543.187,,nan,nan
+1,107,downy/IMG20210827102835-2-_jpg.rf.088aee477bcb8d0aede422145dbd42c0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.88599,0.88599,0.00015,0.11386,5.421,5.794,534.467,545.682,,nan,nan
+1,108,downy/IMG20210827102835-2-_jpg.rf.5057a5ff391e94397b99e76d73c2696f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.85789,0.85789,0.00014,0.14197,5.742,5.501,568.489,579.731,,nan,nan
+1,109,downy/IMG20210827102835-2-_jpg.rf.805a5ca43f861d6d2232c5f79c91e8e3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.91176,0.91176,0.00014,0.0881,5.477,5.483,558.846,569.806,,nan,nan
+1,110,downy/IMG20210827104047_jpg.rf.4e69947d9bf107dc8125149051e48b50.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.471,5.444,529.423,540.338,,nan,nan
+1,111,downy/IMG20210827104047_jpg.rf.9e44778c416fcc9df6036fe748961e02.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.44,6.053,525.844,537.337,,nan,nan
+1,112,downy/IMG20210827104047_jpg.rf.e0224ac5de32a393da82eae32f68f694.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.682,5.522,536.341,547.545,,nan,nan
+1,113,downy/IMG20210827104518_jpg.rf.36238c044ba1ed39536db2c35f0d7492.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.718,5.585,530.863,542.166,,nan,nan
+1,114,downy/IMG20210827104518_jpg.rf.55aa46124c943cd8e492997fb5852fde.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.752,5.578,523.216,534.546,,nan,nan
+1,115,downy/IMG20210827104518_jpg.rf.9a7807a7b05665e72e7d13555cc57d97.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.76,5.488,545.068,556.317,,nan,nan
+1,116,downy/IMG20210827104740_jpg.rf.408b967e3a627b981b74779d22ccf251.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,2e-05,5e-05,5.591,5.53,525.321,536.443,,nan,nan
+1,117,downy/IMG20210827104740_jpg.rf.76d9dfb74596fdc2a4b2dc72e6f12489.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,6e-05,5.419,5.555,559.599,570.573,,nan,nan
+1,118,downy/IMG20210827104740_jpg.rf.c23de0f7cd2edffb4a1ee59ff2a0e489.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,5e-05,5.382,5.454,555.57,566.406,,nan,nan
+1,119,downy/IMG20210827104745_jpg.rf.0381276ebcf8b6ee2a380ae80cbaa94e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,5e-05,5.534,5.416,531.766,542.717,,nan,nan
+1,120,downy/IMG20210827104745_jpg.rf.acd4d98559b25b036a79c0a5ab494dda.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,4e-05,4e-05,5.801,6.381,537.587,549.769,,nan,nan
+1,121,downy/IMG20210827104745_jpg.rf.ba11620ed1ccb0ed8319dc909d3f98f3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,5e-05,5e-05,5.488,5.907,557.642,569.037,,nan,nan
+1,122,downy/IMG20210827105258_jpg.rf.086dc05e1a9a0781bcb75cd5c961f9e0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,2e-05,5.906,5.62,525.333,536.86,,nan,nan
+1,123,downy/IMG20210827105258_jpg.rf.126ccac21a3feee4c79c2c53f04152bb.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,5e-05,3e-05,5.791,5.423,527.61,538.823,,nan,nan
+1,124,downy/IMG20210827105258_jpg.rf.47364f771e4b8a490695eedaccfebe87.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.734,5.681,542.086,553.502,,nan,nan
+1,125,downy/IMG20210827105434_jpg.rf.3e2637b134119ce63a1fab5b90f957cd.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,2e-05,5.47,5.51,527.738,538.717,71.6,nan,nan
+1,126,downy/IMG20210827105434_jpg.rf.aea8a7d574f297f3c5ffef6e8cc7fdc9.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,5e-05,2e-05,5.545,5.471,556.538,567.553,,nan,nan
+1,127,downy/IMG20210827105434_jpg.rf.c027fbe7e2e9618ce04c4912c5cb3e7e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,8e-05,3e-05,5.584,5.522,557.749,568.856,,nan,nan
+1,128,downy/IMG20210827110315_jpg.rf.379bd25e13746035e606b98bbb6925e5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,2e-05,5.888,5.48,531.864,543.232,,nan,nan
+1,129,downy/IMG20210827110315_jpg.rf.7ff9be6b8f58b3a5f2861bfc2847b87e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,3e-05,6.128,5.411,522.947,534.485,,nan,nan
+1,130,downy/IMG20210827110315_jpg.rf.c69ad29b46c7c994b836575693b703a7.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,5e-05,3e-05,6.133,5.424,543.289,554.846,,nan,nan
+1,131,downy/IMG_20210827_100333_jpg.rf.0c08bf5aaa6e3ebf0706b81e0146fa08.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,7e-05,6e-05,5.678,5.681,554.175,565.534,,nan,nan
+1,132,downy/IMG_20210827_100333_jpg.rf.1fc80518b4a6158917e703c559e6c74a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99976,0.99976,0.00013,0.0001,5.467,5.554,540.53,551.552,,nan,nan
+1,133,downy/IMG_20210827_100333_jpg.rf.7bfcc597a2806d4ed7c94e7f10cdd8ed.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99981,0.99981,0.00014,6e-05,5.456,5.464,528.658,539.577,,nan,nan
+1,134,downy/IMG_20210827_100613_jpg.rf.1dd59a3bfe25eea48f8e8786aafb306b.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9994,0.9994,0.00057,3e-05,5.7,5.493,545.71,556.903,,nan,nan
+1,135,downy/IMG_20210827_100613_jpg.rf.310a2d7c6be29b17ea6de6b4eaface78.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,0.00011,3e-05,5.776,5.643,556.232,567.651,,nan,nan
+1,136,downy/IMG_20210827_100613_jpg.rf.9c1076f39b3d36c2ea4016350fb23d42.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99977,0.99977,0.00021,3e-05,5.697,5.709,535.389,546.794,,nan,nan
+1,137,downy/IMG_20210827_101223_jpg.rf.a08b2ffb4f90ce7d7e32b10559e3a59a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,4e-05,5.501,5.421,555.337,566.259,,nan,nan
+1,138,downy/IMG_20210827_101223_jpg.rf.a5cd08b9e2b2d3dac1fec9a3ebfbfa18.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.653,5.616,532.182,543.451,,nan,nan
+1,139,downy/IMG_20210827_101223_jpg.rf.dd22c5a41af258b27c8f9cdad2fc35d3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,4e-05,4e-05,5.73,5.574,565.73,577.034,,nan,nan
+1,140,downy/IMG_20210827_101510_jpg.rf.778da9a5cac5208417ab0a490a5a784e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,3e-05,5.454,5.489,576.861,587.805,,nan,nan
+1,141,downy/IMG_20210827_101510_jpg.rf.becfb6ccfa7c35f26a05488c9e7fa208.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,5e-05,3e-05,5.45,5.587,538.34,549.377,,nan,nan
+1,142,downy/IMG_20210827_101510_jpg.rf.c21f4fe5dcbc6eb6b284a0b3bc71aa74.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,7e-05,3e-05,5.624,5.525,533.874,545.023,,nan,nan
+1,143,downy/IMG_20210827_101548_jpg.rf.57640e01dbdc99cd01be8fda4b0f982d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,1e-05,5.661,5.423,538.96,550.044,,nan,nan
+1,144,downy/IMG_20210827_101548_jpg.rf.5ddcaf8ea83465e226d375ea7aacb330.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.768,5.659,582.699,594.127,,nan,nan
+1,145,downy/IMG_20210827_101548_jpg.rf.c66287eaa7199ed4a079b9e4e7669043.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.74,5.514,528.475,539.729,,nan,nan
+1,146,downy/IMG_20210827_102158_jpg.rf.3701353fdb65e71ffda64470c86cc95e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99859,0.99859,0.00138,3e-05,5.456,6.496,561.425,573.378,,nan,nan
+1,147,downy/IMG_20210827_102158_jpg.rf.9921224e54e3e608ce2e59df3188f1ee.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99803,0.99803,0.00194,3e-05,5.346,5.601,525.352,536.299,,nan,nan
+1,148,downy/IMG_20210827_102158_jpg.rf.a7df1092e917482f6b85a744d0ce6e66.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99334,0.99334,0.00662,4e-05,5.545,5.447,531.12,542.112,,nan,nan
+1,149,downy/IMG_20210827_102349_jpg.rf.0a18726792318976f3e054aab96d1ae3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,5e-05,5.311,5.541,525.944,536.795,,nan,nan
+1,150,downy/IMG_20210827_102349_jpg.rf.19173c8d4f55071f4cd555d6b4ba43ad.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.385,5.629,526.772,537.786,73.5,nan,nan
+1,151,downy/IMG_20210827_102349_jpg.rf.2514f6a381c477c3dfe0d5af277bab2c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,3e-05,6e-05,5.225,5.448,532.642,543.315,,nan,nan
+1,152,downy/IMG_20210827_102955_jpg.rf.46f3a669e41a1065b6d2b4139d6a4efe.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99966,0.99966,0.00032,2e-05,5.639,5.451,614.444,625.535,,nan,nan
+1,153,downy/IMG_20210827_102955_jpg.rf.8822c07031036e0aea1bdd0ce0114a52.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,7e-05,3e-05,5.946,6.253,574.412,586.612,,nan,nan
+1,154,downy/IMG_20210827_102955_jpg.rf.e83aceb7cccd877365f8513514d0594a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99974,0.99974,0.00024,2e-05,5.605,5.612,540.168,551.385,,nan,nan
+1,155,downy/IMG_20210827_103303_jpg.rf.0059447b415fd1aab2c9b28d370b69dc.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,3e-05,6e-05,5.395,6.295,582.005,593.694,,nan,nan
+1,156,downy/IMG_20210827_103303_jpg.rf.d7045941ff8785308c4545bac6f772be.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,4e-05,5e-05,5.565,5.525,531.931,543.021,,nan,nan
+1,157,downy/IMG_20210827_103303_jpg.rf.fb0475e53aa4786041afd21fa36b64e1.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,4e-05,5e-05,5.463,5.691,580.728,591.882,,nan,nan
+1,158,downy/IMG_20210827_103450-2-_jpg.rf.78d6c3ca5a32944338358fefce961a13.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,4e-05,5.89,5.441,540.182,551.513,,nan,nan
+1,159,downy/IMG_20210827_103450-2-_jpg.rf.aae02cb33cc949cc6cffb2cd6dfc81e7.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.968,5.652,541.221,552.842,,nan,nan
+1,160,downy/IMG_20210827_103450-2-_jpg.rf.d1d57a306f79b336b749e6d14c6612b3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.807,5.48,536.185,547.471,,nan,nan
+1,161,downy/IMG_20210827_103453_jpg.rf.18688ecd7ac84095675f9882b648b4c8.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,4e-05,7e-05,5.85,5.441,529.013,540.303,,nan,nan
+1,162,downy/IMG_20210827_103453_jpg.rf.66df75d9cbdb9cd973a1f763b8d333db.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,3e-05,7e-05,5.905,5.399,573.596,584.9,,nan,nan
+1,163,downy/IMG_20210827_103453_jpg.rf.8799b54395f3f3b0094bdc1031b0b5e0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99983,0.99983,3e-05,0.00014,5.652,6.022,572.525,584.2,,nan,nan
+1,164,downy/IMG_20210827_105823_jpg.rf.4f16e3c6c80089f27f4adf135707afb6.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,4e-05,2e-05,5.665,5.549,536.215,547.429,,nan,nan
+1,165,downy/IMG_20210827_105823_jpg.rf.931fd3353f80349131d8f71fc535adfb.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.544,6.985,535.97,548.499,,nan,nan
+1,166,downy/IMG_20210827_105823_jpg.rf.df5a09be989dc8c66da4c44505e0e7c5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.745,6.282,532.309,544.336,,nan,nan
+1,167,downy/Repeated-1-_jpeg.rf.0ae7f6925488c89cfdc6e00ce5ab99c9.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,8e-05,3e-05,5.529,5.502,534.506,545.537,,nan,nan
+1,168,downy/Repeated-1-_jpeg.rf.59a24cd10e5528c071b20dc9aaa7126f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,8e-05,3e-05,5.631,5.537,676.319,687.487,,nan,nan
+1,169,downy/Repeated-1-_jpeg.rf.d75d4c1d332e4119ba1ba1d214a31521.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,0.00011,3e-05,5.425,5.447,564.232,575.103,,nan,nan
+1,170,downy/Repeated-19-_jpeg.rf.31079231344e30f66a9fcbba7445f55d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.803,5.649,530.874,542.326,,nan,nan
+1,171,downy/Repeated-19-_jpeg.rf.59fe40e2f5ec8ddad3859712c6cf922f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.671,5.453,573.38,584.505,,nan,nan
+1,172,downy/Repeated-19-_jpeg.rf.d49b21a62a8f7b8e311723d5dd393f7c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,3e-05,5.854,5.435,571.593,582.882,,nan,nan
+1,173,downy/WhatsApp-Image-2021-08-19-at-11-24-53-AM_jpeg.rf.4e84d6b8479687097d94549e48ecb3b3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,3e-05,5.202,5.526,535.996,546.724,,nan,nan
+1,174,downy/WhatsApp-Image-2021-08-19-at-11-24-53-AM_jpeg.rf.ad5d52d6cd337a2851ab52196ed55cf3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,3e-05,5.322,6.214,566.739,578.274,,nan,nan
+1,175,downy/WhatsApp-Image-2021-08-19-at-11-24-53-AM_jpeg.rf.afc0ed1b361ff993864ac5db62db54b1.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.217,5.453,539.528,550.198,74.0,nan,nan
+1,176,downy/WhatsApp-Image-2021-08-24-at-9-54-19-AM_jpeg.rf.3dd19980286d4a8fc5464adf5ccd28f7.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,6e-05,6e-05,5.952,5.539,547.245,558.735,,nan,nan
+1,177,downy/WhatsApp-Image-2021-08-24-at-9-54-19-AM_jpeg.rf.4f20d26c613f33921b922c5b90ffc769.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,4e-05,5e-05,5.458,5.709,529.515,540.682,,nan,nan
+1,178,downy/WhatsApp-Image-2021-08-24-at-9-54-19-AM_jpeg.rf.cceee374bb6eee63344229d80f29d6e0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.774,5.821,533.24,544.835,,nan,nan
+1,179,downy/WhatsApp-Image-2021-08-24-at-9-54-23-AM_jpeg.rf.196294e7abd4b7ba17455f165c0bdf2f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9964,0.9964,0.00239,0.00121,5.453,5.455,612.519,623.428,,nan,nan
+1,180,downy/WhatsApp-Image-2021-08-24-at-9-54-23-AM_jpeg.rf.20b1d3ff025ca5bfcfb68a9e1c4394a9.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99833,0.99833,0.00116,0.00051,5.72,5.509,572.277,583.506,,nan,nan
+1,181,downy/WhatsApp-Image-2021-08-24-at-9-54-23-AM_jpeg.rf.36bf063a8e8a34d498b032b70d0615f6.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9659,0.9659,0.03292,0.00118,5.643,5.469,569.475,580.588,,nan,nan
+1,182,healthy/20210825_0956171_jpg.rf.05b2649b6e722f7b6fac4fa90b427514.jpg,Healthy,Healthy,Healthy,0.99981,0.00014,5e-05,0.99981,5.866,5.547,552.047,563.46,,nan,nan
+1,183,healthy/20210825_0956171_jpg.rf.34b391b68bec717dda87bb634a4d94b1.jpg,Healthy,Healthy,Healthy,0.9998,0.00015,6e-05,0.9998,5.426,5.748,545.688,556.862,,nan,nan
+1,184,healthy/20210825_0956171_jpg.rf.b5d820fbf6c90eea6f98c76784f0f355.jpg,Healthy,Healthy,Healthy,0.9998,0.00014,6e-05,0.9998,5.639,5.743,535.91,547.293,,nan,nan
+1,185,healthy/20210825_095630_jpg.rf.137c2d93a92902aa02b3d5c467065803.jpg,Healthy,Healthy,Healthy,0.9998,0.00015,5e-05,0.9998,5.25,5.875,536.535,547.66,,nan,nan
+1,186,healthy/20210825_095630_jpg.rf.3c63bf68a61c1c7518d532d986ef8418.jpg,Healthy,Healthy,Healthy,0.99978,0.00018,4e-05,0.99978,5.292,5.714,532.062,543.067,,nan,nan
+1,187,healthy/20210825_095630_jpg.rf.408f7611a91d43992d7fa53c4032c8f8.jpg,Healthy,Healthy,Healthy,0.99979,0.00015,6e-05,0.99979,5.214,5.444,546.58,557.239,,nan,nan
+1,188,healthy/20210825_095652_jpg.rf.4bb4af167b6eeee17ff862825d0b5c7a.jpg,Healthy,Healthy,Healthy,0.99962,0.00035,3e-05,0.99962,5.381,5.541,523.404,534.327,,nan,nan
+1,189,healthy/20210825_095652_jpg.rf.754c0cacf8dde92696db0c5138872885.jpg,Healthy,Healthy,Healthy,0.99972,0.00022,6e-05,0.99972,5.216,5.569,563.928,574.713,,nan,nan
+1,190,healthy/20210825_095652_jpg.rf.846c2e15cd1b32c7461decd78ece1eb4.jpg,Healthy,Healthy,Healthy,0.99972,0.00025,3e-05,0.99972,5.221,5.427,567.699,578.347,,nan,nan
+1,191,healthy/20210825_0957191_jpg.rf.149a197ab8036c428a07db505e89ab0f.jpg,Healthy,Healthy,Healthy,0.99986,9e-05,6e-05,0.99986,5.469,5.507,532.414,543.39,,nan,nan
+1,192,healthy/20210825_0957191_jpg.rf.8a94dfec5ad354e3a403add9545c4b34.jpg,Healthy,Healthy,Healthy,0.99982,0.00015,3e-05,0.99982,5.498,5.594,559.164,570.256,,nan,nan
+1,193,healthy/20210825_0957191_jpg.rf.f03288b40f2866a36daf571a67ab652e.jpg,Healthy,Healthy,Healthy,0.99986,9e-05,5e-05,0.99986,5.373,5.581,524.313,535.266,,nan,nan
+1,194,healthy/20210825_0957251_jpg.rf.000525f664ce2cae0ef7f649e8b945fb.jpg,Healthy,Healthy,Healthy,0.99983,0.00012,6e-05,0.99983,5.544,5.591,527.381,538.516,,nan,nan
+1,195,healthy/20210825_0957251_jpg.rf.84808bc6d60602e32c44c7faa91e7d92.jpg,Healthy,Healthy,Healthy,0.99984,0.00013,4e-05,0.99984,5.366,5.438,526.195,536.998,,nan,nan
+1,196,healthy/20210825_0957251_jpg.rf.f388627446ae9d3b55d09cbc656167f1.jpg,Healthy,Healthy,Healthy,0.99985,0.00011,5e-05,0.99985,6.415,5.819,525.002,537.237,,nan,nan
+1,197,healthy/20210825_0958081_jpg.rf.0c9bc91be26430b55c49c54aee66c943.jpg,Healthy,Healthy,Healthy,0.99983,9e-05,8e-05,0.99983,6.403,5.532,538.14,550.075,,nan,nan
+1,198,healthy/20210825_0958081_jpg.rf.50464f35f5eaa3e547323d438a03acb9.jpg,Healthy,Healthy,Healthy,0.99983,0.0001,7e-05,0.99983,5.459,5.652,565.36,576.47,,nan,nan
+1,199,healthy/20210825_0958081_jpg.rf.b3f2b5dfc13fde034fb559b394da9f63.jpg,Healthy,Healthy,Healthy,0.99985,0.00011,4e-05,0.99985,5.285,5.61,571.063,581.958,,nan,nan
+1,200,healthy/20210825_0958191_jpg.rf.7dd33c0b36344097730df6cea6e20da4.jpg,Healthy,Healthy,Healthy,0.99962,0.00035,3e-05,0.99962,5.556,6.56,532.617,544.733,75.0,nan,nan
+1,201,healthy/20210825_0958191_jpg.rf.86f4b9e5b67474f3451437903e9bea24.jpg,Healthy,Healthy,Healthy,0.99969,0.00028,3e-05,0.99969,5.232,8.96,529.87,544.062,,nan,nan
+1,202,healthy/20210825_0958191_jpg.rf.b764d839d1664daeea12b4be4d116dc7.jpg,Healthy,Healthy,Healthy,0.99956,0.00041,3e-05,0.99956,5.553,5.473,531.683,542.709,,nan,nan
+1,203,healthy/20210825_0958221_jpg.rf.227ba711e20e7962167bf892fafa983d.jpg,Healthy,Healthy,Healthy,0.99984,0.00011,5e-05,0.99984,5.404,5.71,539.598,550.713,,nan,nan
+1,204,healthy/20210825_0958221_jpg.rf.52073267fc45f37bcfdf4a13f03ec9d8.jpg,Healthy,Healthy,Healthy,0.99984,0.00012,4e-05,0.99984,5.449,5.671,526.395,537.515,,nan,nan
+1,205,healthy/20210825_0958221_jpg.rf.a1a7e341a84fe0af25b986b485e0af26.jpg,Healthy,Healthy,Healthy,0.99982,0.00012,6e-05,0.99982,5.516,5.513,553.496,564.525,,nan,nan
+1,206,healthy/20210825_095850_jpg.rf.7482032a3d261cfa903f65befa82bbf3.jpg,Healthy,Healthy,Healthy,0.99976,0.0002,4e-05,0.99976,5.465,5.486,529.438,540.388,,nan,nan
+1,207,healthy/20210825_095850_jpg.rf.bb2daaad127ff90554d1cde38ed76391.jpg,Healthy,Healthy,Healthy,0.99979,0.00017,4e-05,0.99979,5.427,5.469,566.764,577.66,,nan,nan
+1,208,healthy/20210825_095850_jpg.rf.d99ac1354e5147d77195bf16c71a5019.jpg,Healthy,Healthy,Healthy,0.99981,0.00016,3e-05,0.99981,5.358,5.86,580.72,591.938,,nan,nan
+1,209,healthy/20210825_0959201_jpg.rf.417cc14567ff351c500c90e6480f3f25.jpg,Healthy,Healthy,Healthy,0.99979,0.00013,7e-05,0.99979,5.976,5.537,524.08,535.593,,nan,nan
+1,210,healthy/20210825_0959201_jpg.rf.a47737c132f017faa9fd64a532c157ed.jpg,Healthy,Healthy,Healthy,0.9998,0.00011,9e-05,0.9998,6.235,5.47,567.476,579.181,,nan,nan
+1,211,healthy/20210825_0959201_jpg.rf.fe6d2d9a8861dfa82575646c2e4da9a7.jpg,Healthy,Healthy,Healthy,0.99984,0.0001,7e-05,0.99984,5.872,5.662,543.58,555.115,,nan,nan
+1,212,healthy/20210825_0959391_jpg.rf.11de5018738d406a5fd7cdcca9c07b05.jpg,Healthy,Healthy,Healthy,0.9998,0.00016,4e-05,0.9998,6.186,5.719,536.161,548.067,,nan,nan
+1,213,healthy/20210825_0959391_jpg.rf.46e3eb5a8e37ac83935cc656f253e0ab.jpg,Healthy,Healthy,Healthy,0.99941,0.00055,4e-05,0.99941,5.899,5.692,523.007,534.598,,nan,nan
+1,214,healthy/20210825_0959391_jpg.rf.f5b128c1ff735a7658d571f4d67b8457.jpg,Healthy,Healthy,Healthy,0.9997,0.00027,3e-05,0.9997,5.978,5.437,543.009,554.424,,nan,nan
+1,215,healthy/20210825_0959571_jpg.rf.3a8ed98ad161d56757d98e0505cd7636.jpg,Healthy,Healthy,Healthy,0.99975,0.00022,3e-05,0.99975,5.598,5.605,530.068,541.271,,nan,nan
+1,216,healthy/20210825_0959571_jpg.rf.bda6b35c7f2e08577f077875081581b1.jpg,Healthy,Healthy,Healthy,0.99977,0.00019,3e-05,0.99977,5.448,5.415,572.754,583.617,,nan,nan
+1,217,healthy/20210825_0959571_jpg.rf.dbf0e03a413e43e958a9c14ea291ab77.jpg,Healthy,Healthy,Healthy,0.99978,0.00018,4e-05,0.99978,5.502,5.54,561.717,572.758,,nan,nan
+1,218,healthy/20210825_1000071_jpg.rf.0dd19fe96e44e991d57fccd16ab2bfff.jpg,Healthy,Healthy,Healthy,0.9989,0.00106,3e-05,0.9989,5.446,5.611,527.288,538.345,,nan,nan
+1,219,healthy/20210825_1000071_jpg.rf.101c081fefa9b4d275c6c39b9e174889.jpg,Healthy,Healthy,Healthy,0.99912,0.00085,3e-05,0.99912,4.97,5.486,537.961,548.417,,nan,nan
+1,220,healthy/20210825_1000071_jpg.rf.885f356fcf8e7218d0a2b161cff139b2.jpg,Healthy,Healthy,Healthy,0.99523,0.00472,5e-05,0.99523,5.101,5.589,535.693,546.384,,nan,nan
+1,221,healthy/20210827_111245_jpg.rf.ab71fcff0e07973cdcecb33edbad3ef1.jpg,Healthy,Healthy,Healthy,0.99985,9e-05,6e-05,0.99985,5.527,5.544,542.564,553.635,,nan,nan
+1,222,healthy/20210827_111245_jpg.rf.b674fc68b008b6eb291e510767a814cc.jpg,Healthy,Healthy,Healthy,0.99983,0.00013,4e-05,0.99983,5.472,5.739,530.909,542.121,,nan,nan
+1,223,healthy/20210827_111245_jpg.rf.b8e20b4ac7577a9ccdbd95e9b7eed88e.jpg,Healthy,Healthy,Healthy,0.99983,0.00012,5e-05,0.99983,5.408,5.617,553.949,564.975,,nan,nan
+1,224,healthy/20210827_111256_jpg.rf.6086421579b295400ce14518937eef14.jpg,Healthy,Healthy,Healthy,0.99953,0.00032,0.00014,0.99953,5.823,5.575,530.519,541.917,,nan,nan
+1,225,healthy/20210827_111256_jpg.rf.7d36688486eeb19f174aa27185f1fa85.jpg,Healthy,Healthy,Healthy,0.99932,0.00044,0.00024,0.99932,5.889,5.423,553.122,564.433,74.5,nan,nan
+1,226,healthy/20210827_111256_jpg.rf.9480c3b85d7571841526f9682f63d454.jpg,Healthy,Healthy,Healthy,0.99922,0.00066,0.00012,0.99922,5.758,5.565,554.985,566.308,,nan,nan
+1,227,healthy/20210827_111442_jpg.rf.41793329df273ced8b25e36b7a4a7d6c.jpg,Healthy,Healthy,Healthy,0.99979,0.00018,3e-05,0.99979,5.433,13.034,1331.651,1350.119,,nan,nan
+1,228,healthy/20210827_111442_jpg.rf.56649ee54db1fbcb3bb41ee72d4fcc27.jpg,Healthy,Healthy,Healthy,0.99964,0.00033,3e-05,0.99964,5.291,6.243,932.3,943.834,,nan,nan
+1,229,healthy/20210827_111442_jpg.rf.88799aa24f3755481866bf74310264c1.jpg,Healthy,Healthy,Healthy,0.99972,0.00025,3e-05,0.99972,5.151,5.947,537.56,548.658,,nan,nan
+1,230,healthy/20210827_111443_jpg.rf.94f241c755eaf7b5ff2f8add1d598953.jpg,Healthy,Healthy,Healthy,0.9831,0.01682,8e-05,0.9831,5.712,5.496,609.617,620.825,,nan,nan
+1,231,healthy/20210827_111443_jpg.rf.c5fd8e66f81737ebc7e23a78210e2bad.jpg,Healthy,Healthy,Healthy,0.99953,0.00044,3e-05,0.99953,6.026,6.388,543.371,555.785,,nan,nan
+1,232,healthy/20210827_111443_jpg.rf.f62e65400d0ed308a919bb3ea5d1c1d9.jpg,Healthy,Healthy,Healthy,0.80487,0.19485,0.00028,0.80487,6.268,5.52,582.711,594.498,,nan,nan
+1,233,healthy/20210827_111811_jpg.rf.0142ff33415daf6d875e44d19d6fa02a.jpg,Healthy,Healthy,Healthy,0.9998,0.00011,8e-05,0.9998,5.442,6.565,682.506,694.513,,nan,nan
+1,234,healthy/20210827_111811_jpg.rf.b2e7134dd150d653a2105438b6190b89.jpg,Healthy,Healthy,Healthy,0.99982,0.0001,8e-05,0.99982,5.248,5.729,530.413,541.39,,nan,nan
+1,235,healthy/20210827_111811_jpg.rf.d6833c98d00bfc26c02671a2ad69ad6a.jpg,Healthy,Healthy,Healthy,0.99973,0.00017,9e-05,0.99973,5.324,6.246,959.65,971.22,,nan,nan
+1,236,healthy/20210827_112012_jpg.rf.15dd9b7cda25a1de31d02f646f15f2e8.jpg,Healthy,Healthy,Healthy,0.99954,0.00041,5e-05,0.99954,5.2,5.662,546.498,557.361,,nan,nan
+1,237,healthy/20210827_112012_jpg.rf.b65a41e45706992303565ff8f24b8be1.jpg,Healthy,Healthy,Healthy,0.99958,0.00036,5e-05,0.99958,5.329,5.653,538.613,549.594,,nan,nan
+1,238,healthy/20210827_112012_jpg.rf.e4ee4ef48602bc8946b0ff1793c68b46.jpg,Healthy,Healthy,Healthy,0.99926,0.0007,4e-05,0.99926,5.331,9.654,560.582,575.567,,nan,nan
+1,239,healthy/20210827_112203_jpg.rf.082237a9055ce90c16a151aee2e4914d.jpg,Healthy,Healthy,Healthy,0.99917,0.00076,7e-05,0.99917,5.174,5.571,540.478,551.223,,nan,nan
+1,240,healthy/20210827_112203_jpg.rf.4f0e09f2b00f877650a7e53c04894c61.jpg,Healthy,Healthy,Healthy,0.99971,0.00024,4e-05,0.99971,5.304,5.674,558.456,569.434,,nan,nan
+1,241,healthy/20210827_112203_jpg.rf.88be9bbb270817822f6dff5de33739dd.jpg,Healthy,Healthy,Healthy,0.99868,0.00121,0.00011,0.99868,5.311,5.493,571.967,582.771,,nan,nan
+1,242,healthy/IMG20210827110902_jpg.rf.2a06bbd48748d56cc2a517766771bd10.jpg,Healthy,Healthy,Healthy,0.9997,0.00027,3e-05,0.9997,5.464,5.483,696.727,707.675,,nan,nan
+1,243,healthy/IMG20210827110902_jpg.rf.b66a430d345611c37f03f5b5123b8614.jpg,Healthy,Healthy,Healthy,0.99923,0.00074,3e-05,0.99923,24.51,14.006,757.547,796.062,,nan,nan
+1,244,healthy/IMG20210827110902_jpg.rf.e1d5103ddfd76f242b404643b4011dc6.jpg,Healthy,Healthy,Healthy,0.99964,0.00033,3e-05,0.99964,5.507,9.299,579.983,594.789,,nan,nan
+1,245,healthy/IMG20210827110904_jpg.rf.604b5c7b89649919c9ba0cb964348326.jpg,Healthy,Healthy,Healthy,0.99946,0.00051,3e-05,0.99946,5.515,5.514,539.593,550.622,,nan,nan
+1,246,healthy/IMG20210827110904_jpg.rf.9fc2e58119e3201eb917054465529063.jpg,Healthy,Healthy,Healthy,0.99934,0.00063,4e-05,0.99934,10.952,10.041,528.005,548.998,,nan,nan
+1,247,healthy/IMG20210827110904_jpg.rf.f3b982030ca41a455c209c186024240a.jpg,Healthy,Healthy,Healthy,0.99941,0.00057,3e-05,0.99941,5.472,5.455,534.684,545.61,,nan,nan
+1,248,healthy/IMG20210827111048_jpg.rf.682831bde7bab6fd3838286ab42de6a2.jpg,Healthy,Healthy,Healthy,0.99972,0.00025,3e-05,0.99972,5.75,5.468,634.931,646.148,,nan,nan
+1,249,healthy/IMG20210827111048_jpg.rf.8fd999d5f1311fba5f5fb4604c4c09f5.jpg,Healthy,Healthy,Healthy,0.99971,0.00026,3e-05,0.99971,5.388,5.607,551.179,562.174,,nan,nan
+1,250,healthy/IMG20210827111048_jpg.rf.9fc10dd62f7060e2d2f318758ba019a6.jpg,Healthy,Healthy,Healthy,0.99972,0.00025,3e-05,0.99972,5.378,5.671,562.869,573.918,76.0,nan,nan
+1,251,healthy/IMG20210827111059_jpg.rf.6730d2e4d0874b01004b7390fe2fad6e.jpg,Healthy,Healthy,Healthy,0.99942,0.00055,3e-05,0.99942,5.166,5.827,537.628,548.62,,nan,nan
+1,252,healthy/IMG20210827111059_jpg.rf.a07c84d37c567c1a3eaf118f17f797b7.jpg,Healthy,Healthy,Healthy,0.99929,0.00067,3e-05,0.99929,8.051,5.656,539.339,553.046,,nan,nan
+1,253,healthy/IMG20210827111059_jpg.rf.c982c476336b86e7da53d966e0124995.jpg,Healthy,Healthy,Healthy,0.99938,0.00058,4e-05,0.99938,5.391,5.703,531.63,542.724,,nan,nan
+1,254,healthy/IMG20210827111118_jpg.rf.4afce438c3d3e86065db9291130c187b.jpg,Healthy,Healthy,Healthy,0.9997,0.00026,4e-05,0.9997,6.762,5.598,530.642,543.001,,nan,nan
+1,255,healthy/IMG20210827111118_jpg.rf.9832eab4715b4522491f7f650ece14ba.jpg,Healthy,Healthy,Healthy,0.99965,0.00029,6e-05,0.99965,5.504,5.721,607.283,618.508,,nan,nan
+1,256,healthy/IMG20210827111118_jpg.rf.98dc5d54369d6fea0608d14b5b5b14ed.jpg,Healthy,Healthy,Healthy,0.99964,0.00033,3e-05,0.99964,5.618,5.555,550.068,561.241,,nan,nan
+1,257,healthy/IMG20210827111253_jpg.rf.bbb85432fc299feae508fea062c98bdb.jpg,Healthy,Healthy,Healthy,0.99954,0.00039,8e-05,0.99954,5.216,5.804,559.354,570.375,,nan,nan
+1,258,healthy/IMG20210827111253_jpg.rf.d6dcd26bffc4dccfbe5c7726be3ca274.jpg,Healthy,Healthy,Healthy,0.99963,0.00027,0.0001,0.99963,5.76,6.387,570.01,582.157,,nan,nan
+1,259,healthy/IMG20210827111253_jpg.rf.df578d44ca650051d415655d01b1fbc1.jpg,Healthy,Healthy,Healthy,0.99953,0.0004,8e-05,0.99953,5.203,5.47,541.414,552.087,,nan,nan
+1,260,healthy/IMG20210827111428_jpg.rf.0af12cb475a659fa5bf49fa001aa4130.jpg,Healthy,Healthy,Healthy,0.99986,0.0001,4e-05,0.99986,5.287,5.489,570.439,581.215,,nan,nan
+1,261,healthy/IMG20210827111428_jpg.rf.63744d5f3ffa80c2f296f603f6a64303.jpg,Healthy,Healthy,Healthy,0.99984,0.00011,5e-05,0.99984,5.294,5.742,539.503,550.54,,nan,nan
+1,262,healthy/IMG20210827111428_jpg.rf.aa0af57996425c587c21b19ff4016b86.jpg,Healthy,Healthy,Healthy,0.99986,0.0001,4e-05,0.99986,5.913,5.665,539.427,551.006,,nan,nan
+1,263,healthy/IMG20210827111853_jpg.rf.12aab84892a4416bde1d7cfac84eccfc.jpg,Healthy,Healthy,Healthy,0.99985,0.0001,5e-05,0.99985,5.268,5.684,529.626,540.577,,nan,nan
+1,264,healthy/IMG20210827111853_jpg.rf.15ff25b3d4c36e215d830af42f930eee.jpg,Healthy,Healthy,Healthy,0.99984,8e-05,7e-05,0.99984,5.343,5.473,540.353,551.169,,nan,nan
+1,265,healthy/IMG20210827111853_jpg.rf.1acee4d0cf2e220dd76000a0994f272d.jpg,Healthy,Healthy,Healthy,0.99986,8e-05,6e-05,0.99986,5.438,5.518,535.607,546.563,,nan,nan
+1,266,healthy/IMG20210827112126_jpg.rf.280b5e5932b9bf19bade1ee4096769f7.jpg,Healthy,Healthy,Healthy,0.99923,0.00069,8e-05,0.99923,5.182,5.617,573.588,584.386,,nan,nan
+1,267,healthy/IMG20210827112126_jpg.rf.401b00db9764df0a5cfdfd53f3c6d0e0.jpg,Healthy,Healthy,Healthy,0.999,0.00094,5e-05,0.999,5.221,6.086,565.081,576.388,,nan,nan
+1,268,healthy/IMG20210827112126_jpg.rf.efd3c8274363b67080a9af154ee0d238.jpg,Healthy,Healthy,Healthy,0.99941,0.00052,7e-05,0.99941,5.168,5.426,539.074,549.668,,nan,nan
+1,269,healthy/IMG20210827112212_jpg.rf.3de7a7e48793b3e5eed6982d53d43655.jpg,Healthy,Healthy,Healthy,0.99832,0.00164,4e-05,0.99832,5.361,5.556,533.934,544.85,,nan,nan
+1,270,healthy/IMG20210827112212_jpg.rf.a600c0c39728254f06a478de26d26240.jpg,Healthy,Healthy,Healthy,0.9982,0.00175,5e-05,0.9982,5.537,5.377,530.417,541.331,,nan,nan
+1,271,healthy/IMG20210827112212_jpg.rf.e1b6e3242e09822ecefc1dec353dc138.jpg,Healthy,Healthy,Healthy,0.99823,0.00173,4e-05,0.99823,5.314,5.566,549.294,560.174,,nan,nan
+1,272,healthy/IMG_20210827_103405_jpg.rf.026f78b16b2e16b277abd55ee49c0e7e.jpg,Healthy,Healthy,Healthy,0.99974,0.00018,9e-05,0.99974,5.598,5.608,584.997,596.204,,nan,nan
+1,273,healthy/IMG_20210827_103405_jpg.rf.3b270e3ba80c4453cd91fcefadc864a1.jpg,Healthy,Healthy,Healthy,0.99972,0.00018,0.0001,0.99972,5.536,5.636,562.205,573.377,,nan,nan
+1,274,healthy/IMG_20210827_103405_jpg.rf.f874e48ae93be48ed2cdd440fdd31330.jpg,Healthy,Healthy,Healthy,0.99976,0.00015,9e-05,0.99976,5.563,5.71,543.342,554.616,,nan,nan
+1,275,healthy/IMG_20210827_103504_jpg.rf.650a1bbfdf48dc115ed18bb8a5a5b65a.jpg,Healthy,Healthy,Healthy,0.99757,0.00239,4e-05,0.99757,5.329,6.134,571.085,582.548,75.5,nan,nan
+1,276,healthy/IMG_20210827_103504_jpg.rf.d96173880166bb854c3ae376621c1c3a.jpg,Healthy,Healthy,Healthy,0.99571,0.00424,5e-05,0.99571,5.187,5.516,559.213,569.917,,nan,nan
+1,277,healthy/IMG_20210827_103504_jpg.rf.fc42dc1cc129368b800a70cb0bba19b2.jpg,Healthy,Healthy,Healthy,0.99688,0.00307,4e-05,0.99688,5.277,5.639,542.811,553.728,,nan,nan
+1,278,healthy/IMG_20210827_111022_jpg.rf.1f4ccb7d7deaa4d21c4becfa820645ad.jpg,Healthy,Healthy,Healthy,0.99948,0.00049,3e-05,0.99948,5.051,5.529,550.125,560.704,,nan,nan
+1,279,healthy/IMG_20210827_111022_jpg.rf.b8bc6407dc9450d1ce21979e2742b387.jpg,Healthy,Healthy,Healthy,0.99938,0.00059,3e-05,0.99938,4.95,5.541,529.592,540.083,,nan,nan
+1,280,healthy/IMG_20210827_111022_jpg.rf.cba26e0a2ee8e1a0067cd4e6d629b953.jpg,Healthy,Healthy,Healthy,0.99853,0.00144,3e-05,0.99853,4.938,5.45,526.767,537.156,,nan,nan
+1,281,healthy/IMG_20210827_111123_jpg.rf.040c704ec593d274cf06724bb92ab985.jpg,Healthy,Healthy,Healthy,0.99963,0.00031,6e-05,0.99963,5.179,5.579,741.986,752.744,,nan,nan
+1,282,healthy/IMG_20210827_111123_jpg.rf.3c22e938eea9642aebde42a778866b60.jpg,Healthy,Healthy,Healthy,0.9997,0.00025,6e-05,0.9997,5.144,5.518,634.644,645.307,,nan,nan
+1,283,healthy/IMG_20210827_111123_jpg.rf.3cc5f6541ffab67bafbd06bfc828b0c7.jpg,Healthy,Healthy,Healthy,0.99967,0.00027,6e-05,0.99967,5.468,5.487,534.517,545.473,,nan,nan
+1,284,healthy/IMG_20210827_111205_jpg.rf.98d9d2c55a0370fb2c40f55a6a31d08f.jpg,Healthy,Healthy,Healthy,0.9996,0.00036,5e-05,0.9996,5.329,5.718,572.935,583.982,,nan,nan
+1,285,healthy/IMG_20210827_111205_jpg.rf.e8c354943e7f57a672f6dce4e00e720d.jpg,Healthy,Healthy,Healthy,0.99418,0.00548,0.00034,0.99418,5.202,5.639,563.619,574.46,,nan,nan
+1,286,healthy/IMG_20210827_111205_jpg.rf.f8e40f5f61270f0de5063e81c083cc8b.jpg,Healthy,Healthy,Healthy,0.99866,0.00116,0.00017,0.99866,5.428,5.665,539.209,550.302,,nan,nan
+1,287,healthy/IMG_20210827_111436_jpg.rf.6f19e33cdf028b7e200def7141266e68.jpg,Healthy,Healthy,Healthy,0.99984,0.00012,5e-05,0.99984,5.291,5.474,532.507,543.272,,nan,nan
+1,288,healthy/IMG_20210827_111436_jpg.rf.801003df2b22fa109b3f2e3cd5dd3ee8.jpg,Healthy,Healthy,Healthy,0.99982,0.00014,4e-05,0.99982,5.293,5.608,531.781,542.681,,nan,nan
+1,289,healthy/IMG_20210827_111436_jpg.rf.ed279416a2f892accaf34d5461caa944.jpg,Healthy,Healthy,Healthy,0.99975,0.00018,7e-05,0.99975,5.279,5.586,527.184,538.05,,nan,nan
+1,290,healthy/IMG_20210827_111643_jpg.rf.6a4e4b12d86454002684e1438b5fd301.jpg,Healthy,Healthy,Healthy,0.99968,0.00029,3e-05,0.99968,5.223,5.533,677.347,688.102,,nan,nan
+1,291,healthy/IMG_20210827_111643_jpg.rf.726580349c14f4204abb99fee311c645.jpg,Healthy,Healthy,Healthy,0.99973,0.00025,3e-05,0.99973,5.511,5.619,549.255,560.386,,nan,nan
+1,292,healthy/IMG_20210827_111643_jpg.rf.a5fa7823e1d0631daacb00c3e1ab6c7e.jpg,Healthy,Healthy,Healthy,0.9997,0.00027,2e-05,0.9997,5.088,5.766,549.293,560.147,,nan,nan
+1,293,healthy/IMG_20210827_112107_jpg.rf.cb651b3e6b5d21df62cd15b9cb4c2f29.jpg,Healthy,Healthy,Healthy,0.99978,0.00019,3e-05,0.99978,5.418,5.561,579.078,590.057,,nan,nan
+1,294,healthy/IMG_20210827_112107_jpg.rf.d11856aa0f73110246ab08367d21e1e8.jpg,Healthy,Healthy,Healthy,0.99981,0.00016,3e-05,0.99981,5.622,5.729,568.555,579.906,,nan,nan
+1,295,healthy/IMG_20210827_112107_jpg.rf.fd5194870529e7e8ceaacb3d7dfd7f78.jpg,Healthy,Healthy,Healthy,0.99977,0.0002,3e-05,0.99977,5.365,5.644,576.308,587.317,,nan,nan
+1,296,healthy/IMG_20210827_112401_jpg.rf.758c3b75ad113ab44322e63e72fbcfcc.jpg,Healthy,Healthy,Healthy,0.99982,8e-05,0.0001,0.99982,5.347,5.789,534.392,545.527,,nan,nan
+1,297,healthy/IMG_20210827_112401_jpg.rf.94cf3989348e89566c96a0653b72bd4b.jpg,Healthy,Healthy,Healthy,0.99984,9e-05,7e-05,0.99984,5.437,5.536,533.321,544.294,,nan,nan
+1,298,healthy/IMG_20210827_112401_jpg.rf.e4dbeac158289a82a2776ca9ae3eba74.jpg,Healthy,Healthy,Healthy,0.99984,8e-05,8e-05,0.99984,5.428,5.468,537.239,548.136,,nan,nan
+1,299,healthy/WhatsApp-Image-2021-08-27-at-12-18-01-PM_jpeg.rf.a175cb2c4aaceb3bd5833299e8212c4d.jpg,Healthy,Healthy,Healthy,0.9988,0.00118,2e-05,0.9988,5.101,5.494,523.004,533.599,,nan,nan
+1,300,healthy/WhatsApp-Image-2021-08-27-at-12-18-01-PM_jpeg.rf.e1176a0cc37592558bccc78dbe7fc005.jpg,Healthy,Healthy,Healthy,0.99951,0.00047,2e-05,0.99951,5.161,5.545,535.109,545.815,75.5,nan,nan
+1,301,healthy/WhatsApp-Image-2021-08-27-at-12-18-01-PM_jpeg.rf.f0744c12e94cf03251134ddad3b84531.jpg,Healthy,Healthy,Healthy,0.9992,0.00078,2e-05,0.9992,5.107,5.626,539.592,550.325,,nan,nan
+1,302,healthy/WhatsApp-Image-2021-08-27-at-12-18-32-PM_jpeg.rf.5965427bcf6cba0d90d298ba5285d88b.jpg,Healthy,Healthy,Healthy,0.99981,0.00016,4e-05,0.99981,5.18,5.589,582.704,593.472,,nan,nan
+1,303,healthy/WhatsApp-Image-2021-08-27-at-12-18-32-PM_jpeg.rf.71cf74cd1240a7a645b3bc5736d776f0.jpg,Healthy,Healthy,Healthy,0.99969,0.00026,5e-05,0.99969,5.209,5.513,547.21,557.932,,nan,nan
+1,304,healthy/WhatsApp-Image-2021-08-27-at-12-18-32-PM_jpeg.rf.94ef37a84d2209caa697a1581c3d7adf.jpg,Healthy,Healthy,Healthy,0.99977,0.0002,4e-05,0.99977,5.177,5.475,544.062,554.715,,nan,nan
+1,305,healthy/WhatsApp-Image-2021-08-27-at-12-18-45-PM_jpeg.rf.4023f9290f32e58f4e6fb27b00909005.jpg,Healthy,Healthy,Healthy,0.99925,0.00071,4e-05,0.99925,5.17,5.609,549.153,559.933,,nan,nan
+1,306,healthy/WhatsApp-Image-2021-08-27-at-12-18-45-PM_jpeg.rf.724a927a66fd0422289869908a0c9f12.jpg,Healthy,Healthy,Healthy,0.99953,0.00043,4e-05,0.99953,5.287,5.881,549.172,560.34,,nan,nan
+1,307,healthy/WhatsApp-Image-2021-08-27-at-12-18-45-PM_jpeg.rf.752b28c44b05c550e4cdd77c30050bcb.jpg,Healthy,Healthy,Healthy,0.99942,0.00055,3e-05,0.99942,5.14,5.619,551.822,562.582,,nan,nan
+1,308,healthy/WhatsApp-Image-2021-08-27-at-12-18-46-PM_jpeg.rf.6ec6895388788353b17011e69a0534c7.jpg,Healthy,Healthy,Healthy,0.99976,0.00019,5e-05,0.99976,5.293,5.483,534.15,544.926,,nan,nan
+1,309,healthy/WhatsApp-Image-2021-08-27-at-12-18-46-PM_jpeg.rf.bb044faf57571a8e567073d301fd50ad.jpg,Healthy,Healthy,Healthy,0.99976,0.00018,5e-05,0.99976,5.108,5.475,542.239,552.821,,nan,nan
+1,310,healthy/WhatsApp-Image-2021-08-27-at-12-18-46-PM_jpeg.rf.de89c57b072f7c78a858a3d663ab4b20.jpg,Healthy,Healthy,Healthy,0.99979,0.00014,7e-05,0.99979,5.277,5.514,536.978,547.769,,nan,nan
+1,311,healthy/WhatsApp-Image-2021-08-27-at-12-18-50-PM_jpeg.rf.35d4033f32d7d11325028dc5bcb855e4.jpg,Healthy,Healthy,Healthy,0.99961,0.00035,4e-05,0.99961,4.942,5.592,565.501,576.035,,nan,nan
+1,312,healthy/WhatsApp-Image-2021-08-27-at-12-18-50-PM_jpeg.rf.982d254cbcf29d66a46a2f48cd5bb885.jpg,Healthy,Healthy,Healthy,0.99962,0.00032,6e-05,0.99962,4.988,5.565,558.175,568.729,,nan,nan
+1,313,healthy/WhatsApp-Image-2021-08-27-at-12-18-50-PM_jpeg.rf.ce551e22ecf087730bfbbe44179fe80d.jpg,Healthy,Healthy,Healthy,0.99959,0.00034,7e-05,0.99959,4.988,5.493,565.776,576.257,,nan,nan
+1,314,rust/20150428_101847_jpg.rf.290eb035d236e072bad4324597712067.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.469,5.434,536.033,546.935,,nan,nan
+1,315,rust/20150428_101847_jpg.rf.6158094be074babab1442bc581f91b55.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.367,5.55,528.93,539.847,,nan,nan
+1,316,rust/20150428_101847_jpg.rf.8f7caa8682b08a99e398bbd999c2151c.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.292,5.487,523.744,534.523,,nan,nan
+1,317,rust/20150429_093849_jpg.rf.0e5c7bd151bc516bdf15d759ea4761a8.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,4.921,5.596,530.295,540.813,,nan,nan
+1,318,rust/20150429_093849_jpg.rf.96d289914be09bef991d27aac0697313.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.189,5.524,523.939,534.652,,nan,nan
+1,319,rust/20150429_093849_jpg.rf.ee344ee3dce0757c4fec245a5b013cb8.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,4.989,5.603,525.861,536.453,,nan,nan
+1,320,rust/20150429_093955_jpg.rf.7602c350117e3b3f662465caafe49d18.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.432,5.514,566.688,577.635,,nan,nan
+1,321,rust/20150429_093955_jpg.rf.96516a67177eee196eff33ccf43e145c.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.459,5.807,563.246,574.512,,nan,nan
+1,322,rust/20150429_093955_jpg.rf.d8aaeccc11981143372085824d45f934.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.408,5.425,531.174,542.008,,nan,nan
+1,323,rust/20210917_093523_jpg.rf.21642a45a60c7449ba484167ceb9ad24.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.961,5.507,524.099,535.567,,nan,nan
+1,324,rust/20210917_093523_jpg.rf.a8a0fe3652a19ea6b7beaece05a41188.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.846,8.349,534.435,548.631,,nan,nan
+1,325,rust/20210917_093523_jpg.rf.e053dbcb50ac5ae936d31bcf7fa16486.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,6.1,5.662,555.798,567.559,75.0,nan,nan
+1,326,rust/20210917_094555_jpg.rf.3d9552a490c6ed823302df350a8d4400.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.756,5.672,528.447,539.875,,nan,nan
+1,327,rust/20210917_094555_jpg.rf.85ebf2e35de4372e600fd9d28eff3f20.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.624,5.599,530.089,541.313,,nan,nan
+1,328,rust/20210917_094555_jpg.rf.8c4c60f627db643d53814cc12429ae95.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.638,5.745,524.142,535.525,,nan,nan
+1,329,rust/20210917_095114_jpg.rf.0885429b4042f3610a1684ea56f6c621.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.716,5.595,568.696,580.007,,nan,nan
+1,330,rust/20210917_095114_jpg.rf.201988b073c68e9e543ecf123f02b3e8.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.776,5.501,555.36,566.637,,nan,nan
+1,331,rust/20210917_095114_jpg.rf.b2d3022c0333aa38afa79084a26f1862.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.593,5.559,672.639,683.791,,nan,nan
+1,332,rust/20210917_095235_jpg.rf.2dd89a7a09a978e968b3dfeddebbd10d.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.032,5.454,854.024,865.51,,nan,nan
+1,333,rust/20210917_095235_jpg.rf.7fb54cb70511ab53c3f7d83550cbaa53.jpg,Rust,Rust,Rust,0.99996,2e-05,0.99996,2e-05,14.404,10.351,883.588,908.344,,nan,nan
+1,334,rust/20210917_095235_jpg.rf.d14c248066a26dd7da6a0bbc399d2b10.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.023,5.5,531.091,542.615,,nan,nan
+1,335,rust/20210917_095243_jpg.rf.094003fd7649f28f553f814e8abeeacc.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.271,5.519,541.545,553.335,,nan,nan
+1,336,rust/20210917_095243_jpg.rf.4846a5bbfb0f1ec75c30a62c87e2f607.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.183,5.507,537.424,549.114,,nan,nan
+1,337,rust/20210917_095243_jpg.rf.c4f64474ef7eb6e7643142b0fbdba769.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.018,5.632,577.543,589.192,,nan,nan
+1,338,rust/20210917_095339_jpg.rf.068fe93684d4bef7e07c7984f296e306.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.459,5.586,575.031,586.076,,nan,nan
+1,339,rust/20210917_095339_jpg.rf.3da1c6b31228c06c8caf3eeda827295a.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.579,5.771,535.625,546.974,,nan,nan
+1,340,rust/20210917_095339_jpg.rf.f1d36304e039c8d0f59d41a4f1f66c6f.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.463,5.616,730.458,741.537,,nan,nan
+1,341,rust/20210917_095450_jpg.rf.195f0dbf348f4ee45650f6af7b917990.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.607,5.844,770.433,781.884,,nan,nan
+1,342,rust/20210917_095450_jpg.rf.58b92bd115a35710a9101d909e2ef551.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.92,5.423,537.301,548.643,,nan,nan
+1,343,rust/20210917_095450_jpg.rf.b1bff2fb5313043eefbb6e84847cf38d.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.871,5.623,545.466,556.961,,nan,nan
+1,344,rust/20210917_095539_jpg.rf.201dacb39b4999a12b52d7a607c6599f.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.715,5.522,540.885,552.122,,nan,nan
+1,345,rust/20210917_095539_jpg.rf.22903624bb3222d756cb2f13df1565f5.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.859,5.536,572.098,583.493,,nan,nan
+1,346,rust/20210917_095539_jpg.rf.3366eb835cdddeac84aab9cbeb8e62d3.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,13.637,5.471,599.826,618.934,,nan,nan
+1,347,rust/20210917_095754_jpg.rf.1b622313c3edcc57ece83f775939f586.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.555,5.785,538.133,549.472,,nan,nan
+1,348,rust/20210917_095754_jpg.rf.b907dac40c83b2c56a3106508d81d164.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.618,5.468,574.779,585.865,,nan,nan
+1,349,rust/20210917_095754_jpg.rf.ccf84578b9ee618d073b98966963a05d.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.634,5.658,543.394,554.687,,nan,nan
+1,350,rust/20210917_095856_jpg.rf.6ecfa37a2b614085ab28bddf7d292f53.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.495,5.73,527.658,538.883,76.0,nan,nan
+1,351,rust/20210917_095856_jpg.rf.bacb461675922ea158e580164a26a6f4.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.41,5.718,531.593,542.721,,nan,nan
+1,352,rust/20210917_095856_jpg.rf.c704b548de805ef7bbff638fe60c7405.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.638,5.46,534.9,545.997,,nan,nan
+1,353,rust/20210917_100013_jpg.rf.1521cd728e973505fc3983c30bcc68d0.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.782,5.464,525.885,537.13,,nan,nan
+1,354,rust/20210917_100013_jpg.rf.6a0ed36e16d902390b8a944e14d08407.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.931,8.755,565.148,579.833,,nan,nan
+1,355,rust/20210917_100013_jpg.rf.a3e1c00388e8a779a877934d3882d997.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.769,5.446,577.203,588.418,,nan,nan
+1,356,rust/20210917_100122_jpg.rf.875e7533dc4b9c7fb8571bf19c692636.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.604,5.561,535.431,546.596,,nan,nan
+1,357,rust/20210917_100122_jpg.rf.bac237882edaa52436e8f6ef20036ad0.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.592,5.435,535.109,546.136,,nan,nan
+1,358,rust/20210917_100122_jpg.rf.c945c4293afea1b09edfc384460a9768.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.632,5.487,538.812,549.931,,nan,nan
+1,359,rust/20210917_100637_jpg.rf.35067e46ae0c1b5ebeed13eadf35c807.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.441,5.745,542.75,553.936,,nan,nan
+1,360,rust/20210917_100637_jpg.rf.aacc3d28a618df7504eef3c9cee75885.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.462,5.534,586.639,597.635,,nan,nan
+1,361,rust/20210917_100637_jpg.rf.ea3430d301288c5add899595374f33e8.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.593,5.778,527.603,538.974,,nan,nan
+1,362,rust/20210917_100748_jpg.rf.6a6e8fbe54d1cf776b828bc2e25efe0e.jpg,Rust,Rust,Rust,0.99982,0.00017,0.99982,1e-05,5.696,5.435,551.942,563.073,,nan,nan
+1,363,rust/20210917_100748_jpg.rf.b0c4ecfdec0fe4c6d88357f71ca9c671.jpg,Rust,Rust,Rust,0.99946,0.00052,0.99946,2e-05,5.561,5.766,561.416,572.743,,nan,nan
+1,364,rust/20210917_100748_jpg.rf.e358f98a890872cdf9cf0bf065ae107f.jpg,Rust,Rust,Rust,0.99985,0.00014,0.99985,1e-05,5.627,7.626,586.068,599.321,,nan,nan
+1,365,rust/20210917_100808_jpg.rf.a40e938b7f828c01bd975660182119a7.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.619,6.976,555.905,568.501,,nan,nan
+1,366,rust/20210917_100808_jpg.rf.c2a159b635cc995cd86c467e8614bd85.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.587,5.813,538.051,549.45,,nan,nan
+1,367,rust/20210917_100808_jpg.rf.cd3c1f6875e6439fdc17407795b8dc9b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.71,5.613,535.031,546.354,,nan,nan
+1,368,rust/20210917_100941_jpg.rf.b05556b7c59c2406ae599b09abed3df0.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.44,5.637,549.052,560.129,,nan,nan
+1,369,rust/20210917_100941_jpg.rf.dbc83baa2a2f6ccc8e9681bad2a83834.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.396,5.879,525.187,536.462,,nan,nan
+1,370,rust/20210917_100941_jpg.rf.f3da4d3e2de23212d5d87ff3f2b9e83e.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.481,5.502,534.583,545.567,,nan,nan
+1,371,rust/20210917_101218_jpg.rf.1cb85590fb5dab708a76e73cc8b24406.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.974,5.576,527.226,538.776,,nan,nan
+1,372,rust/20210917_101218_jpg.rf.8001e4485ca5a47883433df817c0e133.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.926,5.421,571.613,582.96,,nan,nan
+1,373,rust/20210917_101218_jpg.rf.f5910771d7969a41d2c7f99c2751a7e3.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.221,5.527,559.336,571.084,,nan,nan
+1,374,rust/20210917_101220_jpg.rf.3adf6f78ece2711d20c5934bf3a56537.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,6.099,5.478,537.328,548.905,,nan,nan
+1,375,rust/20210917_101220_jpg.rf.cc9d327c6c7e5ceaf45cd8914a8e5bda.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.938,5.513,541.996,553.446,76.0,nan,nan
+1,376,rust/20210917_101220_jpg.rf.d38b4c0e66d3d4f276b78d25b35cb828.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.066,5.52,542.095,553.68,,nan,nan
+1,377,rust/20210917_101300_jpg.rf.004bf88b2c01298500c97f7e41f079aa.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.541,5.586,537.047,548.174,,nan,nan
+1,378,rust/20210917_101300_jpg.rf.5926c1facb68d663f90995432aaa9b3b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.813,5.523,533.486,544.823,,nan,nan
+1,379,rust/20210917_101300_jpg.rf.9e172cabdba1806b67b118674e70f9c3.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.61,5.605,541.458,552.674,,nan,nan
+1,380,rust/20210917_101509_jpg.rf.068b2ee01e268293aab25b055b093346.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.931,5.51,547.961,559.402,,nan,nan
+1,381,rust/20210917_101509_jpg.rf.53dc240e1e3eae2ee25aab6bd7918291.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.65,5.533,578.829,590.012,,nan,nan
+1,382,rust/20210917_101509_jpg.rf.e0e2c16864db65e0bcb55979cbd95da1.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.568,5.587,614.292,625.447,,nan,nan
+1,383,rust/20210917_101622_jpg.rf.31ef675478787664eb02965d1ad38952.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.406,5.621,523.614,534.642,,nan,nan
+1,384,rust/20210917_101622_jpg.rf.847cba6f65b75223534cb7631073e8d7.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.469,5.569,536.709,547.747,,nan,nan
+1,385,rust/20210917_101622_jpg.rf.a6ed9317804ab792ee7de77405eb4024.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,0.0,5.538,5.624,529.501,540.662,,nan,nan
+1,386,rust/20210917_101651_jpg.rf.6fbb95969d1b9e3c923a920306d40eaa.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.56,5.439,530.413,541.413,,nan,nan
+1,387,rust/20210917_101651_jpg.rf.efc40d001e8f9345d1b7238503f4aebf.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.615,8.652,606.605,620.872,,nan,nan
+1,388,rust/20210917_101651_jpg.rf.f185f4a790e27c1efd168f63bb95cb9d.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.551,5.761,538.929,550.242,,nan,nan
+1,389,rust/20210917_102103_jpg.rf.32f207e12d82a6b3f43b2565d7ec77be.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.325,5.617,527.659,538.602,,nan,nan
+1,390,rust/20210917_102103_jpg.rf.ba5f87491c304337900273ab150048b2.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.44,5.579,561.336,572.355,,nan,nan
+1,391,rust/20210917_102103_jpg.rf.bf78c28a9cdd3fe251c734ec6c588522.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.334,5.532,571.636,582.502,,nan,nan
+1,392,rust/20210925_120723_jpg.rf.a533b81c878ac9abe55b2f1455fd8e6d.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.254,5.451,521.837,533.541,,nan,nan
+1,393,rust/20210925_120723_jpg.rf.df0cccfe8e7e13bb7e9bb96b050cef85.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.92,5.665,533.27,544.855,,nan,nan
+1,394,rust/20210925_120723_jpg.rf.f2a805b53802a0be8a19ca37534b933c.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.677,5.631,534.036,545.344,,nan,nan
+1,395,rust/20210925_120739_jpg.rf.064a4137a5fd797efd8f89ace9b7e5bc.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.724,5.465,552.731,563.919,,nan,nan
+1,396,rust/20210925_120739_jpg.rf.5bb23e3219d62bb1616d1023a78910b7.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.112,5.592,534.689,546.394,,nan,nan
+1,397,rust/20210925_120739_jpg.rf.84e57cbde36cb354600eda724a2cf8df.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.801,5.613,553.12,564.535,,nan,nan
+1,398,rust/20210925_121026_jpg.rf.5bb08d37f0849a2138b720e487721ee4.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.694,5.479,538.541,549.714,,nan,nan
+1,399,rust/20210925_121026_jpg.rf.a9c3eaadf596fc0ca4c12e8f0c12e525.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.689,6.855,562.978,575.522,,nan,nan
+1,400,rust/20210925_121026_jpg.rf.aaf03bdd75aeeeb3a7d2212fd59edeb4.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.798,5.493,591.545,602.837,76.0,nan,nan
+1,401,rust/20210925_121754_jpg.rf.57f286bf3824acf30ec2d7995175c65b.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.27,5.64,525.044,535.953,,nan,nan
+1,402,rust/20210925_121754_jpg.rf.a4ddc6a6d9d7502d736694cbbe5a2e38.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.972,5.644,539.487,551.103,,nan,nan
+1,403,rust/20210925_121754_jpg.rf.bafefc121e1e495d73e104dea38ef637.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.761,5.785,533.061,544.607,,nan,nan
+1,404,rust/20210925_121800_jpg.rf.14983f1d65a4aa12261dc37101de7c60.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.475,5.912,533.226,544.613,,nan,nan
+1,405,rust/20210925_121800_jpg.rf.b3b25fcac5f7157153184c7847220e13.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,8.111,5.69,524.018,537.819,,nan,nan
+1,406,rust/20210925_121800_jpg.rf.e9ee14af5a4505b30d9c8fa4d52645da.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.483,5.439,527.422,538.344,,nan,nan
+1,407,rust/IMG_20210827_111453_jpg.rf.2aa2ad6f3952f80821cb30ec498a6d95.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.668,5.468,541.157,552.293,,nan,nan
+1,408,rust/IMG_20210827_111453_jpg.rf.6f31f1b1aff2f6195d9073ee72bb0c18.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.72,5.463,560.859,572.042,,nan,nan
+1,409,rust/IMG_20210827_111453_jpg.rf.8427c9c47bbc301e72d38eae6ce9762b.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.474,5.495,573.231,584.2,,nan,nan
+1,410,rust/IMG_20210827_111640_jpg.rf.333d994e1a84c3f4bc517c1de6324980.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.46,5.522,530.233,541.215,,nan,nan
+1,411,rust/IMG_20210827_111640_jpg.rf.40c258dcd3e998a116fdd8801f587c57.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.392,5.724,538.457,549.573,,nan,nan
+1,412,rust/IMG_20210827_111640_jpg.rf.4cf30065e9725e8352edf63cf1a986bd.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.393,5.424,530.498,541.315,,nan,nan
+1,413,rust/IMG_20210917_094149_BURST1_jpg.rf.132543e6565277867044db91d6a71016.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.686,6.347,541.163,553.196,,nan,nan
+1,414,rust/IMG_20210917_094149_BURST1_jpg.rf.72510698f98e9350d5b21b64cd0c3299.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.685,5.485,526.021,537.191,,nan,nan
+1,415,rust/IMG_20210917_094149_BURST1_jpg.rf.b66279d9e38e8353f09ba3363e239d5b.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.798,5.645,527.722,539.165,,nan,nan
+1,416,rust/IMG_20210917_094411_jpg.rf.1414b7549f50d7ed2974e8a2592a2394.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.982,6.276,534.423,547.68,,nan,nan
+1,417,rust/IMG_20210917_094411_jpg.rf.14774dc62ab535607d499b54fe6b9bd0.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.46,5.676,563.461,574.598,,nan,nan
+1,418,rust/IMG_20210917_094411_jpg.rf.ea0d5085f66c0497f7c9ed41ba12a6b5.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.342,5.672,603.494,615.507,,nan,nan
+1,419,rust/IMG_20210917_094452_BURST1_jpg.rf.21a001cecfedbf886e62ebe442f7633a.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.476,5.511,533.565,544.552,,nan,nan
+1,420,rust/IMG_20210917_094452_BURST1_jpg.rf.415965f307ad2f3558e07aff65616e41.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.441,5.6,552.802,563.843,,nan,nan
+1,421,rust/IMG_20210917_094452_BURST1_jpg.rf.a1bffbf7a86ec0c4685c19a1ae4aa004.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.54,5.782,535.518,546.84,,nan,nan
+1,422,rust/IMG_20210917_094452_BURST2_jpg.rf.32e74ba09896a30d52b30c01874dd4d3.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.578,5.695,556.643,567.917,,nan,nan
+1,423,rust/IMG_20210917_094452_BURST2_jpg.rf.60dbc95959dda2b5cc1204928dabf8ac.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.748,5.948,533.556,545.252,,nan,nan
+1,424,rust/IMG_20210917_094452_BURST2_jpg.rf.a6311f02b3e07ea98b84d1ac9cd7a2b9.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.62,5.718,539.448,550.787,,nan,nan
+1,425,rust/IMG_20210917_094452_BURST3_jpg.rf.2403727bf0bff7a702cc0eddcac465e4.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.668,5.534,533.018,544.22,76.9,nan,nan
+1,426,rust/IMG_20210917_094452_BURST3_jpg.rf.c2c7a8f33b3edfe6b6168eb60d1c96f2.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.966,5.461,571.016,582.442,,nan,nan
+1,427,rust/IMG_20210917_094452_BURST3_jpg.rf.d7f45e7dedd4fe2886e52e6035266282.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.623,5.539,564.714,575.875,,nan,nan
+1,428,rust/IMG_20210917_094549_BURST3_jpg.rf.b19e793a8304c60e9918ec6497fce3cd.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.404,5.673,541.673,552.749,,nan,nan
+1,429,rust/IMG_20210917_094549_BURST3_jpg.rf.bb58b731ce07019f2e520b43086d6f08.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.446,5.692,539.416,550.555,,nan,nan
+1,430,rust/IMG_20210917_094549_BURST3_jpg.rf.d3c115b749c1498a925afbce21859a16.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.652,5.859,536.086,547.597,,nan,nan
+1,431,rust/IMG_20210917_094608_BURST1_jpg.rf.2c5e6501b86126012ad048fb5934e33b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.491,5.519,547.99,559.0,,nan,nan
+1,432,rust/IMG_20210917_094608_BURST1_jpg.rf.382a7a370fd02da6b7b2e1ff8f46c31b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.564,5.629,534.892,546.085,,nan,nan
+1,433,rust/IMG_20210917_094608_BURST1_jpg.rf.da61be9b1276059da610cd4dafa25c1e.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.446,5.467,535.516,546.428,,nan,nan
+1,434,rust/IMG_20210917_094608_BURST2_jpg.rf.3dd49ac52d8b3f905c612e829d85b8ae.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.475,5.521,549.052,560.048,,nan,nan
+1,435,rust/IMG_20210917_094608_BURST2_jpg.rf.4ec1f5df7ffebb87a6810d7fc5554bc0.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.551,5.515,562.055,573.121,,nan,nan
+1,436,rust/IMG_20210917_094608_BURST2_jpg.rf.8b950f8285390c5975ad3b26ec978ba1.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.444,5.45,604.974,615.867,,nan,nan
+1,437,rust/IMG_20210917_094608_BURST3_jpg.rf.8d172e5410445dc8ba5329287c411b03.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.781,5.659,531.021,542.46,,nan,nan
+1,438,rust/IMG_20210917_094608_BURST3_jpg.rf.ce4168787b44949f0af109429c724a74.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.596,5.485,544.575,555.656,,nan,nan
+1,439,rust/IMG_20210917_094608_BURST3_jpg.rf.cf0afb7da6c3892c74027c3209365d9b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.508,5.495,538.001,549.004,,nan,nan
+1,440,rust/IMG_20210917_094652_jpg.rf.1ae05bffeec709498b2578727fc966a7.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.601,6.279,594.91,606.79,,nan,nan
+1,441,rust/IMG_20210917_094652_jpg.rf.200b76f26ba0a2a0bcf9ed8a157eed87.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.708,7.265,535.67,548.644,,nan,nan
+1,442,rust/IMG_20210917_094652_jpg.rf.4b914ee7afa02b55494a416d306f71b8.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.463,5.682,563.606,574.752,,nan,nan
+1,443,rust/IMG_20210917_094709_BURST2_jpg.rf.3e8816ca3a04ce3a4a377fccf55feaf3.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.741,5.617,543.13,554.488,,nan,nan
+1,444,rust/IMG_20210917_094709_BURST2_jpg.rf.5c6cf89e2229b994167b0ac843990e21.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.629,5.627,568.151,579.407,,nan,nan
+1,445,rust/IMG_20210917_094709_BURST2_jpg.rf.83861a61a62c55e1de5134b6ce81fbb1.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.633,5.437,563.67,574.739,,nan,nan
+1,446,rust/IMG_20210917_094709_BURST3_jpg.rf.3e9c2d0e445a82093a127e0f88da0a81.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.607,5.731,545.242,556.58,,nan,nan
+1,447,rust/IMG_20210917_094709_BURST3_jpg.rf.834ce5f47729eb467a95549314f3e210.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.705,5.576,1164.763,1176.044,,nan,nan
+1,448,rust/IMG_20210917_094709_BURST3_jpg.rf.91d55c42a2ca06807d0374712c229f81.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,13.656,11.391,1242.346,1267.393,,nan,nan
+1,449,rust/IMG_20210917_094709_BURST5_jpg.rf.8484eea2b86ae258e0676bf9525841f1.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,8.414,5.854,565.388,579.655,,nan,nan
+1,450,rust/IMG_20210917_094709_BURST5_jpg.rf.c4c126d0f1fe498971606557cd70b11d.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.553,7.964,564.659,578.176,76.4,nan,nan
+1,451,rust/IMG_20210917_094709_BURST5_jpg.rf.d6238a93fad1e61c41a820fe70cd58f8.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.491,5.808,668.456,679.755,,nan,nan
+1,452,rust/IMG_20210917_094709_BURST6_jpg.rf.24204463c00aa3cdef511f0c43a2d4dc.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.511,5.902,555.122,566.534,,nan,nan
+1,453,rust/IMG_20210917_094709_BURST6_jpg.rf.6d447fef7f13001c68f394326139b0a2.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.646,5.607,569.954,581.207,,nan,nan
+1,454,rust/IMG_20210917_094709_BURST6_jpg.rf.804701ea712fe64260e2264dd1c9808a.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.72,5.514,571.788,583.022,,nan,nan
+1,455,rust/IMG_20210917_094722_BURST5_jpg.rf.61877e2b2470930c9f02b65c9c42c1a7.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.565,5.776,874.881,886.221,,nan,nan
+1,456,rust/IMG_20210917_094722_BURST5_jpg.rf.b2b5d1b350f79f27898fc9dfc11f102e.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,9.602,10.561,618.417,638.58,,nan,nan
+1,457,rust/IMG_20210917_094722_BURST5_jpg.rf.cc6cdf732d069c3740a62dd0a574eeb6.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.736,5.546,549.425,560.707,,nan,nan
+1,458,rust/IMG_20210917_094904_jpg.rf.810614def4a40c4b044acb4903b4debe.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.313,5.435,582.52,593.268,,nan,nan
+1,459,rust/IMG_20210917_094904_jpg.rf.953b2314732fa0f58007fed6fc4542d3.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.281,5.926,713.297,724.504,,nan,nan
+1,460,rust/IMG_20210917_094904_jpg.rf.c9dce16e4fa505c7c7a06d6c82d41fe0.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.484,5.428,873.655,884.568,,nan,nan
+1,461,rust/IMG_20210917_094948_BURST1_jpg.rf.1c009066c01cadbfef02a1e4aedd636b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.484,5.472,565.037,575.994,,nan,nan
+1,462,rust/IMG_20210917_094948_BURST1_jpg.rf.2c07d8d199fe04b6cc74c1e90ccab150.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.397,5.421,564.888,575.706,,nan,nan
+1,463,rust/IMG_20210917_094948_BURST1_jpg.rf.811c9ece666cb95af311f12061314728.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.442,5.596,544.291,555.328,,nan,nan
+1,464,rust/IMG_20210917_095020_BURST3_jpg.rf.8c2a5d51d076f351f3971496c4ddf763.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.502,5.634,610.82,621.956,,nan,nan
+1,465,rust/IMG_20210917_095020_BURST3_jpg.rf.a055afeefab412d49dc3dc04c96e2202.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.484,5.536,562.556,573.577,,nan,nan
+1,466,rust/IMG_20210917_095020_BURST3_jpg.rf.ccc32006ead1b01121790458e1097257.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.623,5.773,527.356,538.753,,nan,nan
+1,467,rust/IMG_20210917_095031_BURST10_jpg.rf.1d720e05d25210ac85dc638acffdefc7.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.381,5.824,650.48,661.686,,nan,nan
+1,468,rust/IMG_20210917_095031_BURST10_jpg.rf.e7b138e9b230a1eb769da7f205a6fc65.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.409,5.767,541.979,553.155,,nan,nan
+1,469,rust/IMG_20210917_095031_BURST10_jpg.rf.ea199bb8d9edee3b1587f01cb33f0b5b.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,0.0,5.52,5.549,539.929,550.998,,nan,nan
+1,470,rust/IMG_20210917_095121_jpg.rf.0060cd8616f8151066e7221e50a5a91a.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.373,5.913,538.794,550.08,,nan,nan
+1,471,rust/IMG_20210917_095121_jpg.rf.905f23b662368ad7b22c229e5ce835f9.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.304,5.686,554.584,565.574,,nan,nan
+1,472,rust/IMG_20210917_095121_jpg.rf.f8fa21c321e165512d9f529bec307933.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.481,5.546,529.619,540.646,,nan,nan
+1,473,rust/IMG_20210917_095225_BURST1_jpg.rf.063a2d067ec82fa53fe2a9b38dbef9f3.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.439,5.623,535.058,546.12,,nan,nan
+1,474,rust/IMG_20210917_095225_BURST1_jpg.rf.0f0b55be5bcff6d913c9427a7d774115.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.349,5.697,534.651,545.697,,nan,nan
+1,475,rust/IMG_20210917_095225_BURST1_jpg.rf.f9e1162923d79e04c43ccf1169318f21.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.444,5.527,542.947,553.918,77.4,nan,nan
+1,476,rust/IMG_20210917_095225_BURST3_jpg.rf.1b3d2dd7a7f9d628ea3ce89cc8f3f458.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.264,6.306,604.303,615.873,,nan,nan
+1,477,rust/IMG_20210917_095225_BURST3_jpg.rf.97381011631f11d8886132992e0fbd8f.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.341,5.614,532.249,543.204,,nan,nan
+1,478,rust/IMG_20210917_095225_BURST3_jpg.rf.dfde8c880384e42afaab803cf3703cb5.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.761,5.526,540.779,552.065,,nan,nan
+1,479,rust/IMG_20210917_095225_BURST4_jpg.rf.09c2b6930c90635d702879d4236b740a.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.35,5.462,557.119,567.931,,nan,nan
+1,480,rust/IMG_20210917_095225_BURST4_jpg.rf.17ce628b74f960fbdc1719cfeeeaf07a.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.43,5.558,537.371,548.358,,nan,nan
+1,481,rust/IMG_20210917_095225_BURST4_jpg.rf.b263631736177f4b0f47be0c95181f54.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.492,5.423,533.066,543.982,,nan,nan
+1,482,rust/IMG_20210917_095230_BURST2_jpg.rf.27a2e0aea1e6a542fc0f8fcf53a8ad2a.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.671,5.523,531.744,542.938,,nan,nan
+1,483,rust/IMG_20210917_095230_BURST2_jpg.rf.4c80dad5ea6699e7c64e3b02f9f49e4d.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.637,5.505,536.577,547.719,,nan,nan
+1,484,rust/IMG_20210917_095230_BURST2_jpg.rf.ca23fd50b55cbe9601b418678d0e44d9.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.756,5.514,528.046,539.316,,nan,nan
+1,485,rust/IMG_20210917_095230_BURST3_jpg.rf.af081601c3982b2f92109f8f5f443c02.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.798,5.439,595.629,606.867,,nan,nan
+1,486,rust/IMG_20210917_095230_BURST3_jpg.rf.b2846bc642ec2cc0b5e6b3485a49e4fd.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.074,6.069,555.353,567.496,,nan,nan
+1,487,rust/IMG_20210917_095230_BURST3_jpg.rf.d856f6b78e3c9c8c2b1fd2fabb655497.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.521,5.624,542.855,554.0,,nan,nan
+1,488,rust/IMG_20210917_095230_BURST4_jpg.rf.24bf8abb2b9b35b240ca21abc2623e7c.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.772,5.745,536.792,548.309,,nan,nan
+1,489,rust/IMG_20210917_095230_BURST4_jpg.rf.726b6a39afcdfe53a44e37079fad246a.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.588,5.76,614.417,625.766,,nan,nan
+1,490,rust/IMG_20210917_095230_BURST4_jpg.rf.e371db510ec62d82453c76de8ff5e79b.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.652,5.959,575.768,587.378,,nan,nan
+1,491,rust/IMG_20210917_095230_BURST5_jpg.rf.38d91bf2e8e21a78ea65d908fdf33cd3.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.862,5.51,537.532,548.904,,nan,nan
+1,492,rust/IMG_20210917_095230_BURST5_jpg.rf.435be3d25e67786f74a4beaaa5573bbe.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.65,5.468,524.809,535.928,,nan,nan
+1,493,rust/IMG_20210917_095230_BURST5_jpg.rf.79570483acd74191767a4521359e79b7.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.508,5.494,582.855,593.857,,nan,nan
+1,494,rust/IMG_20210917_095240_BURST3_jpg.rf.2c983c7b83c781302b23964eb6d9b198.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.71,5.644,557.25,568.604,,nan,nan
+1,495,rust/IMG_20210917_095240_BURST3_jpg.rf.80ed89ec932dac46aeadd8107e61c7a7.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,6.895,5.67,532.049,544.613,,nan,nan
+1,496,rust/IMG_20210917_095240_BURST3_jpg.rf.9cee2011bbfd84c0d295b151c7de699f.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.496,5.459,529.301,540.256,,nan,nan
+1,497,rust/IMG_20210917_095351_jpg.rf.165791581a392a1a1943e3b530f34fcf.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.454,5.512,548.086,559.052,,nan,nan
+1,498,rust/IMG_20210917_095351_jpg.rf.87a58c579c07f06d07059e7d6ae00c7c.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.555,5.45,536.498,547.503,,nan,nan
+1,499,rust/IMG_20210917_095351_jpg.rf.e3d2c92788620f432fad53acbf097c05.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.386,5.59,535.196,546.172,,nan,nan
+1,500,rust/IMG_20210917_095353_BURST1_jpg.rf.41a723f67632639d066f75aa57f0af1a.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.017,5.476,524.34,535.834,77.9,nan,nan
+1,501,rust/IMG_20210917_095353_BURST1_jpg.rf.6c1c4ca84ecf9f0b0a476bb5fce41787.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.721,5.547,539.75,551.018,,nan,nan
+1,502,rust/IMG_20210917_095353_BURST1_jpg.rf.9da6c5555f3ba1b582d02d77bcc662fa.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.894,5.827,523.267,534.987,,nan,nan
+1,503,rust/IMG_20210917_095353_BURST2_jpg.rf.ce3644a190df95b8869fea98082ed426.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.904,5.562,635.239,646.705,,nan,nan
+1,504,rust/IMG_20210917_095353_BURST2_jpg.rf.d600e1e366d45f92ef455cd9789d636b.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.272,5.714,539.485,551.471,,nan,nan
+1,505,rust/IMG_20210917_095353_BURST2_jpg.rf.d7f61440b0e5ce30df3d61e7c4e95883.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.338,5.706,534.341,546.385,,nan,nan
+1,506,rust/IMG_20210917_095353_BURST3_jpg.rf.04c8f5fb029fecfdcdbe76519b60b933.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.981,5.682,530.075,541.738,,nan,nan
+1,507,rust/IMG_20210917_095353_BURST3_jpg.rf.835dfb15acda4b7099833d506713e905.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.864,9.094,589.153,604.111,,nan,nan
+1,508,rust/IMG_20210917_095353_BURST3_jpg.rf.d9c2a8427f270529ee37ea384fd484c2.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.612,5.464,635.886,647.962,,nan,nan
+1,509,rust/IMG_20210917_095353_BURST4_jpg.rf.322f5584951abf30c83fc753d1fc67f9.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.092,5.509,535.525,547.126,,nan,nan
+1,510,rust/IMG_20210917_095353_BURST4_jpg.rf.7e863edac72cf3e8cd0f94d708c44d0d.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.803,5.54,534.114,545.457,,nan,nan
+1,511,rust/IMG_20210917_095353_BURST4_jpg.rf.cd50ef14635fb5c0bdc0da6b297299f6.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.851,5.515,568.992,580.359,,nan,nan
+1,512,rust/IMG_20210917_095450_jpg.rf.0f6893dc03d6ba9a592911fde7481ba5.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.524,5.444,556.915,567.882,,nan,nan
+1,513,rust/IMG_20210917_095450_jpg.rf.e0fca1a1a4c7d06f4ae494f3ab61f8d9.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.485,6.051,531.282,542.818,,nan,nan
+1,514,rust/IMG_20210917_095450_jpg.rf.ec9990f3c92a37539c622304ac7f3498.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.532,5.826,542.913,554.271,,nan,nan
+1,515,rust/IMG_20210917_095504_jpg.rf.4a124048465939373573d5ceccf4a401.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.493,5.679,550.645,561.817,,nan,nan
+1,516,rust/IMG_20210917_095504_jpg.rf.55c91c4f4b2601e439cd65530fc3f99d.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.426,5.45,521.567,532.443,,nan,nan
+1,517,rust/IMG_20210917_095504_jpg.rf.bc2e5904b428edf14398dd1d88f363cd.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.48,5.614,528.097,539.191,,nan,nan
+1,518,rust/IMG_20210917_095547_jpg.rf.0c80b3af0394e506ed72268f53796b66.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.417,5.895,530.16,541.473,,nan,nan
+1,519,rust/IMG_20210917_095547_jpg.rf.50f8ebece6f3d8fc36218470e9c99bc8.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.487,5.525,523.303,534.316,,nan,nan
+1,520,rust/IMG_20210917_095547_jpg.rf.d3cdd959bd0f3d4e79192d43881beaa6.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.52,5.709,598.552,609.782,,nan,nan
+1,521,rust/IMG_20210917_095610_jpg.rf.4a5f6d73947e3abb4cce03095785a9ad.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.854,5.497,550.074,561.425,,nan,nan
+1,522,rust/IMG_20210917_095610_jpg.rf.62a7af37a8a8c046f066d8eb6000384c.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.801,5.556,530.178,541.535,,nan,nan
+1,523,rust/IMG_20210917_095610_jpg.rf.f6c9180625f158c16c42c4d99899894b.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,6.073,5.459,525.552,537.083,,nan,nan
+1,524,rust/IMG_20210917_095611_BURST1_jpg.rf.05529c95f30b328099e1ec4598d0d02e.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.689,5.492,532.548,543.729,,nan,nan
+1,525,rust/IMG_20210917_095611_BURST1_jpg.rf.bebad7433d6a9c4eccf856a3900cb1b0.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.746,5.489,530.266,541.501,78.4,nan,nan
+1,526,rust/IMG_20210917_095611_BURST1_jpg.rf.c24c73cb76c0c760f41300779a74953f.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.482,5.594,533.199,544.275,,nan,nan
+1,527,rust/IMG_20210917_095611_BURST2_jpg.rf.4ac8b015a8d75859d920fc11c718aee5.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.623,5.433,525.154,536.21,,nan,nan
+1,528,rust/IMG_20210917_095611_BURST2_jpg.rf.603a1b584ff5e0221959c14f154ba3d7.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.726,5.585,537.145,548.455,,nan,nan
+1,529,rust/IMG_20210917_095611_BURST2_jpg.rf.95bac2880ebf50dec281cd97349c42d2.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.619,5.593,535.327,546.539,,nan,nan
+1,530,rust/IMG_20210917_095611_BURST3_jpg.rf.1c967c45cf505d44f71e7c769a57fb63.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.663,5.631,610.348,621.641,,nan,nan
+1,531,rust/IMG_20210917_095611_BURST3_jpg.rf.ba4f70a4bfbffde5118b7c9e8dba7aef.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.318,5.782,549.54,560.64,,nan,nan
+1,532,rust/IMG_20210917_095611_BURST3_jpg.rf.f150611b2d1fe552a025816e961529c1.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.841,5.636,535.397,546.875,,nan,nan
+1,533,rust/IMG_20210917_095611_BURST4_jpg.rf.a2a55b0d2d10b13c41f261ce78727222.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.569,5.83,537.388,548.787,,nan,nan
+1,534,rust/IMG_20210917_095611_BURST4_jpg.rf.d65bd6d8beafe615e6bb8505dd908daf.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.723,5.499,530.737,541.96,,nan,nan
+1,535,rust/IMG_20210917_095611_BURST4_jpg.rf.e030e8b59a5ba6fe1a84c3a735c88356.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.574,5.576,535.871,547.021,,nan,nan
+1,536,rust/IMG_20210917_095616_BURST5_jpg.rf.35b450a256a93461840f17732b3f58ee.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.624,5.61,549.611,560.844,,nan,nan
+1,537,rust/IMG_20210917_095616_BURST5_jpg.rf.5543393dcd28a4671d8ba3b70e4732f0.jpg,Rust,Rust,Rust,0.99996,3e-05,0.99996,1e-05,5.614,5.818,539.604,551.036,,nan,nan
+1,538,rust/IMG_20210917_095616_BURST5_jpg.rf.8f5ee8d0975aed5c69e4dc39b4149760.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.753,5.747,555.997,567.497,,nan,nan
+1,539,rust/IMG_20210917_095651_BURST1_jpg.rf.31094d7851a1932499d0d1858dc62587.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.522,5.464,585.059,596.045,,nan,nan
+1,540,rust/IMG_20210917_095651_BURST1_jpg.rf.84ec3e6bd724471422b4a32f36919064.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.352,5.907,545.362,556.622,,nan,nan
+1,541,rust/IMG_20210917_095651_BURST1_jpg.rf.b31dbd2b637b4c60e6bcd0dd6491b921.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.653,8.316,532.813,546.782,,nan,nan
+1,542,rust/IMG_20210917_095651_BURST2_jpg.rf.0eb1ed87382178d05cdabbc27ffd5c66.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.606,5.761,532.068,543.435,,nan,nan
+1,543,rust/IMG_20210917_095651_BURST2_jpg.rf.c77b148bcdce1ba209156a96b6484849.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,6.168,5.793,524.77,536.731,,nan,nan
+1,544,rust/IMG_20210917_095651_BURST2_jpg.rf.d69c94d2c35f752a8b08ff011ae37836.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.706,5.65,522.277,533.632,,nan,nan
+1,545,rust/IMG_20210917_095651_BURST3_jpg.rf.143b8d592004382ad866f80546aedd54.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,9.652,9.446,666.904,686.001,,nan,nan
+1,546,rust/IMG_20210917_095651_BURST3_jpg.rf.7ff9eb5b7ce8be1b78e450533a303e14.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.196,5.507,538.478,550.181,,nan,nan
+1,547,rust/IMG_20210917_095651_BURST3_jpg.rf.cd42ef701584dbb400b3576aab6b3e3e.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.546,5.757,530.045,541.349,,nan,nan
+1,548,rust/IMG_20210917_095736_BURST6_jpg.rf.962070c118a05545859a07ee694e794d.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.786,5.501,588.727,600.014,,nan,nan
+1,549,rust/IMG_20210917_095736_BURST6_jpg.rf.f1e9d449e350a99e28795b7bbbde70d0.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.235,5.637,534.394,546.266,,nan,nan
+1,550,rust/IMG_20210917_095736_BURST6_jpg.rf.f6e7a73cd9b81b2455f34e0fd4ce31c9.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.703,5.838,524.368,535.91,76.4,nan,nan
+1,551,rust/IMG_20210917_095813_BURST5_jpg.rf.2c5d15d086e96d256abf1813bbe85562.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.585,5.587,550.959,562.131,,nan,nan
+1,552,rust/IMG_20210917_095813_BURST5_jpg.rf.31bbf26c4a7e64fbe2574ad982d67a39.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.535,5.444,541.285,552.264,,nan,nan
+1,553,rust/IMG_20210917_095813_BURST5_jpg.rf.c8451017dd112ce60df95e064cc1fcbf.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.569,5.83,540.599,551.998,,nan,nan
+1,554,rust/IMG_20210917_095821_BURST6_jpg.rf.52f0f1fa0d2a766a438c25737d150d4a.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.58,5.669,531.183,542.432,,nan,nan
+1,555,rust/IMG_20210917_095821_BURST6_jpg.rf.ae3e883e32b11760880c8a746f38fc65.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.62,5.506,535.433,546.56,,nan,nan
+1,556,rust/IMG_20210917_095821_BURST6_jpg.rf.eddc2449e5f3773a69d2ebef9257bc91.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.641,5.438,570.37,581.448,,nan,nan
+1,557,rust/IMG_20210917_095859_BURST7_jpg.rf.4e19cbca0e9fba0c671ac1c5bbe309a7.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.57,5.627,604.972,616.169,,nan,nan
+1,558,rust/IMG_20210917_095859_BURST7_jpg.rf.91ca4091b24a3765a2f82769df236949.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.597,5.595,558.961,570.153,,nan,nan
+1,559,rust/IMG_20210917_095859_BURST7_jpg.rf.f8cdaea60eb96c77c3140c9c074394ba.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,0.0,5.669,5.912,533.225,544.806,,nan,nan
+1,560,rust/IMG_20210917_100046_jpg.rf.68226930a8d5ebe838dffc410d0d8197.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.833,5.623,526.766,538.222,,nan,nan
+1,561,rust/IMG_20210917_100046_jpg.rf.82b411d3167b933f1651b9f1af4137fe.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.836,5.398,534.783,546.017,,nan,nan
+1,562,rust/IMG_20210917_100046_jpg.rf.a7cdf7e4973da5c4821ba3fa374c6402.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,5.967,5.576,1210.437,1221.98,,nan,nan
+1,563,healthy/20210825_095630_jpg.rf.b7c1f56803a421296fe49aa28b226fe8.jpg,Healthy,Healthy,Healthy,0.99984,0.00011,5e-05,0.99984,5.84,5.688,609.681,621.21,,nan,nan
+1,564,rust/20201022_095615_jpg.rf.87c2697ea601fff9a8669421ba539988.jpg,Rust,Rust,Rust,0.99994,5e-05,0.99994,1e-05,5.904,5.669,641.0,652.572,,nan,nan
+1,565,rust/20210917_102240_jpg.rf.c27e5ac465c4720e41b9f8570f189b71.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.805,5.648,562.4,573.853,,nan,nan
+1,566,rust/20210917_102241_jpg.rf.aca835af7d888bcacd7a1c4b637356f1.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.701,5.598,543.658,554.957,,nan,nan
+2,0,downy/Copy-of-IMG20210827103809_jpg.rf.4c2156b3db6341ec1e13622a0d004b0f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.602,5.746,546.613,557.961,77.4,nan,nan
+2,1,downy/Copy-of-IMG20210827104504_jpg.rf.d455806e1d068b770e8de56b2881bd73.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.251,5.511,530.728,541.49,,nan,nan
+2,2,downy/IMG_20210827_104448_jpg.rf.243f2b8e310e53318864903049a75fdd.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,2e-05,5.434,5.602,531.035,542.071,,nan,nan
+2,3,downy/IMG_20210827_104611_jpg.rf.0bc42a51945fd356f8511d1d70c7768b.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99985,0.99985,9e-05,6e-05,5.635,5.779,961.502,972.917,,nan,nan
+2,4,downy/IMG_20210827_105024_jpg.rf.fdbc2f7d239eba1917475e44ecb8575c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9997,0.9997,2e-05,0.00028,5.764,5.581,553.051,564.395,,nan,nan
+2,5,downy/IMG_20210827_105029_jpg.rf.f038f3d29313d493d9a1c528bbdfa6ed.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99979,0.99979,2e-05,0.00019,5.767,5.53,644.848,656.145,,nan,nan
+2,6,downy/IMG_20210827_105134_jpg.rf.7fce8f7df017dbde95ed293797a64d5f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,9e-05,5e-05,5.89,5.658,598.26,609.808,,nan,nan
+2,7,downy/IMG_20210827_105223_jpg.rf.65a67150d3a05821e6a194fafb5e7b9e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.48,5.477,554.261,565.219,,nan,nan
+2,8,healthy/20210825_095922_jpg.rf.53997165069f20fe9ea2514345e59886.jpg,Healthy,Healthy,Healthy,0.9998,0.00011,9e-05,0.9998,6.584,5.477,537.242,549.303,,nan,nan
+2,9,healthy/20210825_095950_jpg.rf.19f359c760d96e39c1acf5284826f6e6.jpg,Healthy,Healthy,Healthy,0.9998,0.00014,6e-05,0.9998,6.196,5.469,536.839,548.503,,nan,nan
+2,10,healthy/20210825_100009_jpg.rf.d514fb1880578cf82850f00a481a1461.jpg,Healthy,Healthy,Healthy,0.99816,0.0018,4e-05,0.99816,5.684,5.475,889.971,901.131,,nan,nan
+2,11,healthy/20210827_111245_jpg.rf.f76d55e64a3091b42f5d8bb347eedb32.jpg,Healthy,Healthy,Healthy,0.99984,0.0001,6e-05,0.99984,19.211,23.459,570.419,613.089,,nan,nan
+2,12,healthy/20210827_111256_jpg.rf.d8799fe82bb007d9e278b66dd9304f7c.jpg,Healthy,Healthy,Healthy,0.99951,0.00035,0.00014,0.99951,5.713,6.094,545.791,557.598,,nan,nan
+2,13,healthy/20210827_111442_jpg.rf.1eb964e523ff9ddf5e6c0c03c30c0db5.jpg,Healthy,Healthy,Healthy,0.99985,8e-05,7e-05,0.99985,5.337,5.679,553.439,564.454,,nan,nan
+2,14,healthy/20210827_111443_jpg.rf.2a3555c2dfc21a53029ecf223967ddfe.jpg,Healthy,Healthy,Healthy,0.99983,0.00013,4e-05,0.99983,5.403,5.752,595.778,606.933,,nan,nan
+2,15,healthy/20210827_111811_jpg.rf.4ecc8ece266d23efa1b5e5d5c3f6a42b.jpg,Healthy,Healthy,Healthy,0.99983,8e-05,9e-05,0.99983,5.36,5.706,554.599,565.665,,nan,nan
+2,16,healthy/20210827_112012_jpg.rf.0cd1646bb43f0c66dc89fc80699f1bc8.jpg,Healthy,Healthy,Healthy,0.99942,0.00054,4e-05,0.99942,5.311,5.538,549.514,560.362,,nan,nan
+2,17,rust/20150428_101847_jpg.rf.a7ebb28e791c76d0ee01ad4747fac6bf.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.673,5.441,532.98,544.094,,nan,nan
+2,18,rust/20150429_093849_jpg.rf.68e9fc0cad7d7385002b4f95504adc99.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.281,5.462,531.139,541.882,,nan,nan
+2,19,rust/20150429_093955_jpg.rf.a48c2ac7c3ae0046498581bbc3319d30.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,0.0,5.527,5.591,538.239,549.357,,nan,nan
+2,20,rust/20201019_091956_jpg.rf.93c822e19c12d7f7789dd04c9879d834.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,0.0,5.661,5.724,562.47,573.855,,nan,nan
+2,21,rust/20201019_092348_jpg.rf.fce0f1839074051aada5135566d8f26c.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.858,5.5,552.917,564.276,,nan,nan
+2,22,rust/20201019_092543_jpg.rf.9c843233a6144bb84c6a09b2ba97160d.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.637,5.633,567.473,578.743,,nan,nan
+2,23,rust/20210708_093629_jpg.rf.d93b699bbdb444317153b663ef9bff58.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,0.0,5.846,5.483,638.699,650.028,,nan,nan
+2,24,rust/20210708_094302_jpg.rf.00ee105831a34773b60a048243d1ce19.jpg,Rust,Rust,Rust,0.99998,2e-05,0.99998,1e-05,6.442,5.888,554.77,567.1,,nan,nan
+2,25,rust/20210831_093814_jpg.rf.ba255f807b48b9f97845f3588bef1ed5.jpg,Rust,Rust,Rust,0.99997,3e-05,0.99997,1e-05,5.979,5.663,545.195,556.837,78.4,nan,nan
+2,26,rust/20210917_095114_jpg.rf.2a42bc4d5fad261dab5046dccf939be0.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.685,6.352,622.142,634.178,,nan,nan
+2,27,rust/20210917_095235_jpg.rf.680c37c4c828c86ca9070097b57634e6.jpg,Rust,Rust,Rust,0.99995,3e-05,0.99995,2e-05,6.046,5.544,554.441,566.031,,nan,nan
+2,28,rust/20210917_095450_jpg.rf.abb5dd3266c75df6ddedd96bdda5bd80.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,6.116,5.878,535.102,547.096,,nan,nan
+2,29,rust/20210917_095539_jpg.rf.4079c7ba34bc9fbc93341c68123bb908.jpg,Rust,Rust,Rust,0.99997,2e-05,0.99997,1e-05,5.736,5.734,858.822,870.292,,nan,nan
+2,30,rust/20210917_095635_jpg.rf.d5fe5e8444eec9ba96537a5cab72f449.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.739,5.772,560.205,571.715,,nan,nan
+2,31,rust/20210917_095856_jpg.rf.919aacc44e165bc114f3742c3d2ff53b.jpg,Rust,Rust,Rust,0.99998,1e-05,0.99998,1e-05,5.714,5.663,640.174,651.552,,nan,nan
+2,32,downy/20150410_093724-1-_jpg.rf.92b8845ffbd937822fef93de335e89d0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99943,0.99943,0.00054,3e-05,5.365,5.628,556.935,567.928,,nan,nan
+2,33,downy/20150410_093724-1-_jpg.rf.a12a33143c59422eb227c282428153ae.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99954,0.99954,0.00043,3e-05,5.642,5.673,551.464,562.779,,nan,nan
+2,34,downy/20150410_093724-1-_jpg.rf.cf75dc4614c279cdbb14bba46d7dd605.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99953,0.99953,0.00043,4e-05,5.554,5.643,547.326,558.523,,nan,nan
+2,35,downy/20150410_093735_jpg.rf.19cb234e9d1114ce8da8cc0269c994e2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.667,5.627,581.854,593.148,,nan,nan
+2,36,downy/20150410_093735_jpg.rf.c3e9ba6f4c53d1356244f220ced5a46d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99978,0.99978,0.00019,3e-05,5.545,6.254,540.597,552.396,,nan,nan
+2,37,downy/20150410_093735_jpg.rf.f252ef006cfff98f134c6320717ac777.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,6e-05,2e-05,5.739,5.525,534.354,545.618,,nan,nan
+2,38,downy/20210824_094557-0-_jpg.rf.1fb4ae0f8f448a75ceeea7f8f410be94.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,0.0001,2e-05,6.005,5.542,556.131,567.677,,nan,nan
+2,39,downy/20210824_094557-0-_jpg.rf.478de66fe6b260f3f9cdeeaf97d8c190.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,6e-05,3e-05,7.938,5.585,535.297,548.819,,nan,nan
+2,40,downy/20210824_094557-0-_jpg.rf.84d584f822b66b6c6bd846eb9278342c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,6e-05,2e-05,6.046,5.718,592.789,604.553,,nan,nan
+2,41,downy/20210824_094939_jpg.rf.12ac8a53f45732a42e1431352bd93f02.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,9e-05,5e-05,5.751,5.633,537.556,548.94,,nan,nan
+2,42,downy/20210824_094939_jpg.rf.a69213ec3f1f8ae0eb3dfc64dbeb3e6a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,9e-05,4e-05,5.762,5.574,534.54,545.875,,nan,nan
+2,43,downy/20210824_094939_jpg.rf.c94b47a55860b643bac6be855ddb9692.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,8e-05,4e-05,5.596,5.454,527.153,538.203,,nan,nan
+2,44,downy/20210824_095007_jpg.rf.60c34585c4c85a060434e95017632d94.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,2e-05,6e-05,5.258,5.545,537.394,548.197,,nan,nan
+2,45,downy/20210824_095007_jpg.rf.d797d62493274649cb41e28b71093159.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,2e-05,6e-05,5.2,5.523,550.207,560.93,,nan,nan
+2,46,downy/20210824_095007_jpg.rf.e71d1c50de5cc267b880463e5eda5267.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,2e-05,0.00012,5.171,5.495,531.561,542.227,,nan,nan
+2,47,downy/20210824_095054_jpg.rf.7303a51a7cf473923a826aef694ecf7c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,2e-05,5.254,5.477,539.576,550.307,,nan,nan
+2,48,downy/20210824_095054_jpg.rf.c26591f7e61b32a872d6efbd1976b359.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.262,5.779,551.587,562.628,,nan,nan
+2,49,downy/20210824_095054_jpg.rf.ffa186fab84220a2bbaf0748f7fd233a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,3e-05,5.206,5.801,603.287,614.293,,nan,nan
+2,50,downy/20210825_093358_jpg.rf.343b8745a44d4fa110e9f3fa2c513112.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.711,5.54,534.649,545.9,77.9,nan,nan
+2,51,downy/20210825_093358_jpg.rf.6d6d8ea17ac8ba773e2c21bf805f7e49.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99987,0.99987,0.00011,2e-05,5.952,5.512,547.924,559.387,,nan,nan
+2,52,downy/20210825_093358_jpg.rf.c3a6591b70f29769e5e97065cb983149.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,6e-05,2e-05,5.921,5.556,525.694,537.172,,nan,nan
+2,53,downy/20210827_091754_jpg.rf.0d7359d2335be9b55b9d57e1e34f9a6a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,9e-05,2e-05,6.32,5.43,532.853,544.604,,nan,nan
+2,54,downy/20210827_091754_jpg.rf.c3588b40d29d736cdc41eaae77a71fc8.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,9e-05,2e-05,6.248,5.585,532.198,544.031,,nan,nan
+2,55,downy/20210827_091754_jpg.rf.e86b6fbd6ede5b2668f12f3b10aafbee.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,8e-05,2e-05,6.07,5.696,550.569,562.335,,nan,nan
+2,56,downy/20210827_093724_jpg.rf.27913e9b47e895091ab455199b2d35c6.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.589,5.834,558.065,569.487,,nan,nan
+2,57,downy/20210827_093724_jpg.rf.2e7d336840d690c474c79e95de52369c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,3e-05,5.523,9.916,539.887,555.326,,nan,nan
+2,58,downy/20210827_093724_jpg.rf.e24d355248d029e229ab37260b6a209f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.525,5.8,598.859,610.185,,nan,nan
+2,59,downy/20210827_093803_jpg.rf.680b62f14ca79498f056f6cfe9104f89.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,5e-05,5e-05,6.002,5.419,531.294,542.716,,nan,nan
+2,60,downy/20210827_093803_jpg.rf.9efe8a9ef1fdb5ff79fb0064ef5773ff.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,5e-05,6.113,6.002,532.686,544.801,,nan,nan
+2,61,downy/20210827_093803_jpg.rf.fc1ae9bc84c94625038f291db53892dd.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,4e-05,4e-05,6.091,5.445,523.329,534.865,,nan,nan
+2,62,downy/20210827_100641_jpg.rf.193ad4cd027745866d2314d155550026.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99985,0.99985,0.00013,2e-05,5.643,5.693,534.669,546.005,,nan,nan
+2,63,downy/20210827_100641_jpg.rf.5cc6f990460d2d5e12ba71bf4da18ff2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,9e-05,2e-05,5.603,5.553,670.296,681.452,,nan,nan
+2,64,downy/20210827_100641_jpg.rf.f14da3d425df1e2ff4030458e80aae21.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,7e-05,2e-05,5.961,6.299,530.308,542.569,,nan,nan
+2,65,downy/20210827_101238_jpg.rf.0b4d3fdc9c8ffb5629a80ddb01b113b9.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.614,5.695,534.745,546.053,,nan,nan
+2,66,downy/20210827_101238_jpg.rf.5e4a8502d46c96a9387946755db096a2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,3e-05,5.653,5.459,529.781,540.893,,nan,nan
+2,67,downy/20210827_101238_jpg.rf.9d955fb9726ae1dfcfb3e62ecfd3a54b.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,2e-05,6.116,5.493,591.715,603.324,,nan,nan
+2,68,downy/20210827_102122_jpg.rf.3f7676a17c1d5d6de1a2261e4812559a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.48,6.324,535.0,546.804,,nan,nan
+2,69,downy/20210827_102122_jpg.rf.aba2f281f11585530d42eb3a3bc97808.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.5,5.571,553.802,564.872,,nan,nan
+2,70,downy/20210827_102122_jpg.rf.f5fc7ef041044cbaf296db6664c6497d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.41,5.789,527.891,539.089,,nan,nan
+2,71,downy/20210827_102152_jpg.rf.068a1de174471b927b0e8338caaf06cc.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99959,0.99959,0.00037,4e-05,5.712,5.738,523.179,534.628,,nan,nan
+2,72,downy/20210827_102152_jpg.rf.a74bfdd2112399842ce4031fb2bf112c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99945,0.99945,0.0005,5e-05,5.819,5.482,530.641,541.942,,nan,nan
+2,73,downy/20210827_102152_jpg.rf.c000d962ec6b0806b1004c47d5a24c0f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99912,0.99912,0.00083,5e-05,5.884,5.639,537.926,549.449,,nan,nan
+2,74,downy/20210827_103037_jpg.rf.11b79b378498c085c35720f263076480.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,2e-05,5e-05,5.286,5.489,562.725,573.5,,nan,nan
+2,75,downy/20210827_103037_jpg.rf.4235235fb822a788a37550b39dcf353e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.286,5.616,528.879,539.78,77.9,nan,nan
+2,76,downy/20210827_103037_jpg.rf.bc72694e2d6c75b172ea51778bb58a81.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,2e-05,4e-05,5.339,5.621,596.631,607.591,,nan,nan
+2,77,downy/20210827_103319_jpg.rf.5bc8bdc0e7b561cd18456d57e5357a60.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,3e-05,8e-05,5.285,5.68,527.102,538.067,,nan,nan
+2,78,downy/20210827_103319_jpg.rf.89317fe8fc8082abbfea9f53fe70c53d.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9999,0.9999,3e-05,7e-05,5.298,6.302,544.817,556.417,,nan,nan
+2,79,downy/20210827_103319_jpg.rf.b8cbf2f94b547e3205fce897ea94855f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,3e-05,6e-05,5.267,5.646,531.888,542.801,,nan,nan
+2,80,downy/20210827_104748_jpg.rf.406d334ab7cbd559b761f59b022bcbe0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99969,0.99969,0.00025,6e-05,7.166,8.667,529.403,545.236,,nan,nan
+2,81,downy/20210827_104748_jpg.rf.53a9fad60b26a983d25014b5501485f5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,7e-05,6e-05,5.891,5.464,529.402,540.757,,nan,nan
+2,82,downy/20210827_104748_jpg.rf.c817369f2690332454713f5900c80aa2.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99983,0.99983,7e-05,0.0001,5.824,5.622,534.369,545.816,,nan,nan
+2,83,downy/20210831_095043_jpg.rf.1d38f30f11a423da10bfffbd5bd9fcc5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.703,6.015,529.931,541.649,,nan,nan
+2,84,downy/20210831_095043_jpg.rf.f3a41789ea1e7242c3e720fd2fae5b8f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.767,5.468,551.454,562.688,,nan,nan
+2,85,downy/20210831_095043_jpg.rf.f51e0b2289338aedfa404c7b279ca8fa.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,6.324,7.614,596.459,610.397,,nan,nan
+2,86,downy/Copy-of-20210827_102655_jpg.rf.158ceacd46b1e24edc6cf2b61fdf1087.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9982,0.9982,4e-05,0.00176,5.368,6.637,535.326,547.332,,nan,nan
+2,87,downy/Copy-of-20210827_102655_jpg.rf.3cc6d3e67faa7500fbe2372a14d1decc.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99723,0.99723,4e-05,0.00273,5.478,5.659,549.638,560.775,,nan,nan
+2,88,downy/Copy-of-20210827_102655_jpg.rf.c33e5480ef1ff6b33d8b71f3c1dac987.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99923,0.99923,3e-05,0.00075,5.271,5.873,546.369,557.513,,nan,nan
+2,89,downy/Copy-of-IMG_20210827_104334_jpg.rf.56ad80940ed7499c91395095bdddad87.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.441,5.554,532.205,543.2,,nan,nan
+2,90,downy/Copy-of-IMG_20210827_104334_jpg.rf.928735e1a76d4fd012312b7d253267a6.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.46,5.458,538.852,549.771,,nan,nan
+2,91,downy/Copy-of-IMG_20210827_104334_jpg.rf.f099b991ac1d086d843e93e228104f65.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.865,6.418,752.6,764.883,,nan,nan
+2,92,downy/Copy-of-IMG_20210827_104421_jpg.rf.38a4df01042d41d343bf6458dcfa8332.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.492,5.454,560.689,571.635,,nan,nan
+2,93,downy/Copy-of-IMG_20210827_104421_jpg.rf.7799ca839cd17be3df06defe708ab7d8.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,2e-05,3e-05,5.591,5.496,595.861,606.948,,nan,nan
+2,94,downy/Copy-of-IMG_20210827_104421_jpg.rf.e05d4f057e7450992b5bdc8e40854791.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.576,5.782,575.175,586.533,,nan,nan
+2,95,downy/Copy-of-IMG_20210827_104807_jpg.rf.cf0e89f7dc7e47ff5835f8960c06c73a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.523,5.431,550.394,561.348,,nan,nan
+2,96,downy/Copy-of-IMG_20210827_104807_jpg.rf.d1229a0c63040a5a34b3cd7bdb255082.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,4e-05,2e-05,5.452,5.822,546.539,557.813,,nan,nan
+2,97,downy/Copy-of-IMG_20210827_104807_jpg.rf.e45858d8c18143e34b59d7664e196567.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.357,5.694,530.306,541.358,,nan,nan
+2,98,downy/Copy-of-IMG_20210827_105041-2-_jpg.rf.0e000aab8cfad0cd7c0545c05555cdff.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.436,7.331,530.189,542.956,,nan,nan
+2,99,downy/Copy-of-IMG_20210827_105041-2-_jpg.rf.77254d917b0c01000fdaac7a6d6e1636.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.461,5.628,529.99,541.078,,nan,nan
+2,100,downy/Copy-of-IMG_20210827_105041-2-_jpg.rf.e10428e6bead35b867dcc997e375e7ba.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,4e-05,5.493,5.461,526.297,537.251,78.4,nan,nan
+2,101,downy/Copy-of-IMG_20210827_105155_jpg.rf.2b35358d40513e0da3df4ec40198bdea.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.193,5.567,523.281,534.042,,nan,nan
+2,102,downy/Copy-of-IMG_20210827_105155_jpg.rf.2bcfec78e7d607bedd831f6892e0eac7.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.299,5.528,522.219,533.046,,nan,nan
+2,103,downy/Copy-of-IMG_20210827_105155_jpg.rf.716cbcf91e94e9eb8e4306ab25cdf93c.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,2e-05,5.224,5.59,592.1,602.914,,nan,nan
+2,104,downy/Copy-of-IMG_20210827_105157-2-_jpg.rf.532946c2f30a9ff334d916e7c1e9eca5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,4e-05,5.258,5.634,539.15,550.041,,nan,nan
+2,105,downy/Copy-of-IMG_20210827_105157-2-_jpg.rf.7f5c7ed5b15a3a10e5caba33a90945d4.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,2e-05,3e-05,5.375,5.516,531.336,542.227,,nan,nan
+2,106,downy/Copy-of-IMG_20210827_105157-2-_jpg.rf.897b975851be6cd394697ffe74ca6f48.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99995,0.99995,3e-05,3e-05,5.258,5.599,526.137,536.994,,nan,nan
+2,107,downy/IMG20210827102835-2-_jpg.rf.088aee477bcb8d0aede422145dbd42c0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.88599,0.88599,0.00015,0.11386,5.475,5.502,536.71,547.686,,nan,nan
+2,108,downy/IMG20210827102835-2-_jpg.rf.5057a5ff391e94397b99e76d73c2696f.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.85789,0.85789,0.00014,0.14197,5.648,5.55,956.027,967.224,,nan,nan
+2,109,downy/IMG20210827102835-2-_jpg.rf.805a5ca43f861d6d2232c5f79c91e8e3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.91176,0.91176,0.00014,0.0881,13.534,25.071,1044.962,1083.567,,nan,nan
+2,110,downy/IMG20210827104047_jpg.rf.4e69947d9bf107dc8125149051e48b50.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.33,5.703,603.586,614.619,,nan,nan
+2,111,downy/IMG20210827104047_jpg.rf.9e44778c416fcc9df6036fe748961e02.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.466,5.561,531.966,542.993,,nan,nan
+2,112,downy/IMG20210827104047_jpg.rf.e0224ac5de32a393da82eae32f68f694.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.451,5.459,537.662,548.572,,nan,nan
+2,113,downy/IMG20210827104518_jpg.rf.36238c044ba1ed39536db2c35f0d7492.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.784,5.808,550.885,562.476,,nan,nan
+2,114,downy/IMG20210827104518_jpg.rf.55aa46124c943cd8e492997fb5852fde.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.743,5.452,549.129,560.324,,nan,nan
+2,115,downy/IMG20210827104518_jpg.rf.9a7807a7b05665e72e7d13555cc57d97.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,2e-05,5.808,5.621,544.506,555.935,,nan,nan
+2,116,downy/IMG20210827104740_jpg.rf.408b967e3a627b981b74779d22ccf251.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,2e-05,5e-05,5.46,5.721,913.142,924.322,,nan,nan
+2,117,downy/IMG20210827104740_jpg.rf.76d9dfb74596fdc2a4b2dc72e6f12489.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,6e-05,5.297,5.643,573.512,584.452,,nan,nan
+2,118,downy/IMG20210827104740_jpg.rf.c23de0f7cd2edffb4a1ee59ff2a0e489.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,3e-05,5e-05,5.35,5.677,567.908,578.935,,nan,nan
+2,119,downy/IMG20210827104745_jpg.rf.0381276ebcf8b6ee2a380ae80cbaa94e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,3e-05,5e-05,5.679,5.648,584.856,596.183,,nan,nan
+2,120,downy/IMG20210827104745_jpg.rf.acd4d98559b25b036a79c0a5ab494dda.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,4e-05,4e-05,5.402,5.502,542.757,553.661,,nan,nan
+2,121,downy/IMG20210827104745_jpg.rf.ba11620ed1ccb0ed8319dc909d3f98f3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99991,0.99991,5e-05,5e-05,5.435,6.033,546.623,558.091,,nan,nan
+2,122,downy/IMG20210827105258_jpg.rf.086dc05e1a9a0781bcb75cd5c961f9e0.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,2e-05,5.917,5.455,619.339,630.711,,nan,nan
+2,123,downy/IMG20210827105258_jpg.rf.126ccac21a3feee4c79c2c53f04152bb.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,5e-05,3e-05,5.793,5.618,536.5,547.911,,nan,nan
+2,124,downy/IMG20210827105258_jpg.rf.47364f771e4b8a490695eedaccfebe87.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.769,5.954,922.232,933.956,,nan,nan
+2,125,downy/IMG20210827105434_jpg.rf.3e2637b134119ce63a1fab5b90f957cd.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,2e-05,5.449,5.659,539.504,550.612,78.4,nan,nan
+2,126,downy/IMG20210827105434_jpg.rf.aea8a7d574f297f3c5ffef6e8cc7fdc9.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,5e-05,2e-05,5.384,5.58,600.202,611.167,,nan,nan
+2,127,downy/IMG20210827105434_jpg.rf.c027fbe7e2e9618ce04c4912c5cb3e7e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99989,0.99989,8e-05,3e-05,6.568,15.333,570.367,592.268,,nan,nan
+2,128,downy/IMG20210827110315_jpg.rf.379bd25e13746035e606b98bbb6925e5.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,2e-05,5.79,5.629,566.59,578.009,,nan,nan
+2,129,downy/IMG20210827110315_jpg.rf.7ff9be6b8f58b3a5f2861bfc2847b87e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,4e-05,3e-05,5.837,6.108,770.262,782.207,,nan,nan
+2,130,downy/IMG20210827110315_jpg.rf.c69ad29b46c7c994b836575693b703a7.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,5e-05,3e-05,5.786,6.75,554.655,567.191,,nan,nan
+2,131,downy/IMG_20210827_100333_jpg.rf.0c08bf5aaa6e3ebf0706b81e0146fa08.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99988,0.99988,7e-05,6e-05,5.516,5.73,930.542,941.788,,nan,nan
+2,132,downy/IMG_20210827_100333_jpg.rf.1fc80518b4a6158917e703c559e6c74a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99976,0.99976,0.00013,0.0001,5.37,5.677,542.825,553.872,,nan,nan
+2,133,downy/IMG_20210827_100333_jpg.rf.7bfcc597a2806d4ed7c94e7f10cdd8ed.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99981,0.99981,0.00014,6e-05,5.534,5.503,545.112,556.149,,nan,nan
+2,134,downy/IMG_20210827_100613_jpg.rf.1dd59a3bfe25eea48f8e8786aafb306b.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.9994,0.9994,0.00057,3e-05,5.6,5.559,576.637,587.796,,nan,nan
+2,135,downy/IMG_20210827_100613_jpg.rf.310a2d7c6be29b17ea6de6b4eaface78.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99986,0.99986,0.00011,3e-05,5.779,5.575,588.184,599.539,,nan,nan
+2,136,downy/IMG_20210827_100613_jpg.rf.9c1076f39b3d36c2ea4016350fb23d42.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99977,0.99977,0.00021,3e-05,5.62,5.497,540.553,551.67,,nan,nan
+2,137,downy/IMG_20210827_101223_jpg.rf.a08b2ffb4f90ce7d7e32b10559e3a59a.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,4e-05,5.529,5.63,527.179,538.337,,nan,nan
+2,138,downy/IMG_20210827_101223_jpg.rf.a5cd08b9e2b2d3dac1fec9a3ebfbfa18.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99994,0.99994,3e-05,3e-05,5.61,5.481,691.255,702.345,,nan,nan
+2,139,downy/IMG_20210827_101223_jpg.rf.dd22c5a41af258b27c8f9cdad2fc35d3.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99992,0.99992,4e-05,4e-05,13.795,10.083,737.977,761.855,,nan,nan
+2,140,downy/IMG_20210827_101510_jpg.rf.778da9a5cac5208417ab0a490a5a784e.jpg,Downy Mildew,Downy Mildew,Downy Mildew,0.99993,0.99993,4e-05,3e-05,5.407,5.747,556.535,567.689,,nan,nan

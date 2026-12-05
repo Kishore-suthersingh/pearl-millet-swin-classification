@@ -1,0 +1,1 @@
+step 1 rc=0 72.8 min: scripts/13b_kfold_trainval.py --data_root /kaggle/input/datasets/kishoresutharsingh/pearl-millet-cls --epochs 15 --batch_size 16 --lr 1e-4 --seed 42 --img_size 224 --num_workers 2 --out_dir runs/kfold_trainval --folds 5 --compare none

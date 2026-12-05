@@ -1,0 +1,44 @@
+{
+  "onnx": "cls_full_rerun.onnx",
+  "onnx_sha256": "d4f4d21228c234b6f41e56545ae38a859099982babbd5e87187f308788c4f26e",
+  "threads": 4,
+  "warmup": 30,
+  "n_images": 567,
+  "n_sessions": 2,
+  "model_load_ms": 1408.0,
+  "rss_before_model_mb": 55.9,
+  "rss_after_model_load_mb": 230.3,
+  "power_measured": false,
+  "sessions": [
+    {
+      "session": 1,
+      "n_images": 567,
+      "complete": true,
+      "soc_temp_start_c": 64.3,
+      "soc_temp_end_c": 76.4,
+      "soc_temp_max_c": 78.4,
+      "peak_rss_mb": 288.8,
+      "throttled": "0x0"
+    },
+    {
+      "session": 2,
+      "n_images": 141,
+      "complete": false,
+      "soc_temp_start_c": 77.4,
+      "soc_temp_end_c": 78.4,
+      "soc_temp_max_c": 78.4,
+      "peak_rss_mb": 288.8,
+      "throttled": "0x0"
+    }
+  ],
+  "note": "Run stopped by the user during session 2 (141 of 567 images); peak RSS and model-load time measured in a separate 60-image run (memory.json); throttling read with vcgencmd during and after the run (0x0).",
+  "device": "Raspberry Pi 5 Model B ",
+  "kernel": "6.18.65+rpt-rpi-v8",
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "python": "3.13.5",
+  "onnx_runtime": "1.32.0",
+  "opencv": "4.10.0",
+  "numpy": "2.2.4",
+  "cpu_cores": 4,
+  "ram_mb": 3788
+}

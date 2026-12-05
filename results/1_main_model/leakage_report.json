@@ -1,0 +1,29 @@
+{
+  "n_samples": 5486,
+  "n_groups": 1796,
+  "split_counts": {
+    "train": 4362,
+    "val": 557,
+    "test": 567
+  },
+  "per_class_counts": {
+    "train": {
+      "Rust": 1911,
+      "Downy Mildew": 1277,
+      "Healthy": 1174
+    },
+    "val": {
+      "Rust": 270,
+      "Downy Mildew": 159,
+      "Healthy": 128
+    },
+    "test": {
+      "Rust": 267,
+      "Downy Mildew": 158,
+      "Healthy": 142
+    }
+  },
+  "groups_in_multiple_splits": 0,
+  "hashes_in_multiple_splits": 0,
+  "leakage_free": true
+}

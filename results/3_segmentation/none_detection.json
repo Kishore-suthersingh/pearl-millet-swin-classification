@@ -1,0 +1,21 @@
+{
+  "n_test_images": 348,
+  "n_gt_boxes": 2202,
+  "n_pred_boxes": 1954,
+  "min_component_area_px": 16,
+  "map@0.5": 27.11,
+  "map@0.5:0.95": 13.63,
+  "ap_per_iou": {
+    "0.5": 27.11,
+    "0.55": 23.81,
+    "0.6": 21.28,
+    "0.65": 18.19,
+    "0.7": 15.02,
+    "0.75": 12.07,
+    "0.8": 8.46,
+    "0.85": 5.8,
+    "0.9": 3.22,
+    "0.95": 1.32
+  },
+  "note": "Detection-by-segmentation: boxes are connected components of the GT and predicted lesion masks; ASA-SAN has no dedicated box head."
+}

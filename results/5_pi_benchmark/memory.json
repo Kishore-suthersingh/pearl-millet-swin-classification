@@ -1,0 +1,7 @@
+{
+  "rss_before_model_mb": 55.9,
+  "rss_after_model_load_mb": 230.3,
+  "peak_rss_mb": 288.8,
+  "model_load_ms": 1408.0,
+  "inferences": 60
+}

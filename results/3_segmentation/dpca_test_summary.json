@@ -1,0 +1,61 @@
+{
+  "segmentation": {
+    "dice": 77.68759754881908,
+    "iou": 63.515715489136014,
+    "miou": 77.08103506271937,
+    "pixel_acc": 91.95619350919247,
+    "per_class_iou": [
+      90.64635463630273,
+      63.515715489136014
+    ]
+  },
+  "classification": {
+    "accuracy": 100.0,
+    "macro_precision": 33.33333333333333,
+    "macro_recall": 33.33333333333333,
+    "macro_f1": 33.33333333333333,
+    "per_class": {
+      "Lesion": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 348
+      },
+      "_": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Healthy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "auc": {
+      "Lesion": NaN,
+      "_": NaN,
+      "Healthy": NaN
+    },
+    "confusion_matrix": [
+      [
+        348,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "n_test": 348
+}

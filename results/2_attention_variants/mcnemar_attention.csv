@@ -1,0 +1,13 @@
+reference,model,ref_errors,model_errors,ref_right_model_wrong,ref_wrong_model_right,mcnemar_exact_p
+none,se,3,4,2,1,1.0
+none,eca,3,0,0,3,0.25
+none,cbam,3,2,2,3,1.0
+none,coord,3,0,0,3,0.25
+none,dpca,3,3,0,0,1.0
+none,cls_full (main DPCA),3,0,0,3,0.25
+dpca,none,3,3,0,0,1.0
+dpca,se,3,4,2,1,1.0
+dpca,eca,3,0,0,3,0.25
+dpca,cbam,3,2,2,3,1.0
+dpca,coord,3,0,0,3,0.25
+dpca,cls_full (main DPCA),3,0,0,3,0.25

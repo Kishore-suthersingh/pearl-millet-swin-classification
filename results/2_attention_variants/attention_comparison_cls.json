@@ -1,0 +1,68 @@
+[
+  {
+    "Attention": "NONE",
+    "Accuracy": 99.47,
+    "Precision": 99.31,
+    "Recall": 99.37,
+    "F1-score": 99.33,
+    "Params(M)": 27.52,
+    "GFLOPs": 9.01,
+    "Latency(ms)": 11.06,
+    "FPS": 90.4
+  },
+  {
+    "Attention": "DPCA",
+    "Accuracy": 99.47,
+    "Precision": 99.31,
+    "Recall": 99.37,
+    "F1-score": 99.33,
+    "Params(M)": 27.6,
+    "GFLOPs": 9.01,
+    "Latency(ms)": 11.63,
+    "FPS": 85.9
+  },
+  {
+    "Attention": "SE",
+    "Accuracy": 99.29,
+    "Precision": 99.12,
+    "Recall": 99.33,
+    "F1-score": 99.22,
+    "Params(M)": 27.6,
+    "GFLOPs": 9.01,
+    "Latency(ms)": 11.98,
+    "FPS": 83.5
+  },
+  {
+    "Attention": "ECA",
+    "Accuracy": 100.0,
+    "Precision": 100.0,
+    "Recall": 100.0,
+    "F1-score": 100.0,
+    "Params(M)": 27.52,
+    "GFLOPs": 9.01,
+    "Latency(ms)": 11.5,
+    "FPS": 87.0
+  },
+  {
+    "Attention": "CBAM",
+    "Accuracy": 99.65,
+    "Precision": 99.66,
+    "Recall": 99.66,
+    "F1-score": 99.66,
+    "Params(M)": 27.6,
+    "GFLOPs": 9.01,
+    "Latency(ms)": 11.66,
+    "FPS": 85.8
+  },
+  {
+    "Attention": "COORD",
+    "Accuracy": 100.0,
+    "Precision": 100.0,
+    "Recall": 100.0,
+    "F1-score": 100.0,
+    "Params(M)": 27.58,
+    "GFLOPs": 9.01,
+    "Latency(ms)": 12.51,
+    "FPS": 80.0
+  }
+]

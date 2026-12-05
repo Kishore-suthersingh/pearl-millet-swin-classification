@@ -1,0 +1,568 @@
+sample_id,true,pred,p_Downy Mildew,p_Rust,p_Healthy
+test/Downy_disease_mildew/Copy-of-IMG20210827103809_jpg.rf.4c2156b3db6341ec1e13622a0d004b0f,Downy Mildew,Downy Mildew,0.99998605,1.0051121e-05,3.9207303e-06
+test/Downy_disease_mildew/Copy-of-IMG20210827104504_jpg.rf.d455806e1d068b770e8de56b2881bd73,Downy Mildew,Downy Mildew,0.9999813,1.40639795e-05,4.6017167e-06
+test/Downy_disease_mildew/IMG_20210827_104448_jpg.rf.243f2b8e310e53318864903049a75fdd,Downy Mildew,Downy Mildew,0.9999697,2.6532514e-05,3.6831252e-06
+test/Downy_disease_mildew/IMG_20210827_104611_jpg.rf.0bc42a51945fd356f8511d1d70c7768b,Downy Mildew,Downy Mildew,0.99998343,1.1190927e-05,5.4010193e-06
+test/Downy_disease_mildew/IMG_20210827_105024_jpg.rf.fdbc2f7d239eba1917475e44ecb8575c,Downy Mildew,Downy Mildew,0.999982,1.0867809e-05,7.1551785e-06
+test/Downy_disease_mildew/IMG_20210827_105029_jpg.rf.f038f3d29313d493d9a1c528bbdfa6ed,Downy Mildew,Downy Mildew,0.9999815,1.2314835e-05,6.216523e-06
+test/Downy_disease_mildew/IMG_20210827_105134_jpg.rf.7fce8f7df017dbde95ed293797a64d5f,Downy Mildew,Downy Mildew,0.99997497,1.8378632e-05,6.6954153e-06
+test/Downy_disease_mildew/IMG_20210827_105223_jpg.rf.65a67150d3a05821e6a194fafb5e7b9e,Downy Mildew,Downy Mildew,0.999984,1.1411655e-05,4.548117e-06
+test/Healthy/20210825_095922_jpg.rf.53997165069f20fe9ea2514345e59886,Healthy,Healthy,7.2254447e-06,3.8599555e-06,0.9999889
+test/Healthy/20210825_095950_jpg.rf.19f359c760d96e39c1acf5284826f6e6,Healthy,Healthy,8.013439e-06,7.4547725e-06,0.9999845
+test/Healthy/20210825_100009_jpg.rf.d514fb1880578cf82850f00a481a1461,Healthy,Healthy,7.85848e-06,3.2377366e-06,0.9999889
+test/Healthy/20210827_111245_jpg.rf.f76d55e64a3091b42f5d8bb347eedb32,Healthy,Healthy,1.4825497e-05,6.6433354e-06,0.99997854
+test/Healthy/20210827_111256_jpg.rf.d8799fe82bb007d9e278b66dd9304f7c,Healthy,Healthy,8.715544e-06,3.0654253e-06,0.9999882
+test/Healthy/20210827_111442_jpg.rf.1eb964e523ff9ddf5e6c0c03c30c0db5,Healthy,Healthy,2.026381e-05,1.3160185e-05,0.9999666
+test/Healthy/20210827_111443_jpg.rf.2a3555c2dfc21a53029ecf223967ddfe,Healthy,Healthy,2.2606002e-05,6.934956e-06,0.99997044
+test/Healthy/20210827_111811_jpg.rf.4ecc8ece266d23efa1b5e5d5c3f6a42b,Healthy,Healthy,1.572007e-05,9.818174e-06,0.9999745
+test/Healthy/20210827_112012_jpg.rf.0cd1646bb43f0c66dc89fc80699f1bc8,Healthy,Healthy,7.0167994e-06,8.818244e-06,0.99998415
+test/Rust_disease/20150428_101847_jpg.rf.a7ebb28e791c76d0ee01ad4747fac6bf,Rust,Rust,1.6030253e-05,0.99998283,1.1365455e-06
+test/Rust_disease/20150429_093849_jpg.rf.68e9fc0cad7d7385002b4f95504adc99,Rust,Rust,3.982506e-06,0.9999944,1.6090779e-06
+test/Rust_disease/20150429_093955_jpg.rf.a48c2ac7c3ae0046498581bbc3319d30,Rust,Rust,3.822467e-06,0.9999949,1.248266e-06
+test/Rust_disease/20201019_091956_jpg.rf.93c822e19c12d7f7789dd04c9879d834,Rust,Rust,3.7853185e-06,0.9999945,1.7466377e-06
+test/Rust_disease/20201019_092348_jpg.rf.fce0f1839074051aada5135566d8f26c,Rust,Rust,3.521421e-06,0.99999464,1.8812029e-06
+test/Rust_disease/20201019_092543_jpg.rf.9c843233a6144bb84c6a09b2ba97160d,Rust,Rust,3.0774436e-06,0.9999949,2.0904522e-06
+test/Rust_disease/20210708_093629_jpg.rf.d93b699bbdb444317153b663ef9bff58,Rust,Rust,3.6904166e-06,0.9999944,1.918306e-06
+test/Rust_disease/20210708_094302_jpg.rf.00ee105831a34773b60a048243d1ce19,Rust,Rust,7.296364e-06,0.9999906,2.090443e-06
+test/Rust_disease/20210831_093814_jpg.rf.ba255f807b48b9f97845f3588bef1ed5,Rust,Rust,5.539962e-06,0.9999927,1.6928963e-06
+test/Rust_disease/20210917_095114_jpg.rf.2a42bc4d5fad261dab5046dccf939be0,Rust,Rust,3.089488e-06,0.9999949,2.074184e-06
+test/Rust_disease/20210917_095235_jpg.rf.680c37c4c828c86ca9070097b57634e6,Rust,Rust,8.284026e-06,0.99999046,1.3081658e-06
+test/Rust_disease/20210917_095450_jpg.rf.abb5dd3266c75df6ddedd96bdda5bd80,Rust,Rust,6.2531185e-06,0.99999154,2.1907679e-06
+test/Rust_disease/20210917_095539_jpg.rf.4079c7ba34bc9fbc93341c68123bb908,Rust,Rust,5.204314e-06,0.99999297,1.7950534e-06
+test/Rust_disease/20210917_095635_jpg.rf.d5fe5e8444eec9ba96537a5cab72f449,Rust,Rust,4.1089224e-06,0.99999404,1.8448161e-06
+test/Rust_disease/20210917_095856_jpg.rf.919aacc44e165bc114f3742c3d2ff53b,Rust,Rust,3.4331363e-06,0.9999949,1.7466383e-06
+train/Downy_disease_mildew/20150410_093724-1-_jpg.rf.92b8845ffbd937822fef93de335e89d0,Downy Mildew,Downy Mildew,0.9998596,0.00013685004,3.625624e-06
+train/Downy_disease_mildew/20150410_093724-1-_jpg.rf.a12a33143c59422eb227c282428153ae,Downy Mildew,Downy Mildew,0.9999136,8.300823e-05,3.4733225e-06
+train/Downy_disease_mildew/20150410_093724-1-_jpg.rf.cf75dc4614c279cdbb14bba46d7dd605,Downy Mildew,Downy Mildew,0.9998872,0.00010889649,3.829528e-06
+train/Downy_disease_mildew/20150410_093735_jpg.rf.19cb234e9d1114ce8da8cc0269c994e2,Downy Mildew,Downy Mildew,0.9999788,1.7164324e-05,4.0609907e-06
+train/Downy_disease_mildew/20150410_093735_jpg.rf.c3e9ba6f4c53d1356244f220ced5a46d,Downy Mildew,Downy Mildew,0.9999727,2.3323646e-05,3.8901667e-06
+train/Downy_disease_mildew/20150410_093735_jpg.rf.f252ef006cfff98f134c6320717ac777,Downy Mildew,Downy Mildew,0.99997115,2.4779409e-05,4.045127e-06
+train/Downy_disease_mildew/20210824_094557-0-_jpg.rf.1fb4ae0f8f448a75ceeea7f8f410be94,Downy Mildew,Downy Mildew,0.9999814,1.4912663e-05,3.7411692e-06
+train/Downy_disease_mildew/20210824_094557-0-_jpg.rf.478de66fe6b260f3f9cdeeaf97d8c190,Downy Mildew,Downy Mildew,0.9999821,1.4510429e-05,3.379867e-06
+train/Downy_disease_mildew/20210824_094557-0-_jpg.rf.84d584f822b66b6c6bd846eb9278342c,Downy Mildew,Downy Mildew,0.9999795,1.6636244e-05,3.8000767e-06
+train/Downy_disease_mildew/20210824_094939_jpg.rf.12ac8a53f45732a42e1431352bd93f02,Downy Mildew,Downy Mildew,0.9999845,1.143397e-05,3.998053e-06
+train/Downy_disease_mildew/20210824_094939_jpg.rf.a69213ec3f1f8ae0eb3dfc64dbeb3e6a,Downy Mildew,Downy Mildew,0.9999838,1.2053108e-05,4.1573144e-06
+train/Downy_disease_mildew/20210824_094939_jpg.rf.c94b47a55860b643bac6be855ddb9692,Downy Mildew,Downy Mildew,0.9999833,1.2805424e-05,3.95147e-06
+train/Downy_disease_mildew/20210824_095007_jpg.rf.60c34585c4c85a060434e95017632d94,Downy Mildew,Downy Mildew,0.9999727,2.178253e-05,5.5074856e-06
+train/Downy_disease_mildew/20210824_095007_jpg.rf.d797d62493274649cb41e28b71093159,Downy Mildew,Downy Mildew,0.99997413,2.0343276e-05,5.44333e-06
+train/Downy_disease_mildew/20210824_095007_jpg.rf.e71d1c50de5cc267b880463e5eda5267,Downy Mildew,Downy Mildew,0.9999783,1.5998901e-05,5.704584e-06
+train/Downy_disease_mildew/20210824_095054_jpg.rf.7303a51a7cf473923a826aef694ecf7c,Downy Mildew,Downy Mildew,0.99999046,6.289858e-06,3.2377416e-06
+train/Downy_disease_mildew/20210824_095054_jpg.rf.c26591f7e61b32a872d6efbd1976b359,Downy Mildew,Downy Mildew,0.99998903,7.572202e-06,3.2887237e-06
+train/Downy_disease_mildew/20210824_095054_jpg.rf.ffa186fab84220a2bbaf0748f7fd233a,Downy Mildew,Downy Mildew,0.99998784,9.062729e-06,3.0774218e-06
+train/Downy_disease_mildew/20210825_093358_jpg.rf.343b8745a44d4fa110e9f3fa2c513112,Downy Mildew,Downy Mildew,0.9999778,1.8129123e-05,4.0768805e-06
+train/Downy_disease_mildew/20210825_093358_jpg.rf.6d6d8ea17ac8ba773e2c21bf805f7e49,Downy Mildew,Downy Mildew,0.9999709,2.4827848e-05,4.3228674e-06
+train/Downy_disease_mildew/20210825_093358_jpg.rf.c3a6591b70f29769e5e97065cb983149,Downy Mildew,Downy Mildew,0.9999745,2.1486789e-05,4.013661e-06
+train/Downy_disease_mildew/20210827_091754_jpg.rf.0d7359d2335be9b55b9d57e1e34f9a6a,Downy Mildew,Downy Mildew,0.99993634,5.8978072e-05,4.6375994e-06
+train/Downy_disease_mildew/20210827_091754_jpg.rf.c3588b40d29d736cdc41eaae77a71fc8,Downy Mildew,Downy Mildew,0.99993,6.540999e-05,4.5478714e-06
+train/Downy_disease_mildew/20210827_091754_jpg.rf.e86b6fbd6ede5b2668f12f3b10aafbee,Downy Mildew,Downy Mildew,0.9999448,5.07435e-05,4.3566583e-06
+train/Downy_disease_mildew/20210827_093724_jpg.rf.27913e9b47e895091ab455199b2d35c6,Downy Mildew,Downy Mildew,0.9999795,1.6219159e-05,4.3060513e-06
+train/Downy_disease_mildew/20210827_093724_jpg.rf.2e7d336840d690c474c79e95de52369c,Downy Mildew,Downy Mildew,0.9999795,1.6092941e-05,4.408166e-06
+train/Downy_disease_mildew/20210827_093724_jpg.rf.e24d355248d029e229ab37260b6a209f,Downy Mildew,Downy Mildew,0.99998116,1.4510414e-05,4.3398313e-06
+train/Downy_disease_mildew/20210827_093803_jpg.rf.680b62f14ca79498f056f6cfe9104f89,Downy Mildew,Downy Mildew,0.99997616,1.9717418e-05,4.2062875e-06
+train/Downy_disease_mildew/20210827_093803_jpg.rf.9efe8a9ef1fdb5ff79fb0064ef5773ff,Downy Mildew,Downy Mildew,0.99997413,2.1825148e-05,4.092822e-06
+train/Downy_disease_mildew/20210827_093803_jpg.rf.fc1ae9bc84c94625038f291db53892dd,Downy Mildew,Downy Mildew,0.99997616,1.8414585e-05,5.4433413e-06
+train/Downy_disease_mildew/20210827_100641_jpg.rf.193ad4cd027745866d2314d155550026,Downy Mildew,Downy Mildew,0.99997556,2.082573e-05,3.5559103e-06
+train/Downy_disease_mildew/20210827_100641_jpg.rf.5cc6f990460d2d5e12ba71bf4da18ff2,Downy Mildew,Downy Mildew,0.9999758,2.0623349e-05,3.5559112e-06
+train/Downy_disease_mildew/20210827_100641_jpg.rf.f14da3d425df1e2ff4030458e80aae21,Downy Mildew,Downy Mildew,0.9999763,2.0067078e-05,3.7265647e-06
+train/Downy_disease_mildew/20210827_101238_jpg.rf.0b4d3fdc9c8ffb5629a80ddb01b113b9,Downy Mildew,Downy Mildew,0.9999746,2.0583084e-05,4.803724e-06
+train/Downy_disease_mildew/20210827_101238_jpg.rf.5e4a8502d46c96a9387946755db096a2,Downy Mildew,Downy Mildew,0.9999734,2.2039312e-05,4.5837396e-06
+train/Downy_disease_mildew/20210827_101238_jpg.rf.9d955fb9726ae1dfcfb3e62ecfd3a54b,Downy Mildew,Downy Mildew,0.99998,1.5658869e-05,4.442742e-06
+train/Downy_disease_mildew/20210827_102122_jpg.rf.3f7676a17c1d5d6de1a2261e4812559a,Downy Mildew,Downy Mildew,0.99998593,1.039045e-05,3.6545218e-06
+train/Downy_disease_mildew/20210827_102122_jpg.rf.aba2f281f11585530d42eb3a3bc97808,Downy Mildew,Downy Mildew,0.9999862,1.0169601e-05,3.741187e-06
+train/Downy_disease_mildew/20210827_102122_jpg.rf.f5fc7ef041044cbaf296db6664c6497d,Downy Mildew,Downy Mildew,0.99998534,1.0699355e-05,3.9360725e-06
+train/Downy_disease_mildew/20210827_102152_jpg.rf.068a1de174471b927b0e8338caaf06cc,Downy Mildew,Downy Mildew,0.99996924,2.6121153e-05,4.6377518e-06
+train/Downy_disease_mildew/20210827_102152_jpg.rf.a74bfdd2112399842ce4031fb2bf112c,Downy Mildew,Downy Mildew,0.99997795,1.7130818e-05,4.8603647e-06
+train/Downy_disease_mildew/20210827_102152_jpg.rf.c000d962ec6b0806b1004c47d5a24c0f,Downy Mildew,Downy Mildew,0.9999708,2.4682793e-05,4.530326e-06
+train/Downy_disease_mildew/20210827_103037_jpg.rf.11b79b378498c085c35720f263076480,Downy Mildew,Downy Mildew,0.9999776,1.6410315e-05,6.001747e-06
+train/Downy_disease_mildew/20210827_103037_jpg.rf.4235235fb822a788a37550b39dcf353e,Downy Mildew,Downy Mildew,0.99997926,1.5446227e-05,5.2144173e-06
+train/Downy_disease_mildew/20210827_103037_jpg.rf.bc72694e2d6c75b172ea51778bb58a81,Downy Mildew,Downy Mildew,0.9999747,1.9640516e-05,5.638104e-06
+train/Downy_disease_mildew/20210827_103319_jpg.rf.5bc8bdc0e7b561cd18456d57e5357a60,Downy Mildew,Downy Mildew,0.9999788,1.4595652e-05,6.6433367e-06
+train/Downy_disease_mildew/20210827_103319_jpg.rf.89317fe8fc8082abbfea9f53fe70c53d,Downy Mildew,Downy Mildew,0.99997807,1.5446209e-05,6.4641395e-06
+train/Downy_disease_mildew/20210827_103319_jpg.rf.b8cbf2f94b547e3205fce897ea94855f,Downy Mildew,Downy Mildew,0.99998224,1.1190913e-05,6.5403638e-06
+train/Downy_disease_mildew/20210827_104748_jpg.rf.406d334ab7cbd559b761f59b022bcbe0,Downy Mildew,Downy Mildew,0.99997616,1.1773806e-05,1.2076579e-05
+train/Downy_disease_mildew/20210827_104748_jpg.rf.53a9fad60b26a983d25014b5501485f5,Downy Mildew,Downy Mildew,0.99997234,2.1996286e-05,5.5724045e-06
+train/Downy_disease_mildew/20210827_104748_jpg.rf.c817369f2690332454713f5900c80aa2,Downy Mildew,Downy Mildew,0.99998033,1.1912643e-05,7.736579e-06
+train/Downy_disease_mildew/20210831_095043_jpg.rf.1d38f30f11a423da10bfffbd5bd9fcc5,Downy Mildew,Downy Mildew,0.9999862,7.706462e-06,6.0488715e-06
+train/Downy_disease_mildew/20210831_095043_jpg.rf.f3a41789ea1e7242c3e720fd2fae5b8f,Downy Mildew,Downy Mildew,0.9999869,6.6693924e-06,6.4138912e-06
+train/Downy_disease_mildew/20210831_095043_jpg.rf.f51e0b2289338aedfa404c7b279ca8fa,Downy Mildew,Downy Mildew,0.9999865,7.766907e-06,5.7718753e-06
+train/Downy_disease_mildew/Copy-of-20210827_102655_jpg.rf.158ceacd46b1e24edc6cf2b61fdf1087,Downy Mildew,Downy Mildew,0.999979,1.26809255e-05,8.332613e-06
+train/Downy_disease_mildew/Copy-of-20210827_102655_jpg.rf.3cc6d3e67faa7500fbe2372a14d1decc,Downy Mildew,Downy Mildew,0.9999833,7.4112113e-06,9.332125e-06
+train/Downy_disease_mildew/Copy-of-20210827_102655_jpg.rf.c33e5480ef1ff6b33d8b71f3c1dac987,Downy Mildew,Downy Mildew,0.9999808,1.0657593e-05,8.630782e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104334_jpg.rf.56ad80940ed7499c91395095bdddad87,Downy Mildew,Downy Mildew,0.999977,1.885129e-05,4.124934e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104334_jpg.rf.928735e1a76d4fd012312b7d253267a6,Downy Mildew,Downy Mildew,0.9999769,1.8851286e-05,4.255873e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104334_jpg.rf.f099b991ac1d086d843e93e228104f65,Downy Mildew,Downy Mildew,0.9999778,1.8200079e-05,3.9054125e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104421_jpg.rf.38a4df01042d41d343bf6458dcfa8332,Downy Mildew,Downy Mildew,0.99998033,1.5998934e-05,3.72658e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104421_jpg.rf.7799ca839cd17be3df06defe708ab7d8,Downy Mildew,Downy Mildew,0.99997973,1.6539057e-05,3.654499e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104421_jpg.rf.e05d4f057e7450992b5bdc8e40854791,Downy Mildew,Downy Mildew,0.9999783,1.791792e-05,3.7705e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104807_jpg.rf.cf0e89f7dc7e47ff5835f8960c06c73a,Downy Mildew,Downy Mildew,0.9999801,1.553701e-05,4.3909836e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104807_jpg.rf.d1229a0c63040a5a34b3cd7bdb255082,Downy Mildew,Downy Mildew,0.9999771,1.8851291e-05,4.060984e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_104807_jpg.rf.e45858d8c18143e34b59d7664e196567,Downy Mildew,Downy Mildew,0.99997914,1.6734004e-05,4.2063e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105041-2-_jpg.rf.0e000aab8cfad0cd7c0545c05555cdff,Downy Mildew,Downy Mildew,0.99997985,1.5147479e-05,4.9562364e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105041-2-_jpg.rf.77254d917b0c01000fdaac7a6d6e1636,Downy Mildew,Downy Mildew,0.9999813,1.3604678e-05,5.1135717e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105041-2-_jpg.rf.e10428e6bead35b867dcc997e375e7ba,Downy Mildew,Downy Mildew,0.9999794,1.5088418e-05,5.5075225e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105155_jpg.rf.2b35358d40513e0da3df4ec40198bdea,Downy Mildew,Downy Mildew,0.9999783,1.7709172e-05,3.9207e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105155_jpg.rf.2bcfec78e7d607bedd831f6892e0eac7,Downy Mildew,Downy Mildew,0.9999752,2.115368e-05,3.668786e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105155_jpg.rf.716cbcf91e94e9eb8e4306ab25cdf93c,Downy Mildew,Downy Mildew,0.9999751,2.1195034e-05,3.69756e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105157-2-_jpg.rf.532946c2f30a9ff334d916e7c1e9eca5,Downy Mildew,Downy Mildew,0.9999782,1.7605707e-05,4.1735625e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105157-2-_jpg.rf.7f5c7ed5b15a3a10e5caba33a90945d4,Downy Mildew,Downy Mildew,0.999977,1.8888144e-05,4.1735575e-06
+train/Downy_disease_mildew/Copy-of-IMG_20210827_105157-2-_jpg.rf.897b975851be6cd394697ffe74ca6f48,Downy Mildew,Downy Mildew,0.9999821,1.4146639e-05,3.7120578e-06
+train/Downy_disease_mildew/IMG20210827102835-2-_jpg.rf.088aee477bcb8d0aede422145dbd42c0,Downy Mildew,Downy Mildew,0.9961112,5.5192824e-05,0.0038335845
+train/Downy_disease_mildew/IMG20210827102835-2-_jpg.rf.5057a5ff391e94397b99e76d73c2696f,Downy Mildew,Downy Mildew,0.9827879,0.00010293381,0.017109128
+train/Downy_disease_mildew/IMG20210827102835-2-_jpg.rf.805a5ca43f861d6d2232c5f79c91e8e3,Downy Mildew,Downy Mildew,0.9276598,0.00017524791,0.07216492
+train/Downy_disease_mildew/IMG20210827104047_jpg.rf.4e69947d9bf107dc8125149051e48b50,Downy Mildew,Downy Mildew,0.999982,1.4202005e-05,3.844881e-06
+train/Downy_disease_mildew/IMG20210827104047_jpg.rf.9e44778c416fcc9df6036fe748961e02,Downy Mildew,Downy Mildew,0.99998367,1.2435712e-05,3.8902094e-06
+train/Downy_disease_mildew/IMG20210827104047_jpg.rf.e0224ac5de32a393da82eae32f68f694,Downy Mildew,Downy Mildew,0.99998474,1.1300764e-05,3.982467e-06
+train/Downy_disease_mildew/IMG20210827104518_jpg.rf.36238c044ba1ed39536db2c35f0d7492,Downy Mildew,Downy Mildew,0.9999813,1.5597841e-05,3.138098e-06
+train/Downy_disease_mildew/IMG20210827104518_jpg.rf.55aa46124c943cd8e492997fb5852fde,Downy Mildew,Downy Mildew,0.9999765,2.0027928e-05,3.473541e-06
+train/Downy_disease_mildew/IMG20210827104518_jpg.rf.9a7807a7b05665e72e7d13555cc57d97,Downy Mildew,Downy Mildew,0.99997926,1.7332773e-05,3.4063662e-06
+train/Downy_disease_mildew/IMG20210827104740_jpg.rf.408b967e3a627b981b74779d22ccf251,Downy Mildew,Downy Mildew,0.99998724,7.676426e-06,5.1738793e-06
+train/Downy_disease_mildew/IMG20210827104740_jpg.rf.76d9dfb74596fdc2a4b2dc72e6f12489,Downy Mildew,Downy Mildew,0.99998844,6.3391776e-06,5.2553623e-06
+train/Downy_disease_mildew/IMG20210827104740_jpg.rf.c23de0f7cd2edffb4a1ee59ff2a0e489,Downy Mildew,Downy Mildew,0.99998736,7.3248975e-06,5.3590097e-06
+train/Downy_disease_mildew/IMG20210827104745_jpg.rf.0381276ebcf8b6ee2a380ae80cbaa94e,Downy Mildew,Downy Mildew,0.9999794,1.5326026e-05,5.2144183e-06
+train/Downy_disease_mildew/IMG20210827104745_jpg.rf.acd4d98559b25b036a79c0a5ab494dda,Downy Mildew,Downy Mildew,0.9999701,2.4682775e-05,5.275835e-06
+train/Downy_disease_mildew/IMG20210827104745_jpg.rf.ba11620ed1ccb0ed8319dc909d3f98f3,Downy Mildew,Downy Mildew,0.99997354,2.1486767e-05,5.0539575e-06
+train/Downy_disease_mildew/IMG20210827105258_jpg.rf.086dc05e1a9a0781bcb75cd5c961f9e0,Downy Mildew,Downy Mildew,0.9999831,1.34462025e-05,3.4735638e-06
+train/Downy_disease_mildew/IMG20210827105258_jpg.rf.126ccac21a3feee4c79c2c53f04152bb,Downy Mildew,Downy Mildew,0.9999802,1.5750893e-05,4.060996e-06
+train/Downy_disease_mildew/IMG20210827105258_jpg.rf.47364f771e4b8a490695eedaccfebe87,Downy Mildew,Downy Mildew,0.9999826,1.4119042e-05,3.3535664e-06
+train/Downy_disease_mildew/IMG20210827105434_jpg.rf.3e2637b134119ce63a1fab5b90f957cd,Downy Mildew,Downy Mildew,0.9999838,1.2314862e-05,3.920721e-06
+train/Downy_disease_mildew/IMG20210827105434_jpg.rf.aea8a7d574f297f3c5ffef6e8cc7fdc9,Downy Mildew,Downy Mildew,0.999982,1.3900139e-05,4.013691e-06
+train/Downy_disease_mildew/IMG20210827105434_jpg.rf.c027fbe7e2e9618ce04c4912c5cb3e7e,Downy Mildew,Downy Mildew,0.9999807,1.5029614e-05,4.3398295e-06
+train/Downy_disease_mildew/IMG20210827110315_jpg.rf.379bd25e13746035e606b98bbb6925e5,Downy Mildew,Downy Mildew,0.99997663,1.952581e-05,3.8298704e-06
+train/Downy_disease_mildew/IMG20210827110315_jpg.rf.7ff9be6b8f58b3a5f2861bfc2847b87e,Downy Mildew,Downy Mildew,0.99997616,1.9910913e-05,3.8750136e-06
+train/Downy_disease_mildew/IMG20210827110315_jpg.rf.c69ad29b46c7c994b836575693b703a7,Downy Mildew,Downy Mildew,0.9999759,2.0027917e-05,3.9980187e-06
+train/Downy_disease_mildew/IMG_20210827_100333_jpg.rf.0c08bf5aaa6e3ebf0706b81e0146fa08,Downy Mildew,Downy Mildew,0.9999529,4.045657e-05,6.6691655e-06
+train/Downy_disease_mildew/IMG_20210827_100333_jpg.rf.1fc80518b4a6158917e703c559e6c74a,Downy Mildew,Downy Mildew,0.99992216,6.828129e-05,9.552845e-06
+train/Downy_disease_mildew/IMG_20210827_100333_jpg.rf.7bfcc597a2806d4ed7c94e7f10cdd8ed,Downy Mildew,Downy Mildew,0.9999223,7.044878e-05,7.267422e-06
+train/Downy_disease_mildew/IMG_20210827_100613_jpg.rf.1dd59a3bfe25eea48f8e8786aafb306b,Downy Mildew,Downy Mildew,0.99997973,1.5967707e-05,4.2725424e-06
+train/Downy_disease_mildew/IMG_20210827_100613_jpg.rf.310a2d7c6be29b17ea6de6b4eaface78,Downy Mildew,Downy Mildew,0.99998164,1.409148e-05,4.2393012e-06
+train/Downy_disease_mildew/IMG_20210827_100613_jpg.rf.9c1076f39b3d36c2ea4016350fb23d42,Downy Mildew,Downy Mildew,0.9999784,1.7197877e-05,4.3909763e-06
+train/Downy_disease_mildew/IMG_20210827_101223_jpg.rf.a08b2ffb4f90ce7d7e32b10559e3a59a,Downy Mildew,Downy Mildew,0.9999827,1.3211905e-05,3.998046e-06
+train/Downy_disease_mildew/IMG_20210827_101223_jpg.rf.a5cd08b9e2b2d3dac1fec9a3ebfbfa18,Downy Mildew,Downy Mildew,0.99998236,1.376506e-05,3.8750377e-06
+train/Downy_disease_mildew/IMG_20210827_101223_jpg.rf.dd22c5a41af258b27c8f9cdad2fc35d3,Downy Mildew,Downy Mildew,0.9999813,1.4482103e-05,4.3229124e-06
+train/Downy_disease_mildew/IMG_20210827_101510_jpg.rf.778da9a5cac5208417ab0a490a5a784e,Downy Mildew,Downy Mildew,0.9999856,1.0804355e-05,3.6260808e-06
+train/Downy_disease_mildew/IMG_20210827_101510_jpg.rf.becfb6ccfa7c35f26a05488c9e7fa208,Downy Mildew,Downy Mildew,0.9999864,1.0011939e-05,3.5978655e-06
+train/Downy_disease_mildew/IMG_20210827_101510_jpg.rf.c21f4fe5dcbc6eb6b284a0b3bc71aa74,Downy Mildew,Downy Mildew,0.9999856,1.0953085e-05,3.4871678e-06
+train/Downy_disease_mildew/IMG_20210827_101548_jpg.rf.57640e01dbdc99cd01be8fda4b0f982d,Downy Mildew,Downy Mildew,0.99997735,1.80232e-05,4.6559417e-06
+train/Downy_disease_mildew/IMG_20210827_101548_jpg.rf.5ddcaf8ea83465e226d375ea7aacb330,Downy Mildew,Downy Mildew,0.9999777,1.7988039e-05,4.3060436e-06
+train/Downy_disease_mildew/IMG_20210827_101548_jpg.rf.c66287eaa7199ed4a079b9e4e7669043,Downy Mildew,Downy Mildew,0.9999753,2.0263986e-05,4.3567916e-06
+train/Downy_disease_mildew/IMG_20210827_102158_jpg.rf.3701353fdb65e71ffda64470c86cc95e,Downy Mildew,Downy Mildew,0.999979,1.644242e-05,4.530363e-06
+train/Downy_disease_mildew/IMG_20210827_102158_jpg.rf.9921224e54e3e608ce2e59df3188f1ee,Downy Mildew,Downy Mildew,0.9999764,1.9036275e-05,4.5480824e-06
+train/Downy_disease_mildew/IMG_20210827_102158_jpg.rf.a7df1092e917482f6b85a744d0ce6e66,Downy Mildew,Downy Mildew,0.9999751,2.0145595e-05,4.7849985e-06
+train/Downy_disease_mildew/IMG_20210827_102349_jpg.rf.0a18726792318976f3e054aab96d1ae3,Downy Mildew,Downy Mildew,0.99998546,9.666062e-06,4.8985216e-06
+train/Downy_disease_mildew/IMG_20210827_102349_jpg.rf.19173c8d4f55071f4cd555d6b4ba43ad,Downy Mildew,Downy Mildew,0.99998426,1.095307e-05,4.7478043e-06
+train/Downy_disease_mildew/IMG_20210827_102349_jpg.rf.2514f6a381c477c3dfe0d5af277bab2c,Downy Mildew,Downy Mildew,0.99998546,9.405337e-06,5.1135926e-06
+train/Downy_disease_mildew/IMG_20210827_102955_jpg.rf.46f3a669e41a1065b6d2b4139d6a4efe,Downy Mildew,Downy Mildew,0.9999087,8.699146e-05,4.28896e-06
+train/Downy_disease_mildew/IMG_20210827_102955_jpg.rf.8822c07031036e0aea1bdd0ce0114a52,Downy Mildew,Downy Mildew,0.9998872,0.00010868401,4.0765112e-06
+train/Downy_disease_mildew/IMG_20210827_102955_jpg.rf.e83aceb7cccd877365f8513514d0594a,Downy Mildew,Downy Mildew,0.9998847,0.000111044006,4.1569024e-06
+train/Downy_disease_mildew/IMG_20210827_103303_jpg.rf.0059447b415fd1aab2c9b28d370b69dc,Downy Mildew,Downy Mildew,0.9999851,9.27762e-06,5.5724754e-06
+train/Downy_disease_mildew/IMG_20210827_103303_jpg.rf.d7045941ff8785308c4545bac6f772be,Downy Mildew,Downy Mildew,0.99998486,9.95343e-06,5.2553437e-06
+train/Downy_disease_mildew/IMG_20210827_103303_jpg.rf.fb0475e53aa4786041afd21fa36b64e1,Downy Mildew,Downy Mildew,0.9999851,8.783874e-06,6.0963066e-06
+train/Downy_disease_mildew/IMG_20210827_103450-2-_jpg.rf.78d6c3ca5a32944338358fefce961a13,Downy Mildew,Downy Mildew,0.99997294,2.2606058e-05,4.4253907e-06
+train/Downy_disease_mildew/IMG_20210827_103450-2-_jpg.rf.aae02cb33cc949cc6cffb2cd6dfc81e7,Downy Mildew,Downy Mildew,0.999972,2.3690922e-05,4.255852e-06
+train/Downy_disease_mildew/IMG_20210827_103450-2-_jpg.rf.d1d57a306f79b336b749e6d14c6612b3,Downy Mildew,Downy Mildew,0.9999695,2.612116e-05,4.356766e-06
+train/Downy_disease_mildew/IMG_20210827_103453_jpg.rf.18688ecd7ac84095675f9882b648b4c8,Downy Mildew,Downy Mildew,0.9999703,2.5218813e-05,4.4426993e-06
+train/Downy_disease_mildew/IMG_20210827_103453_jpg.rf.66df75d9cbdb9cd973a1f763b8d333db,Downy Mildew,Downy Mildew,0.9999707,2.4731045e-05,4.692427e-06
+train/Downy_disease_mildew/IMG_20210827_103453_jpg.rf.8799b54395f3f3b0094bdc1031b0b5e0,Downy Mildew,Downy Mildew,0.99997294,2.2872531e-05,4.1572694e-06
+train/Downy_disease_mildew/IMG_20210827_105823_jpg.rf.4f16e3c6c80089f27f4adf135707afb6,Downy Mildew,Downy Mildew,0.9999708,2.5615964e-05,3.6118904e-06
+train/Downy_disease_mildew/IMG_20210827_105823_jpg.rf.931fd3353f80349131d8f71fc535adfb,Downy Mildew,Downy Mildew,0.99997604,2.0462861e-05,3.500783e-06
+train/Downy_disease_mildew/IMG_20210827_105823_jpg.rf.df5a09be989dc8c66da4c44505e0e7c5,Downy Mildew,Downy Mildew,0.9999664,2.9831206e-05,3.800027e-06
+train/Downy_disease_mildew/Repeated-1-_jpeg.rf.0ae7f6925488c89cfdc6e00ce5ab99c9,Downy Mildew,Downy Mildew,0.9999685,2.7805803e-05,3.6544582e-06
+train/Downy_disease_mildew/Repeated-1-_jpeg.rf.59a24cd10e5528c071b20dc9aaa7126f,Downy Mildew,Downy Mildew,0.9999738,2.1953396e-05,4.2892393e-06
+train/Downy_disease_mildew/Repeated-1-_jpeg.rf.d75d4c1d332e4119ba1ba1d214a31521,Downy Mildew,Downy Mildew,0.99997365,2.2650269e-05,3.6831395e-06
+train/Downy_disease_mildew/Repeated-19-_jpeg.rf.31079231344e30f66a9fcbba7445f55d,Downy Mildew,Downy Mildew,0.9999838,1.1256695e-05,5.034306e-06
+train/Downy_disease_mildew/Repeated-19-_jpeg.rf.59fe40e2f5ec8ddad3859712c6cf922f,Downy Mildew,Downy Mildew,0.99998474,1.0229349e-05,5.054014e-06
+train/Downy_disease_mildew/Repeated-19-_jpeg.rf.d49b21a62a8f7b8e311723d5dd393f7c,Downy Mildew,Downy Mildew,0.9999833,1.1819972e-05,4.860391e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-19-at-11-24-53-AM_jpeg.rf.4e84d6b8479687097d94549e48ecb3b3,Downy Mildew,Downy Mildew,0.99998546,1.00904535e-05,4.4601547e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-19-at-11-24-53-AM_jpeg.rf.ad5d52d6cd337a2851ab52196ed55cf3,Downy Mildew,Downy Mildew,0.9999852,9.684958e-06,5.073797e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-19-at-11-24-53-AM_jpeg.rf.afc0ed1b361ff993864ac5db62db54b1,Downy Mildew,Downy Mildew,0.9999846,1.0169586e-05,5.2348537e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-24-at-9-54-19-AM_jpeg.rf.3dd19980286d4a8fc5464adf5ccd28f7,Downy Mildew,Downy Mildew,0.9999864,9.151652e-06,4.4427707e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-24-at-9-54-19-AM_jpeg.rf.4f20d26c613f33921b922c5b90ffc769,Downy Mildew,Downy Mildew,0.99998903,6.721715e-06,4.3398654e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-24-at-9-54-19-AM_jpeg.rf.cceee374bb6eee63344229d80f29d6e0,Downy Mildew,Downy Mildew,0.9999893,6.5660083e-06,4.157337e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-24-at-9-54-23-AM_jpeg.rf.196294e7abd4b7ba17455f165c0bdf2f,Downy Mildew,Downy Mildew,0.99751437,0.0024750067,1.06313055e-05
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-24-at-9-54-23-AM_jpeg.rf.20b1d3ff025ca5bfcfb68a9e1c4394a9,Downy Mildew,Downy Mildew,0.9986745,0.001315995,9.578267e-06
+train/Downy_disease_mildew/WhatsApp-Image-2021-08-24-at-9-54-23-AM_jpeg.rf.36bf063a8e8a34d498b032b70d0615f6,Downy Mildew,Downy Mildew,0.9318109,0.06816257,2.6525016e-05
+train/Healthy/20210825_0956171_jpg.rf.05b2649b6e722f7b6fac4fa90b427514,Healthy,Healthy,4.7108865e-06,4.674226e-06,0.9999906
+train/Healthy/20210825_0956171_jpg.rf.34b391b68bec717dda87bb634a4d94b1,Healthy,Healthy,4.965977e-06,4.85094e-06,0.9999901
+train/Healthy/20210825_0956171_jpg.rf.b5d820fbf6c90eea6f98c76784f0f355,Healthy,Healthy,4.8889897e-06,4.4427898e-06,0.9999907
+train/Healthy/20210825_095630_jpg.rf.137c2d93a92902aa02b3d5c467065803,Healthy,Healthy,4.6197715e-06,4.365377e-06,0.99999094
+train/Healthy/20210825_095630_jpg.rf.3c63bf68a61c1c7518d532d986ef8418,Healthy,Healthy,1.11690615e-05,8.0290765e-06,0.9999808
+train/Healthy/20210825_095630_jpg.rf.408f7611a91d43992d7fa53c4032c8f8,Healthy,Healthy,5.2246587e-06,6.4139003e-06,0.9999883
+train/Healthy/20210825_095652_jpg.rf.4bb4af167b6eeee17ff862825d0b5c7a,Healthy,Healthy,1.4063994e-05,3.5559344e-06,0.99998236
+train/Healthy/20210825_095652_jpg.rf.754c0cacf8dde92696db0c5138872885,Healthy,Healthy,5.874247e-06,4.869922e-06,0.9999893
+train/Healthy/20210825_095652_jpg.rf.846c2e15cd1b32c7461decd78ece1eb4,Healthy,Healthy,1.0229363e-05,3.6119459e-06,0.9999862
+train/Healthy/20210825_0957191_jpg.rf.149a197ab8036c428a07db505e89ab0f,Healthy,Healthy,5.214434e-06,1.2290817e-05,0.9999825
+train/Healthy/20210825_0957191_jpg.rf.8a94dfec5ad354e3a403add9545c4b34,Healthy,Healthy,1.436922e-05,1.7164146e-05,0.9999684
+train/Healthy/20210825_0957191_jpg.rf.f03288b40f2866a36daf571a67ab652e,Healthy,Healthy,1.3711182e-05,1.9525618e-05,0.99996674
+train/Healthy/20210825_0957251_jpg.rf.000525f664ce2cae0ef7f649e8b945fb,Healthy,Healthy,6.6045814e-06,6.025297e-06,0.99998736
+train/Healthy/20210825_0957251_jpg.rf.84808bc6d60602e32c44c7faa91e7d92,Healthy,Healthy,4.6651035e-06,5.2759406e-06,0.9999901
+train/Healthy/20210825_0957251_jpg.rf.f388627446ae9d3b55d09cbc656167f1,Healthy,Healthy,4.5838156e-06,5.539947e-06,0.99999
+train/Healthy/20210825_0958081_jpg.rf.0c9bc91be26430b55c49c54aee66c943,Healthy,Healthy,3.5838555e-06,5.41162e-06,0.99999106
+train/Healthy/20210825_0958081_jpg.rf.50464f35f5eaa3e547323d438a03acb9,Healthy,Healthy,3.4465604e-06,5.3069502e-06,0.9999912
+train/Healthy/20210825_0958081_jpg.rf.b3f2b5dfc13fde034fb559b394da9f63,Healthy,Healthy,3.569885e-06,4.869933e-06,0.99999154
+train/Healthy/20210825_0958191_jpg.rf.7dd33c0b36344097730df6cea6e20da4,Healthy,Healthy,1.9036297e-05,3.366675e-06,0.9999776
+train/Healthy/20210825_0958191_jpg.rf.86f4b9e5b67474f3451437903e9bea24,Healthy,Healthy,1.1773907e-05,3.4600275e-06,0.99998474
+train/Healthy/20210825_0958191_jpg.rf.b764d839d1664daeea12b4be4d116dc7,Healthy,Healthy,1.7064063e-05,3.1999864e-06,0.99997973
+train/Healthy/20210825_0958221_jpg.rf.227ba711e20e7962167bf892fafa983d,Healthy,Healthy,3.844908e-06,7.197277e-06,0.99998903
+train/Healthy/20210825_0958221_jpg.rf.52073267fc45f37bcfdf4a13f03ec9d8,Healthy,Healthy,3.6831927e-06,8.284006e-06,0.9999881
+train/Healthy/20210825_0958221_jpg.rf.a1a7e341a84fe0af25b986b485e0af26,Healthy,Healthy,3.8149888e-06,6.52765e-06,0.9999896
+train/Healthy/20210825_095850_jpg.rf.7482032a3d261cfa903f65befa82bbf3,Healthy,Healthy,1.0699337e-05,5.594278e-06,0.99998367
+train/Healthy/20210825_095850_jpg.rf.bb2daaad127ff90554d1cde38ed76391,Healthy,Healthy,9.295751e-06,6.28982e-06,0.9999844
+train/Healthy/20210825_095850_jpg.rf.d99ac1354e5147d77195bf16c71a5019,Healthy,Healthy,5.443418e-06,4.173613e-06,0.99999034
+train/Healthy/20210825_0959201_jpg.rf.417cc14567ff351c500c90e6480f3f25,Healthy,Healthy,0.008859739,8.340553e-05,0.9910568
+train/Healthy/20210825_0959201_jpg.rf.a47737c132f017faa9fd64a532c157ed,Healthy,Healthy,0.0012674847,1.890116e-05,0.9987136
+train/Healthy/20210825_0959201_jpg.rf.fe6d2d9a8861dfa82575646c2e4da9a7,Healthy,Healthy,0.0005500772,1.8914738e-05,0.99943095
+train/Healthy/20210825_0959391_jpg.rf.11de5018738d406a5fd7cdcca9c07b05,Healthy,Healthy,5.317325e-06,3.5282926e-06,0.99999106
+train/Healthy/20210825_0959391_jpg.rf.46e3eb5a8e37ac83935cc656f253e0ab,Healthy,Healthy,1.0533489e-05,2.9479854e-06,0.9999865
+train/Healthy/20210825_0959391_jpg.rf.f5b128c1ff735a7658d571f4d67b8457,Healthy,Healthy,7.81257e-06,3.0534768e-06,0.99998903
+train/Healthy/20210825_0959571_jpg.rf.3a8ed98ad161d56757d98e0505cd7636,Healthy,Healthy,8.974663e-06,2.5612594e-06,0.99998856
+train/Healthy/20210825_0959571_jpg.rf.bda6b35c7f2e08577f077875081581b1,Healthy,Healthy,4.9273376e-06,3.770549e-06,0.9999913
+train/Healthy/20210825_0959571_jpg.rf.dbf0e03a413e43e958a9c14ea291ab77,Healthy,Healthy,7.454808e-06,3.275903e-06,0.9999893
+train/Healthy/20210825_1000071_jpg.rf.0dd19fe96e44e991d57fccd16ab2bfff,Healthy,Healthy,0.0026086525,2.0171778e-05,0.9973711
+train/Healthy/20210825_1000071_jpg.rf.101c081fefa9b4d275c6c39b9e174889,Healthy,Healthy,0.0012201812,1.542746e-05,0.9987644
+train/Healthy/20210825_1000071_jpg.rf.885f356fcf8e7218d0a2b161cff139b2,Healthy,Healthy,7.8897836e-05,1.2313939e-05,0.9999088
+train/Healthy/20210827_111245_jpg.rf.ab71fcff0e07973cdcecb33edbad3ef1,Healthy,Healthy,6.566017e-06,2.8350617e-06,0.9999906
+train/Healthy/20210827_111245_jpg.rf.b674fc68b008b6eb291e510767a814cc,Healthy,Healthy,4.9562955e-06,3.1875493e-06,0.9999918
+train/Healthy/20210827_111245_jpg.rf.b8e20b4ac7577a9ccdbd95e9b7eed88e,Healthy,Healthy,6.9350917e-06,3.1015647e-06,0.99999
+train/Healthy/20210827_111256_jpg.rf.6086421579b295400ce14518937eef14,Healthy,Healthy,1.631444e-05,6.096261e-06,0.9999776
+train/Healthy/20210827_111256_jpg.rf.7d36688486eeb19f174aa27185f1fa85,Healthy,Healthy,9.479094e-06,5.9087397e-06,0.9999845
+train/Healthy/20210827_111256_jpg.rf.9480c3b85d7571841526f9682f63d454,Healthy,Healthy,3.822885e-05,6.827334e-06,0.99995494
+train/Healthy/20210827_111442_jpg.rf.41793329df273ced8b25e36b7a4a7d6c,Healthy,Healthy,5.885734e-06,4.5304114e-06,0.9999896
+train/Healthy/20210827_111442_jpg.rf.56649ee54db1fbcb3bb41ee72d4fcc27,Healthy,Healthy,4.7108906e-06,3.7558495e-06,0.9999914
+train/Healthy/20210827_111442_jpg.rf.88799aa24f3755481866bf74310264c1,Healthy,Healthy,6.748026e-06,3.7411994e-06,0.9999895
+train/Healthy/20210827_111443_jpg.rf.94f241c755eaf7b5ff2f8add1d598953,Healthy,Healthy,1.4202019e-05,2.890956e-06,0.99998295
+train/Healthy/20210827_111443_jpg.rf.c5fd8e66f81737ebc7e23a78210e2bad,Healthy,Healthy,0.00014023167,4.1244334e-06,0.9998555
+train/Healthy/20210827_111443_jpg.rf.f62e65400d0ed308a919bb3ea5d1c1d9,Healthy,Healthy,1.425759e-05,3.6975855e-06,0.999982
+train/Healthy/20210827_111811_jpg.rf.0142ff33415daf6d875e44d19d6fa02a,Healthy,Healthy,2.0303525e-05,8.267706e-06,0.9999715
+train/Healthy/20210827_111811_jpg.rf.b2e7134dd150d653a2105438b6190b89,Healthy,Healthy,1.8777671e-05,1.0888929e-05,0.9999703
+train/Healthy/20210827_111811_jpg.rf.d6833c98d00bfc26c02671a2ad69ad6a,Healthy,Healthy,3.0064964e-05,1.0615816e-05,0.99995935
+train/Healthy/20210827_112012_jpg.rf.15dd9b7cda25a1de31d02f646f15f2e8,Healthy,Healthy,1.0720123e-05,1.7882836e-05,0.9999714
+train/Healthy/20210827_112012_jpg.rf.b65a41e45706992303565ff8f24b8be1,Healthy,Healthy,9.080304e-06,1.8888051e-05,0.9999721
+train/Healthy/20210827_112012_jpg.rf.e4ee4ef48602bc8946b0ff1793c68b46,Healthy,Healthy,7.797278e-06,9.368644e-06,0.99998283
+train/Healthy/20210827_112203_jpg.rf.082237a9055ce90c16a151aee2e4914d,Healthy,Healthy,4.5573917e-05,3.5701578e-05,0.9999187
+train/Healthy/20210827_112203_jpg.rf.4f0e09f2b00f877650a7e53c04894c61,Healthy,Healthy,0.002226446,0.00013896693,0.99763453
+train/Healthy/20210827_112203_jpg.rf.88be9bbb270817822f6dff5de33739dd,Healthy,Healthy,0.00045463943,0.0002386441,0.9993068
+train/Healthy/IMG20210827110902_jpg.rf.2a06bbd48748d56cc2a517766771bd10,Healthy,Healthy,2.1444877e-05,3.3144718e-06,0.9999752
+train/Healthy/IMG20210827110902_jpg.rf.b66a430d345611c37f03f5b5123b8614,Healthy,Healthy,3.8679642e-05,2.313837e-06,0.9999591
+train/Healthy/IMG20210827110902_jpg.rf.e1d5103ddfd76f242b404643b4011dc6,Healthy,Healthy,1.6799526e-05,2.4921542e-06,0.9999807
+train/Healthy/IMG20210827110904_jpg.rf.604b5c7b89649919c9ba0cb964348326,Healthy,Healthy,3.0959007e-05,3.1014902e-06,0.9999659
+train/Healthy/IMG20210827110904_jpg.rf.9fc2e58119e3201eb917054465529063,Healthy,Healthy,2.3051958e-05,2.5612235e-06,0.9999745
+train/Healthy/IMG20210827110904_jpg.rf.f3b982030ca41a455c209c186024240a,Healthy,Healthy,1.4202023e-05,2.652891e-06,0.9999832
+train/Healthy/IMG20210827111048_jpg.rf.682831bde7bab6fd3838286ab42de6a2,Healthy,Healthy,7.70649e-06,2.453539e-06,0.99998975
+train/Healthy/IMG20210827111048_jpg.rf.8fd999d5f1311fba5f5fb4604c4c09f5,Healthy,Healthy,7.858486e-06,2.332056e-06,0.99998975
+train/Healthy/IMG20210827111048_jpg.rf.9fc10dd62f7060e2d2f318758ba019a6,Healthy,Healthy,1.30579965e-05,2.9827277e-06,0.9999839
+train/Healthy/IMG20210827111059_jpg.rf.6730d2e4d0874b01004b7390fe2fad6e,Healthy,Healthy,1.0762245e-05,2.4727751e-06,0.99998677
+train/Healthy/IMG20210827111059_jpg.rf.a07c84d37c567c1a3eaf118f17f797b7,Healthy,Healthy,1.2981721e-05,2.1737046e-06,0.99998486
+train/Healthy/IMG20210827111059_jpg.rf.c982c476336b86e7da53d966e0124995,Healthy,Healthy,1.6636275e-05,2.0741559e-06,0.9999813
+train/Healthy/IMG20210827111118_jpg.rf.4afce438c3d3e86065db9291130c187b,Healthy,Healthy,6.604595e-06,4.1089033e-06,0.9999894
+train/Healthy/IMG20210827111118_jpg.rf.9832eab4715b4522491f7f650ece14ba,Healthy,Healthy,6.8275604e-06,5.09367e-06,0.9999881
+train/Healthy/IMG20210827111118_jpg.rf.98dc5d54369d6fea0608d14b5b5b14ed,Healthy,Healthy,7.2395596e-06,5.3799845e-06,0.99998736
+train/Healthy/IMG20210827111253_jpg.rf.bbb85432fc299feae508fea062c98bdb,Healthy,Healthy,0.00010974936,1.4117539e-05,0.99987614
+train/Healthy/IMG20210827111253_jpg.rf.d6dcd26bffc4dccfbe5c7726be3ca274,Healthy,Healthy,0.00087013206,9.658301e-05,0.99903333
+train/Healthy/IMG20210827111253_jpg.rf.df578d44ca650051d415655d01b1fbc1,Healthy,Healthy,0.003197295,5.994922e-05,0.99674267
+train/Healthy/IMG20210827111428_jpg.rf.0af12cb475a659fa5bf49fa001aa4130,Healthy,Healthy,4.5039515e-06,4.092893e-06,0.9999914
+train/Healthy/IMG20210827111428_jpg.rf.63744d5f3ffa80c2f296f603f6a64303,Healthy,Healthy,4.9081227e-06,4.775735e-06,0.99999034
+train/Healthy/IMG20210827111428_jpg.rf.aa0af57996425c587c21b19ff4016b86,Healthy,Healthy,4.4951616e-06,4.4254707e-06,0.99999106
+train/Healthy/IMG20210827111853_jpg.rf.12aab84892a4416bde1d7cfac84eccfc,Healthy,Healthy,1.5147471e-05,5.5507185e-06,0.99997926
+train/Healthy/IMG20210827111853_jpg.rf.15ff25b3d4c36e215d830af42f930eee,Healthy,Healthy,8.092103e-06,4.47762e-06,0.99998736
+train/Healthy/IMG20210827111853_jpg.rf.1acee4d0cf2e220dd76000a0994f272d,Healthy,Healthy,1.805839e-05,7.044198e-06,0.99997497
+train/Healthy/IMG20210827112126_jpg.rf.280b5e5932b9bf19bade1ee4096769f7,Healthy,Healthy,1.285544e-05,1.1819878e-05,0.9999753
+train/Healthy/IMG20210827112126_jpg.rf.401b00db9764df0a5cfdfd53f3c6d0e0,Healthy,Healthy,1.4825479e-05,7.843056e-06,0.99997735
+train/Healthy/IMG20210827112126_jpg.rf.efd3c8274363b67080a9af154ee0d238,Healthy,Healthy,3.6052938e-05,1.7502296e-05,0.9999465
+train/Healthy/IMG20210827112212_jpg.rf.3de7a7e48793b3e5eed6982d53d43655,Healthy,Healthy,3.2255175e-05,2.9135774e-06,0.99996483
+train/Healthy/IMG20210827112212_jpg.rf.a600c0c39728254f06a478de26d26240,Healthy,Healthy,2.327817e-05,2.601556e-06,0.99997413
+train/Healthy/IMG20210827112212_jpg.rf.e1b6e3242e09822ecefc1dec353dc138,Healthy,Healthy,2.9541337e-05,2.9364367e-06,0.99996746
+train/Healthy/IMG_20210827_103405_jpg.rf.026f78b16b2e16b277abd55ee49c0e7e,Healthy,Healthy,6.8945287e-06,9.953414e-06,0.9999832
+train/Healthy/IMG_20210827_103405_jpg.rf.3b270e3ba80c4453cd91fcefadc864a1,Healthy,Healthy,7.889165e-06,1.2266803e-05,0.99997985
+train/Healthy/IMG_20210827_103405_jpg.rf.f874e48ae93be48ed2cdd440fdd31330,Healthy,Healthy,6.656369e-06,7.88921e-06,0.99998546
+train/Healthy/IMG_20210827_103504_jpg.rf.650a1bbfdf48dc115ed18bb8a5a5b65a,Healthy,Healthy,3.6908397e-05,3.22502e-06,0.9999598
+train/Healthy/IMG_20210827_103504_jpg.rf.d96173880166bb854c3ae376621c1c3a,Healthy,Healthy,0.0002506951,6.7200585e-06,0.99974257
+train/Healthy/IMG_20210827_103504_jpg.rf.fc42dc1cc129368b800a70cb0bba19b2,Healthy,Healthy,0.00013499158,6.800059e-06,0.99985814
+train/Healthy/IMG_20210827_111022_jpg.rf.1f4ccb7d7deaa4d21c4becfa820645ad,Healthy,Healthy,2.3187282e-05,8.463742e-06,0.9999683
+train/Healthy/IMG_20210827_111022_jpg.rf.b8bc6407dc9450d1ce21979e2742b387,Healthy,Healthy,2.7697137e-05,1.3185814e-05,0.9999591
+train/Healthy/IMG_20210827_111022_jpg.rf.cba26e0a2ee8e1a0067cd4e6d629b953,Healthy,Healthy,2.5867232e-05,7.736471e-06,0.9999664
+train/Healthy/IMG_20210827_111123_jpg.rf.040c704ec593d274cf06724bb92ab985,Healthy,Healthy,1.3684568e-05,9.2956825e-06,0.999977
+train/Healthy/IMG_20210827_111123_jpg.rf.3c22e938eea9642aebde42a778866b60,Healthy,Healthy,5.7836023e-05,2.8463637e-05,0.9999137
+train/Healthy/IMG_20210827_111123_jpg.rf.3cc5f6541ffab67bafbd06bfc828b0c7,Healthy,Healthy,3.598255e-05,1.8594723e-05,0.9999454
+train/Healthy/IMG_20210827_111205_jpg.rf.98d9d2c55a0370fb2c40f55a6a31d08f,Healthy,Healthy,7.3249194e-06,2.3780533e-06,0.99999034
+train/Healthy/IMG_20210827_111205_jpg.rf.e8c354943e7f57a672f6dce4e00e720d,Healthy,Healthy,1.3083519e-05,3.460023e-06,0.99998343
+train/Healthy/IMG_20210827_111205_jpg.rf.f8e40f5f61270f0de5063e81c083cc8b,Healthy,Healthy,2.2125592e-05,3.4735335e-06,0.99997437
+train/Healthy/IMG_20210827_111436_jpg.rf.6f19e33cdf028b7e200def7141266e68,Healthy,Healthy,7.6914e-06,9.405311e-06,0.99998283
+train/Healthy/IMG_20210827_111436_jpg.rf.801003df2b22fa109b3f2e3cd5dd3ee8,Healthy,Healthy,5.1637858e-06,7.2678968e-06,0.9999876
+train/Healthy/IMG_20210827_111436_jpg.rf.ed279416a2f892accaf34d5461caa944,Healthy,Healthy,6.1441187e-06,9.08042e-06,0.99998474
+train/Healthy/IMG_20210827_111643_jpg.rf.6a4e4b12d86454002684e1438b5fd301,Healthy,Healthy,3.647834e-05,5.3588533e-06,0.99995816
+train/Healthy/IMG_20210827_111643_jpg.rf.726580349c14f4204abb99fee311c645,Healthy,Healthy,1.1568754e-05,3.5838332e-06,0.99998486
+train/Healthy/IMG_20210827_111643_jpg.rf.a5fa7823e1d0631daacb00c3e1ab6c7e,Healthy,Healthy,2.038308e-05,3.814936e-06,0.9999758
+train/Healthy/IMG_20210827_112107_jpg.rf.cb651b3e6b5d21df62cd15b9cb4c2f29,Healthy,Healthy,7.587009e-06,2.9250527e-06,0.9999894
+train/Healthy/IMG_20210827_112107_jpg.rf.d11856aa0f73110246ab08367d21e1e8,Healthy,Healthy,8.332682e-06,4.306085e-06,0.99998736
+train/Healthy/IMG_20210827_112107_jpg.rf.fd5194870529e7e8ceaacb3d7dfd7f78,Healthy,Healthy,6.4013975e-06,3.4735883e-06,0.9999901
+train/Healthy/IMG_20210827_112401_jpg.rf.758c3b75ad113ab44322e63e72fbcfcc,Healthy,Healthy,8.34894e-06,8.203465e-06,0.99998343
+train/Healthy/IMG_20210827_112401_jpg.rf.94cf3989348e89566c96a0653b72bd4b,Healthy,Healthy,8.5971515e-06,8.647672e-06,0.9999827
+train/Healthy/IMG_20210827_112401_jpg.rf.e4dbeac158289a82a2776ca9ae3eba74,Healthy,Healthy,8.681517e-06,8.69849e-06,0.9999826
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-01-PM_jpeg.rf.a175cb2c4aaceb3bd5833299e8212c4d,Healthy,Healthy,9.423756e-06,1.7950459e-06,0.9999888
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-01-PM_jpeg.rf.e1176a0cc37592558bccc78dbe7fc005,Healthy,Healthy,9.992421e-06,1.7950449e-06,0.9999882
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-01-PM_jpeg.rf.f0744c12e94cf03251134ddad3b84531,Healthy,Healthy,9.516232e-06,2.0580296e-06,0.99998844
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-32-PM_jpeg.rf.5965427bcf6cba0d90d298ba5285d88b,Healthy,Healthy,1.5177103e-05,4.4081703e-06,0.99998045
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-32-PM_jpeg.rf.71cf74cd1240a7a645b3bc5736d776f0,Healthy,Healthy,7.3249125e-06,3.3667147e-06,0.9999894
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-32-PM_jpeg.rf.94ef37a84d2209caa697a1581c3d7adf,Healthy,Healthy,8.365309e-06,2.6737137e-06,0.99998903
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-45-PM_jpeg.rf.4023f9290f32e58f4e6fb27b00909005,Healthy,Healthy,1.5658901e-05,2.260289e-06,0.9999821
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-45-PM_jpeg.rf.724a927a66fd0422289869908a0c9f12,Healthy,Healthy,1.9949852e-05,3.225075e-06,0.9999769
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-45-PM_jpeg.rf.752b28c44b05c550e4cdd77c30050bcb,Healthy,Healthy,1.9717454e-05,2.286923e-06,0.99997807
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-46-PM_jpeg.rf.6ec6895388788353b17011e69a0534c7,Healthy,Healthy,2.5416333e-05,1.49999705e-05,0.9999596
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-46-PM_jpeg.rf.bb044faf57571a8e567073d301fd50ad,Healthy,Healthy,1.7366523e-05,1.1344841e-05,0.9999713
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-46-PM_jpeg.rf.de89c57b072f7c78a858a3d663ab4b20,Healthy,Healthy,1.538588e-05,1.3818776e-05,0.9999708
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-50-PM_jpeg.rf.35d4033f32d7d11325028dc5bcb855e4,Healthy,Healthy,6.7217193e-06,3.6831984e-06,0.9999896
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-50-PM_jpeg.rf.982d254cbcf29d66a46a2f48cd5bb885,Healthy,Healthy,9.277634e-06,4.1899325e-06,0.9999865
+train/Healthy/WhatsApp-Image-2021-08-27-at-12-18-50-PM_jpeg.rf.ce551e22ecf087730bfbbe44179fe80d,Healthy,Healthy,7.099536e-06,5.1738816e-06,0.9999877
+train/Rust_disease/20150428_101847_jpg.rf.290eb035d236e072bad4324597712067,Rust,Rust,0.00021173457,0.9997838,4.4418707e-06
+train/Rust_disease/20150428_101847_jpg.rf.6158094be074babab1442bc581f91b55,Rust,Rust,0.0009936906,0.9990018,4.4907147e-06
+train/Rust_disease/20150428_101847_jpg.rf.8f7caa8682b08a99e398bbd999c2151c,Rust,Rust,0.013064318,0.9869227,1.3039354e-05
+train/Rust_disease/20150429_093849_jpg.rf.0e5c7bd151bc516bdf15d759ea4761a8,Rust,Rust,5.0540507e-06,0.999992,2.9136568e-06
+train/Rust_disease/20150429_093849_jpg.rf.96d289914be09bef991d27aac0697313,Rust,Rust,4.2063557e-06,0.9999924,3.3799017e-06
+train/Rust_disease/20150429_093849_jpg.rf.ee344ee3dce0757c4fec245a5b013cb8,Rust,Rust,4.6469245e-06,0.999992,3.3799004e-06
+train/Rust_disease/20150429_093955_jpg.rf.7602c350117e3b3f662465caafe49d18,Rust,Rust,7.211356e-06,0.9999902,2.531424e-06
+train/Rust_disease/20150429_093955_jpg.rf.96516a67177eee196eff33ccf43e145c,Rust,Rust,4.314532e-06,0.9999939,1.781086e-06
+train/Rust_disease/20150429_093955_jpg.rf.d8aaeccc11981143372085824d45f934,Rust,Rust,5.004939e-06,0.9999927,2.2165946e-06
+train/Rust_disease/20210917_093523_jpg.rf.21642a45a60c7449ba484167ceb9ad24,Rust,Rust,3.4940172e-06,0.99999475,1.7466381e-06
+train/Rust_disease/20210917_093523_jpg.rf.a8a0fe3652a19ea6b7beaece05a41188,Rust,Rust,3.3601639e-06,0.9999949,1.8020825e-06
+train/Rust_disease/20210917_093523_jpg.rf.e053dbcb50ac5ae936d31bcf7fa16486,Rust,Rust,3.144276e-06,0.999995,1.8665639e-06
+train/Rust_disease/20210917_094555_jpg.rf.3d9552a490c6ed823302df350a8d4400,Rust,Rust,3.0774438e-06,0.999995,1.9714844e-06
+train/Rust_disease/20210917_094555_jpg.rf.85ebf2e35de4372e600fd9d28eff3f20,Rust,Rust,3.494017e-06,0.99999464,1.8448172e-06
+train/Rust_disease/20210917_094555_jpg.rf.8c4c60f627db643d53814cc12429ae95,Rust,Rust,3.1875586e-06,0.99999475,2.0025304e-06
+train/Rust_disease/20210917_095114_jpg.rf.0885429b4042f3610a1684ea56f6c621,Rust,Rust,2.994435e-06,0.999995,1.9637985e-06
+train/Rust_disease/20210917_095114_jpg.rf.201988b073c68e9e543ecf123f02b3e8,Rust,Rust,3.3145361e-06,0.99999464,2.0340653e-06
+train/Rust_disease/20210917_095114_jpg.rf.b2d3022c0333aa38afa79084a26f1862,Rust,Rust,3.263149e-06,0.99999464,2.0904517e-06
+train/Rust_disease/20210917_095235_jpg.rf.2dd89a7a09a978e968b3dfeddebbd10d,Rust,Rust,8.54698e-06,0.9999894,2.0340547e-06
+train/Rust_disease/20210917_095235_jpg.rf.7fb54cb70511ab53c3f7d83550cbaa53,Rust,Rust,7.5132857e-06,0.99999046,2.026127e-06
+train/Rust_disease/20210917_095235_jpg.rf.d14c248066a26dd7da6a0bbc399d2b10,Rust,Rust,1.0910402e-05,0.99998736,1.6797129e-06
+train/Rust_disease/20210917_095243_jpg.rf.094003fd7649f28f553f814e8abeeacc,Rust,Rust,1.0678486e-05,0.9999862,3.2000069e-06
+train/Rust_disease/20210917_095243_jpg.rf.4846a5bbfb0f1ec75c30a62c87e2f607,Rust,Rust,1.0678487e-05,0.9999863,2.9711064e-06
+train/Rust_disease/20210917_095243_jpg.rf.c4f64474ef7eb6e7643142b0fbdba769,Rust,Rust,1.0804362e-05,0.9999863,2.9022808e-06
+train/Rust_disease/20210917_095339_jpg.rf.068fe93684d4bef7e07c7984f296e306,Rust,Rust,6.5276654e-06,0.999992,1.4593667e-06
+train/Rust_disease/20210917_095339_jpg.rf.3da1c6b31228c06c8caf3eeda827295a,Rust,Rust,7.858496e-06,0.99999094,1.195761e-06
+train/Rust_disease/20210917_095339_jpg.rf.f1d36304e039c8d0f59d41a4f1f66c6f,Rust,Rust,5.286272e-06,0.9999933,1.3602812e-06
+train/Rust_disease/20210917_095450_jpg.rf.195f0dbf348f4ee45650f6af7b917990,Rust,Rust,1.1345018e-05,0.9999869,1.8091212e-06
+train/Rust_disease/20210917_095450_jpg.rf.58b92bd115a35710a9101d909e2ef551,Rust,Rust,7.1692293e-06,0.9999907,2.1150852e-06
+train/Rust_disease/20210917_095450_jpg.rf.b1bff2fb5313043eefbb6e84847cf38d,Rust,Rust,7.07188e-06,0.9999908,2.082294e-06
+train/Rust_disease/20210917_095539_jpg.rf.201dacb39b4999a12b52d7a607c6599f,Rust,Rust,5.73819e-06,0.9999926,1.6601525e-06
+train/Rust_disease/20210917_095539_jpg.rf.22903624bb3222d756cb2f13df1565f5,Rust,Rust,5.6602717e-06,0.9999926,1.7534704e-06
+train/Rust_disease/20210917_095539_jpg.rf.3366eb835cdddeac84aab9cbeb8e62d3,Rust,Rust,5.693534e-06,0.9999925,1.8020781e-06
+train/Rust_disease/20210917_095754_jpg.rf.1b622313c3edcc57ece83f775939f586,Rust,Rust,4.610771e-06,0.9999939,1.511588e-06
+train/Rust_disease/20210917_095754_jpg.rf.b907dac40c83b2c56a3106508d81d164,Rust,Rust,3.9207634e-06,0.9999945,1.6153757e-06
+train/Rust_disease/20210917_095754_jpg.rf.ccf84578b9ee618d073b98966963a05d,Rust,Rust,3.611977e-06,0.99999475,1.6028051e-06
+train/Rust_disease/20210917_095856_jpg.rf.6ecfa37a2b614085ab28bddf7d292f53,Rust,Rust,3.704861e-06,0.9999945,1.8162158e-06
+train/Rust_disease/20210917_095856_jpg.rf.bacb461675922ea158e580164a26a6f4,Rust,Rust,3.2631494e-06,0.99999475,2.0340656e-06
+train/Rust_disease/20210917_095856_jpg.rf.c704b548de805ef7bbff638fe60c7405,Rust,Rust,3.0061547e-06,0.9999949,2.1568103e-06
+train/Rust_disease/20210917_100013_jpg.rf.1521cd728e973505fc3983c30bcc68d0,Rust,Rust,4.425483e-06,0.9999938,1.7741418e-06
+train/Rust_disease/20210917_100013_jpg.rf.6a0ed36e16d902390b8a944e14d08407,Rust,Rust,4.3229675e-06,0.99999404,1.6928984e-06
+train/Rust_disease/20210917_100013_jpg.rf.a3e1c00388e8a779a877934d3882d997,Rust,Rust,3.9592387e-06,0.9999943,1.7880576e-06
+train/Rust_disease/20210917_100122_jpg.rf.875e7533dc4b9c7fb8571bf19c692636,Rust,Rust,4.1089243e-06,0.9999945,1.4255642e-06
+train/Rust_disease/20210917_100122_jpg.rf.bac237882edaa52436e8f6ef20036ad0,Rust,Rust,4.0929053e-06,0.9999944,1.4939781e-06
+train/Rust_disease/20210917_100122_jpg.rf.c945c4293afea1b09edfc384460a9768,Rust,Rust,4.3145337e-06,0.9999943,1.4144699e-06
+train/Rust_disease/20210917_100637_jpg.rf.35067e46ae0c1b5ebeed13eadf35c807,Rust,Rust,4.108923e-06,0.99999416,1.7330445e-06
+train/Rust_disease/20210917_100637_jpg.rf.aacc3d28a618df7504eef3c9cee75885,Rust,Rust,4.565962e-06,0.9999937,1.6928979e-06
+train/Rust_disease/20210917_100637_jpg.rf.ea3430d301288c5add899595374f33e8,Rust,Rust,4.092904e-06,0.99999416,1.7950556e-06
+train/Rust_disease/20210917_100748_jpg.rf.6a6e8fbe54d1cf776b828bc2e25efe0e,Rust,Rust,0.0072749024,0.9927174,7.710448e-06
+train/Rust_disease/20210917_100748_jpg.rf.b0c4ecfdec0fe4c6d88357f71ca9c671,Rust,Rust,0.015145138,0.984845,9.898933e-06
+train/Rust_disease/20210917_100748_jpg.rf.e358f98a890872cdf9cf0bf065ae107f,Rust,Rust,0.002716955,0.9972779,5.200331e-06
+train/Rust_disease/20210917_100808_jpg.rf.a40e938b7f828c01bd975660182119a7,Rust,Rust,3.2188411e-06,0.99999523,1.5841327e-06
+train/Rust_disease/20210917_100808_jpg.rf.c2a159b635cc995cd86c467e8614bd85,Rust,Rust,3.353608e-06,0.999995,1.7061776e-06
+train/Rust_disease/20210917_100808_jpg.rf.cd3c1f6875e6439fdc17407795b8dc9b,Rust,Rust,3.2823268e-06,0.9999951,1.6216991e-06
+train/Rust_disease/20210917_100941_jpg.rf.b05556b7c59c2406ae599b09abed3df0,Rust,Rust,3.6760289e-06,0.9999944,1.9485149e-06
+train/Rust_disease/20210917_100941_jpg.rf.dbc83baa2a2f6ccc8e9681bad2a83834,Rust,Rust,2.9136663e-06,0.99999535,1.6797263e-06
+train/Rust_disease/20210917_100941_jpg.rf.f3da4d3e2de23212d5d87ff3f2b9e83e,Rust,Rust,3.2377548e-06,0.9999945,2.225274e-06
+train/Rust_disease/20210917_101218_jpg.rf.1cb85590fb5dab708a76e73cc8b24406,Rust,Rust,3.7558602e-06,0.9999943,1.9333509e-06
+train/Rust_disease/20210917_101218_jpg.rf.8001e4485ca5a47883433df817c0e133,Rust,Rust,4.0531295e-06,0.9999943,1.673176e-06
+train/Rust_disease/20210917_101218_jpg.rf.f5910771d7969a41d2c7f99c2751a7e3,Rust,Rust,3.225133e-06,0.9999949,1.8812034e-06
+train/Rust_disease/20210917_101220_jpg.rf.3adf6f78ece2711d20c5934bf3a56537,Rust,Rust,3.6119761e-06,0.9999945,1.8738687e-06
+train/Rust_disease/20210917_101220_jpg.rf.cc9d327c6c7e5ceaf45cd8914a8e5bda,Rust,Rust,3.500848e-06,0.99999464,1.8592863e-06
+train/Rust_disease/20210917_101220_jpg.rf.d38b4c0e66d3d4f276b78d25b35cb828,Rust,Rust,3.3405333e-06,0.9999949,1.8376255e-06
+train/Rust_disease/20210917_101300_jpg.rf.004bf88b2c01298500c97f7e41f079aa,Rust,Rust,5.8285555e-06,0.99999297,1.1818323e-06
+train/Rust_disease/20210917_101300_jpg.rf.5926c1facb68d663f90995432aaa9b3b,Rust,Rust,3.5145513e-06,0.999995,1.5474359e-06
+train/Rust_disease/20210917_101300_jpg.rf.9e172cabdba1806b67b118674e70f9c3,Rust,Rust,4.486405e-06,0.9999943,1.1772263e-06
+train/Rust_disease/20210917_101509_jpg.rf.068b2ee01e268293aab25b055b093346,Rust,Rust,3.321018e-06,0.99999523,1.4765741e-06
+train/Rust_disease/20210917_101509_jpg.rf.53dc240e1e3eae2ee25aab6bd7918291,Rust,Rust,3.3016156e-06,0.9999951,1.5353938e-06
+train/Rust_disease/20210917_101509_jpg.rf.e0e2c16864db65e0bcb55979cbd95da1,Rust,Rust,3.2062917e-06,0.9999951,1.6472371e-06
+train/Rust_disease/20210917_101622_jpg.rf.31ef675478787664eb02965d1ad38952,Rust,Rust,5.5081447e-05,0.999943,1.8811058e-06
+train/Rust_disease/20210917_101622_jpg.rf.847cba6f65b75223534cb7631073e8d7,Rust,Rust,0.00033731916,0.99965966,2.9934308e-06
+train/Rust_disease/20210917_101622_jpg.rf.a6ed9317804ab792ee7de77405eb4024,Rust,Rust,0.00068919227,0.9993068,4.0424397e-06
+train/Rust_disease/20210917_101651_jpg.rf.6fbb95969d1b9e3c923a920306d40eaa,Rust,Rust,3.473601e-06,0.9999938,2.6946966e-06
+train/Rust_disease/20210917_101651_jpg.rf.efc40d001e8f9345d1b7238503f4aebf,Rust,Rust,3.2377554e-06,0.99999475,1.9792e-06
+train/Rust_disease/20210917_101651_jpg.rf.f185f4a790e27c1efd168f63bb95cb9d,Rust,Rust,3.3931378e-06,0.9999945,2.1150931e-06
+train/Rust_disease/20210917_102103_jpg.rf.32f207e12d82a6b3f43b2565d7ec77be,Rust,Rust,3.1751317e-06,0.99999475,2.0741838e-06
+train/Rust_disease/20210917_102103_jpg.rf.ba5f87491c304337900273ab150048b2,Rust,Rust,3.3145357e-06,0.9999945,2.1484009e-06
+train/Rust_disease/20210917_102103_jpg.rf.bf78c28a9cdd3fe251c734ec6c588522,Rust,Rust,3.10158e-06,0.9999949,1.9792003e-06
+train/Rust_disease/20210925_120723_jpg.rf.a533b81c878ac9abe55b2f1455fd8e6d,Rust,Rust,4.116956e-06,0.99999416,1.719558e-06
+train/Rust_disease/20210925_120723_jpg.rf.df0cccfe8e7e13bb7e9bb96b050cef85,Rust,Rust,3.6332024e-06,0.9999945,1.8376248e-06
+train/Rust_disease/20210925_120723_jpg.rf.f2a805b53802a0be8a19ca37534b933c,Rust,Rust,4.583832e-06,0.99999356,1.8020801e-06
+train/Rust_disease/20210925_120739_jpg.rf.064a4137a5fd797efd8f89ace9b7e5bc,Rust,Rust,4.1573585e-06,0.9999944,1.4536806e-06
+train/Rust_disease/20210925_120739_jpg.rf.5bb23e3219d62bb1616d1023a78910b7,Rust,Rust,3.6616984e-06,0.99999464,1.7128548e-06
+train/Rust_disease/20210925_120739_jpg.rf.84e57cbde36cb354600eda724a2cf8df,Rust,Rust,3.9747347e-06,0.9999943,1.6995247e-06
+train/Rust_disease/20210925_121026_jpg.rf.5bb08d37f0849a2138b720e487721ee4,Rust,Rust,2.9944329e-06,0.9999943,2.726462e-06
+train/Rust_disease/20210925_121026_jpg.rf.a9c3eaadf596fc0ca4c12e8f0c12e525,Rust,Rust,2.6947e-06,0.9999951,2.2252755e-06
+train/Rust_disease/20210925_121026_jpg.rf.aaf03bdd75aeeeb3a7d2212fd59edeb4,Rust,Rust,2.7693982e-06,0.9999944,2.8240195e-06
+train/Rust_disease/20210925_121754_jpg.rf.57f286bf3824acf30ec2d7995175c65b,Rust,Rust,4.583831e-06,0.9999933,2.0340626e-06
+train/Rust_disease/20210925_121754_jpg.rf.a4ddc6a6d9d7502d736694cbbe5a2e38,Rust,Rust,4.4168482e-06,0.9999939,1.6995241e-06
+train/Rust_disease/20210925_121754_jpg.rf.bafefc121e1e495d73e104dea38ef637,Rust,Rust,4.869941e-06,0.9999932,1.9033754e-06
+train/Rust_disease/20210925_121800_jpg.rf.14983f1d65a4aa12261dc37101de7c60,Rust,Rust,3.9747356e-06,0.9999945,1.4593704e-06
+train/Rust_disease/20210925_121800_jpg.rf.b3b25fcac5f7157153184c7847220e13,Rust,Rust,4.2726033e-06,0.99999404,1.6995243e-06
+train/Rust_disease/20210925_121800_jpg.rf.e9ee14af5a4505b30d9c8fa4d52645da,Rust,Rust,3.668858e-06,0.9999949,1.4823527e-06
+train/Rust_disease/IMG_20210827_111453_jpg.rf.2aa2ad6f3952f80821cb30ec498a6d95,Rust,Rust,3.6403048e-06,0.9999944,2.0025298e-06
+train/Rust_disease/IMG_20210827_111453_jpg.rf.6f31f1b1aff2f6195d9073ee72bb0c18,Rust,Rust,3.8224644e-06,0.99999416,2.0741827e-06
+train/Rust_disease/IMG_20210827_111453_jpg.rf.8427c9c47bbc301e72d38eae6ce9762b,Rust,Rust,3.7927196e-06,0.99999464,1.6028049e-06
+train/Rust_disease/IMG_20210827_111640_jpg.rf.333d994e1a84c3f4bc517c1de6324980,Rust,Rust,3.9669812e-06,0.9999949,1.1957657e-06
+train/Rust_disease/IMG_20210827_111640_jpg.rf.40c258dcd3e998a116fdd8801f587c57,Rust,Rust,3.2000364e-06,0.99999535,1.4255654e-06
+train/Rust_disease/IMG_20210827_111640_jpg.rf.4cf30065e9725e8352edf63cf1a986bd,Rust,Rust,4.0689897e-06,0.99999356,2.3687896e-06
+train/Rust_disease/IMG_20210917_094149_BURST1_jpg.rf.132543e6565277867044db91d6a71016,Rust,Rust,3.3733143e-06,0.99999464,2.018236e-06
+train/Rust_disease/IMG_20210917_094149_BURST1_jpg.rf.72510698f98e9350d5b21b64cd0c3299,Rust,Rust,3.399772e-06,0.99999464,1.994723e-06
+train/Rust_disease/IMG_20210917_094149_BURST1_jpg.rf.b66279d9e38e8353f09ba3363e239d5b,Rust,Rust,3.275921e-06,0.99999475,1.9108277e-06
+train/Rust_disease/IMG_20210917_094411_jpg.rf.1414b7549f50d7ed2974e8a2592a2394,Rust,Rust,4.348372e-06,0.99999404,1.6153749e-06
+train/Rust_disease/IMG_20210917_094411_jpg.rf.14774dc62ab535607d499b54fe6b9bd0,Rust,Rust,3.9592387e-06,0.9999943,1.7262882e-06
+train/Rust_disease/IMG_20210917_094411_jpg.rf.ea0d5085f66c0497f7c9ed41ba12a6b5,Rust,Rust,4.2893257e-06,0.9999939,1.8304594e-06
+train/Rust_disease/IMG_20210917_094452_BURST1_jpg.rf.21a001cecfedbf886e62ebe442f7633a,Rust,Rust,2.8909874e-06,0.9999938,3.2504242e-06
+train/Rust_disease/IMG_20210917_094452_BURST1_jpg.rf.415965f307ad2f3558e07aff65616e41,Rust,Rust,3.0415868e-06,0.9999938,3.2000314e-06
+train/Rust_disease/IMG_20210917_094452_BURST1_jpg.rf.a1bffbf7a86ec0c4685c19a1ae4aa004,Rust,Rust,2.8684917e-06,0.9999945,2.6425782e-06
+train/Rust_disease/IMG_20210917_094452_BURST2_jpg.rf.32e74ba09896a30d52b30c01874dd4d3,Rust,Rust,2.9023051e-06,0.99999464,2.4824728e-06
+train/Rust_disease/IMG_20210917_094452_BURST2_jpg.rf.60dbc95959dda2b5cc1204928dabf8ac,Rust,Rust,2.7693995e-06,0.9999949,2.4155133e-06
+train/Rust_disease/IMG_20210917_094452_BURST2_jpg.rf.a6311f02b3e07ea98b84d1ac9cd7a2b9,Rust,Rust,2.9023033e-06,0.99999404,3.1137167e-06
+train/Rust_disease/IMG_20210917_094452_BURST3_jpg.rf.2403727bf0bff7a702cc0eddcac465e4,Rust,Rust,2.9136627e-06,0.99999404,3.0179178e-06
+train/Rust_disease/IMG_20210917_094452_BURST3_jpg.rf.c2c7a8f33b3edfe6b6168eb60d1c96f2,Rust,Rust,2.8797183e-06,0.9999944,2.780237e-06
+train/Rust_disease/IMG_20210917_094452_BURST3_jpg.rf.d7f45e7dedd4fe2886e52e6035266282,Rust,Rust,2.8350723e-06,0.9999944,2.7586013e-06
+train/Rust_disease/IMG_20210917_094549_BURST3_jpg.rf.b19e793a8304c60e9918ec6497fce3cd,Rust,Rust,2.902306e-06,0.999995,2.131683e-06
+train/Rust_disease/IMG_20210917_094549_BURST3_jpg.rf.bb58b731ce07019f2e520b43086d6f08,Rust,Rust,2.85731e-06,0.999995,2.1400263e-06
+train/Rust_disease/IMG_20210917_094549_BURST3_jpg.rf.d3c115b749c1498a925afbce21859a16,Rust,Rust,2.715835e-06,0.9999951,2.1233725e-06
+train/Rust_disease/IMG_20210917_094608_BURST1_jpg.rf.2c5e6501b86126012ad048fb5934e33b,Rust,Rust,3.138141e-06,0.999995,1.8665639e-06
+train/Rust_disease/IMG_20210917_094608_BURST1_jpg.rf.382a7a370fd02da6b7b2e1ff8f46c31b,Rust,Rust,3.168937e-06,0.999995,1.7950571e-06
+train/Rust_disease/IMG_20210917_094608_BURST1_jpg.rf.da61be9b1276059da610cd4dafa25c1e,Rust,Rust,3.2062917e-06,0.9999951,1.6731774e-06
+train/Rust_disease/IMG_20210917_094608_BURST2_jpg.rf.3dd49ac52d8b3f905c612e829d85b8ae,Rust,Rust,3.0297329e-06,0.9999951,1.8448181e-06
+train/Rust_disease/IMG_20210917_094608_BURST2_jpg.rf.4ec1f5df7ffebb87a6810d7fc5554bc0,Rust,Rust,3.1137195e-06,0.9999949,1.9637982e-06
+train/Rust_disease/IMG_20210917_094608_BURST2_jpg.rf.8b950f8285390c5975ad3b26ec978ba1,Rust,Rust,3.1565828e-06,0.9999951,1.7061778e-06
+train/Rust_disease/IMG_20210917_094608_BURST3_jpg.rf.8d172e5410445dc8ba5329287c411b03,Rust,Rust,3.138141e-06,0.999995,1.9108281e-06
+train/Rust_disease/IMG_20210917_094608_BURST3_jpg.rf.ce4168787b44949f0af109429c724a74,Rust,Rust,3.1937916e-06,0.9999951,1.679726e-06
+train/Rust_disease/IMG_20210917_094608_BURST3_jpg.rf.cf0afb7da6c3892c74027c3209365d9b,Rust,Rust,3.2887426e-06,0.99999475,1.9183067e-06
+train/Rust_disease/IMG_20210917_094652_jpg.rf.1ae05bffeec709498b2578727fc966a7,Rust,Rust,3.6545541e-06,0.99999475,1.571804e-06
+train/Rust_disease/IMG_20210917_094652_jpg.rf.200b76f26ba0a2a0bcf9ed8a157eed87,Rust,Rust,3.6190393e-06,0.9999949,1.4998262e-06
+train/Rust_disease/IMG_20210917_094652_jpg.rf.4b914ee7afa02b55494a416d306f71b8,Rust,Rust,3.6976328e-06,0.99999475,1.5353933e-06
+train/Rust_disease/IMG_20210917_094709_BURST2_jpg.rf.3e8816ca3a04ce3a4a377fccf55feaf3,Rust,Rust,3.0594651e-06,0.9999951,1.8520385e-06
+train/Rust_disease/IMG_20210917_094709_BURST2_jpg.rf.5c6cf89e2229b994167b0ac843990e21,Rust,Rust,3.1565824e-06,0.999995,1.8959581e-06
+train/Rust_disease/IMG_20210917_094709_BURST2_jpg.rf.83861a61a62c55e1de5134b6ce81fbb1,Rust,Rust,3.4600616e-06,0.99999464,1.9108275e-06
+train/Rust_disease/IMG_20210917_094709_BURST3_jpg.rf.3e9c2d0e445a82093a127e0f88da0a81,Rust,Rust,3.611977e-06,0.99999475,1.6862996e-06
+train/Rust_disease/IMG_20210917_094709_BURST3_jpg.rf.834ce5f47729eb467a95549314f3e210,Rust,Rust,3.0955289e-06,0.9999951,1.8233254e-06
+train/Rust_disease/IMG_20210917_094709_BURST3_jpg.rf.91d55c42a2ca06807d0374712c229f81,Rust,Rust,3.2251323e-06,0.99999464,2.148401e-06
+train/Rust_disease/IMG_20210917_094709_BURST5_jpg.rf.8484eea2b86ae258e0676bf9525841f1,Rust,Rust,3.555978e-06,0.99999464,1.8091353e-06
+train/Rust_disease/IMG_20210917_094709_BURST5_jpg.rf.c4c126d0f1fe498971606557cd70b11d,Rust,Rust,3.521421e-06,0.99999464,1.802082e-06
+train/Rust_disease/IMG_20210917_094709_BURST5_jpg.rf.d6238a93fad1e61c41a820fe70cd58f8,Rust,Rust,3.1504235e-06,0.9999951,1.7880591e-06
+train/Rust_disease/IMG_20210917_094709_BURST6_jpg.rf.24204463c00aa3cdef511f0c43a2d4dc,Rust,Rust,3.10158e-06,0.9999949,2.058043e-06
+train/Rust_disease/IMG_20210917_094709_BURST6_jpg.rf.6d447fef7f13001c68f394326139b0a2,Rust,Rust,3.2759208e-06,0.99999464,2.1400256e-06
+train/Rust_disease/IMG_20210917_094709_BURST6_jpg.rf.804701ea712fe64260e2264dd1c9808a,Rust,Rust,3.125907e-06,0.9999951,1.809136e-06
+train/Rust_disease/IMG_20210917_094722_BURST5_jpg.rf.61877e2b2470930c9f02b65c9c42c1a7,Rust,Rust,4.029449e-06,0.99999404,1.9791987e-06
+train/Rust_disease/IMG_20210917_094722_BURST5_jpg.rf.b2b5d1b350f79f27898fc9dfc11f102e,Rust,Rust,3.6688568e-06,0.9999945,1.844817e-06
+train/Rust_disease/IMG_20210917_094722_BURST5_jpg.rf.cc6cdf732d069c3740a62dd0a574eeb6,Rust,Rust,3.7705606e-06,0.9999944,1.823324e-06
+train/Rust_disease/IMG_20210917_094904_jpg.rf.810614def4a40c4b044acb4903b4debe,Rust,Rust,3.168937e-06,0.999995,1.8376257e-06
+train/Rust_disease/IMG_20210917_094904_jpg.rf.953b2314732fa0f58007fed6fc4542d3,Rust,Rust,3.2951739e-06,0.99999523,1.4765741e-06
+train/Rust_disease/IMG_20210917_094904_jpg.rf.c9dce16e4fa505c7c7a06d6c82d41fe0,Rust,Rust,3.4668271e-06,0.9999949,1.673177e-06
+train/Rust_disease/IMG_20210917_094948_BURST1_jpg.rf.1c009066c01cadbfef02a1e4aedd636b,Rust,Rust,3.2062912e-06,0.999995,1.859287e-06
+train/Rust_disease/IMG_20210917_094948_BURST1_jpg.rf.2c07d8d199fe04b6cc74c1e90ccab150,Rust,Rust,3.3733147e-06,0.99999475,1.9108277e-06
+train/Rust_disease/IMG_20210917_094948_BURST1_jpg.rf.811c9ece666cb95af311f12061314728,Rust,Rust,3.1137195e-06,0.9999949,2.026136e-06
+train/Rust_disease/IMG_20210917_095020_BURST3_jpg.rf.8c2a5d51d076f351f3971496c4ddf763,Rust,Rust,4.365391e-06,0.99999404,1.559571e-06
+train/Rust_disease/IMG_20210917_095020_BURST3_jpg.rf.a055afeefab412d49dc3dc04c96e2202,Rust,Rust,4.4168482e-06,0.9999939,1.6731755e-06
+train/Rust_disease/IMG_20210917_095020_BURST3_jpg.rf.ccc32006ead1b01121790458e1097257,Rust,Rust,3.943803e-06,0.9999945,1.5234444e-06
+train/Rust_disease/IMG_20210917_095031_BURST10_jpg.rf.1d720e05d25210ac85dc638acffdefc7,Rust,Rust,1.6346414e-05,0.99998236,1.3287556e-06
+train/Rust_disease/IMG_20210917_095031_BURST10_jpg.rf.e7b138e9b230a1eb769da7f205a6fc65,Rust,Rust,6.502217e-06,0.999992,1.5234406e-06
+train/Rust_disease/IMG_20210917_095031_BURST10_jpg.rf.ea199bb8d9edee3b1587f01cb33f0b5b,Rust,Rust,1.3845994e-05,0.99998534,8.646404e-07
+train/Rust_disease/IMG_20210917_095121_jpg.rf.0060cd8616f8151066e7221e50a5a91a,Rust,Rust,3.8150083e-06,0.99999475,1.4823526e-06
+train/Rust_disease/IMG_20210917_095121_jpg.rf.905f23b662368ad7b22c229e5ce835f9,Rust,Rust,3.6688589e-06,0.9999951,1.1680661e-06
+train/Rust_disease/IMG_20210917_095121_jpg.rf.f8fa21c321e165512d9f529bec307933,Rust,Rust,3.5698972e-06,0.999995,1.4311443e-06
+train/Rust_disease/IMG_20210917_095225_BURST1_jpg.rf.063a2d067ec82fa53fe2a9b38dbef9f3,Rust,Rust,3.6190393e-06,0.9999949,1.5414029e-06
+train/Rust_disease/IMG_20210917_095225_BURST1_jpg.rf.0f0b55be5bcff6d913c9427a7d774115,Rust,Rust,3.5008488e-06,0.9999949,1.5779563e-06
+train/Rust_disease/IMG_20210917_095225_BURST1_jpg.rf.f9e1162923d79e04c43ccf1169318f21,Rust,Rust,3.6760307e-06,0.9999949,1.4939789e-06
+train/Rust_disease/IMG_20210917_095225_BURST3_jpg.rf.1b3d2dd7a7f9d628ea3ce89cc8f3f458,Rust,Rust,3.6976328e-06,0.99999475,1.5903321e-06
+train/Rust_disease/IMG_20210917_095225_BURST3_jpg.rf.97381011631f11d8886132992e0fbd8f,Rust,Rust,3.4264374e-06,0.9999949,1.6995257e-06
+train/Rust_disease/IMG_20210917_095225_BURST3_jpg.rf.dfde8c880384e42afaab803cf3703cb5,Rust,Rust,3.3799108e-06,0.9999951,1.547436e-06
+train/Rust_disease/IMG_20210917_095225_BURST4_jpg.rf.09c2b6930c90635d702879d4236b740a,Rust,Rust,3.528306e-06,0.9999949,1.6090786e-06
+train/Rust_disease/IMG_20210917_095225_BURST4_jpg.rf.17ce628b74f960fbdc1719cfeeeaf07a,Rust,Rust,3.6760302e-06,0.99999475,1.5414026e-06
+train/Rust_disease/IMG_20210917_095225_BURST4_jpg.rf.b263631736177f4b0f47be0c95181f54,Rust,Rust,3.5352045e-06,0.999995,1.5056966e-06
+train/Rust_disease/IMG_20210917_095230_BURST2_jpg.rf.27a2e0aea1e6a542fc0f8fcf53a8ad2a,Rust,Rust,3.041591e-06,0.99999523,1.746639e-06
+train/Rust_disease/IMG_20210917_095230_BURST2_jpg.rf.4c80dad5ea6699e7c64e3b02f9f49e4d,Rust,Rust,3.138141e-06,0.999995,1.8885664e-06
+train/Rust_disease/IMG_20210917_095230_BURST2_jpg.rf.ca23fd50b55cbe9601b418678d0e44d9,Rust,Rust,2.9769421e-06,0.99999547,1.5056972e-06
+train/Rust_disease/IMG_20210917_095230_BURST3_jpg.rf.af081601c3982b2f92109f8f5f443c02,Rust,Rust,2.8853515e-06,0.9999956,1.5353945e-06
+train/Rust_disease/IMG_20210917_095230_BURST3_jpg.rf.b2846bc642ec2cc0b5e6b3485a49e4fd,Rust,Rust,3.1627537e-06,0.999995,1.8020827e-06
+train/Rust_disease/IMG_20210917_095230_BURST3_jpg.rf.d856f6b78e3c9c8c2b1fd2fabb655497,Rust,Rust,3.250429e-06,0.99999523,1.5175061e-06
+train/Rust_disease/IMG_20210917_095230_BURST4_jpg.rf.24bf8abb2b9b35b240ca21abc2623e7c,Rust,Rust,2.9537755e-06,0.99999547,1.5175066e-06
+train/Rust_disease/IMG_20210917_095230_BURST4_jpg.rf.726b6a39afcdfe53a44e37079fad246a,Rust,Rust,2.8130123e-06,0.99999535,1.7950578e-06
+train/Rust_disease/IMG_20210917_095230_BURST4_jpg.rf.e371db510ec62d82453c76de8ff5e79b,Rust,Rust,2.8797208e-06,0.99999523,1.9258157e-06
+train/Rust_disease/IMG_20210917_095230_BURST5_jpg.rf.38d91bf2e8e21a78ea65d908fdf33cd3,Rust,Rust,2.9769421e-06,0.99999547,1.5175066e-06
+train/Rust_disease/IMG_20210917_095230_BURST5_jpg.rf.435be3d25e67786f74a4beaaa5573bbe,Rust,Rust,3.0654471e-06,0.99999535,1.6280466e-06
+train/Rust_disease/IMG_20210917_095230_BURST5_jpg.rf.79570483acd74191767a4521359e79b7,Rust,Rust,2.9595499e-06,0.99999535,1.6536846e-06
+train/Rust_disease/IMG_20210917_095240_BURST3_jpg.rf.2c983c7b83c781302b23964eb6d9b198,Rust,Rust,3.3865188e-06,0.999995,1.6472369e-06
+train/Rust_disease/IMG_20210917_095240_BURST3_jpg.rf.80ed89ec932dac46aeadd8107e61c7a7,Rust,Rust,3.2887438e-06,0.9999951,1.5414032e-06
+train/Rust_disease/IMG_20210917_095240_BURST3_jpg.rf.9cee2011bbfd84c0d295b151c7de699f,Rust,Rust,3.5768753e-06,0.99999464,1.8304607e-06
+train/Rust_disease/IMG_20210917_095351_jpg.rf.165791581a392a1a1943e3b530f34fcf,Rust,Rust,3.399773e-06,0.999995,1.6028055e-06
+train/Rust_disease/IMG_20210917_095351_jpg.rf.87a58c579c07f06d07059e7d6ae00c7c,Rust,Rust,3.2125604e-06,0.99999523,1.6090793e-06
+train/Rust_disease/IMG_20210917_095351_jpg.rf.e3d2c92788620f432fad53acbf097c05,Rust,Rust,3.2759224e-06,0.9999951,1.5841325e-06
+train/Rust_disease/IMG_20210917_095353_BURST1_jpg.rf.41a723f67632639d066f75aa57f0af1a,Rust,Rust,7.5132893e-06,0.99999094,1.5413967e-06
+train/Rust_disease/IMG_20210917_095353_BURST1_jpg.rf.6c1c4ca84ecf9f0b0a476bb5fce41787,Rust,Rust,7.425757e-06,0.99999094,1.57795e-06
+train/Rust_disease/IMG_20210917_095353_BURST1_jpg.rf.9da6c5555f3ba1b582d02d77bcc662fa,Rust,Rust,6.989494e-06,0.9999914,1.559567e-06
+train/Rust_disease/IMG_20210917_095353_BURST2_jpg.rf.ce3644a190df95b8869fea98082ed426,Rust,Rust,7.5426947e-06,0.9999908,1.686293e-06
+train/Rust_disease/IMG_20210917_095353_BURST2_jpg.rf.d600e1e366d45f92ef455cd9789d636b,Rust,Rust,6.527665e-06,0.9999919,1.5903275e-06
+train/Rust_disease/IMG_20210917_095353_BURST2_jpg.rf.d7f61440b0e5ce30df3d61e7c4e95883,Rust,Rust,6.514928e-06,0.9999919,1.5841274e-06
+train/Rust_disease/IMG_20210917_095353_BURST3_jpg.rf.04c8f5fb029fecfdcdbe76519b60b933,Rust,Rust,8.155593e-06,0.99999034,1.4708102e-06
+train/Rust_disease/IMG_20210917_095353_BURST3_jpg.rf.835dfb15acda4b7099833d506713e905,Rust,Rust,7.01685e-06,0.9999913,1.6862938e-06
+train/Rust_disease/IMG_20210917_095353_BURST3_jpg.rf.d9c2a8427f270529ee37ea384fd484c2,Rust,Rust,6.5404265e-06,0.9999919,1.5595677e-06
+train/Rust_disease/IMG_20210917_095353_BURST4_jpg.rf.322f5584951abf30c83fc753d1fc67f9,Rust,Rust,7.08571e-06,0.9999914,1.5474303e-06
+train/Rust_disease/IMG_20210917_095353_BURST4_jpg.rf.7e863edac72cf3e8cd0f94d708c44d0d,Rust,Rust,7.5426956e-06,0.99999094,1.4593652e-06
+train/Rust_disease/IMG_20210917_095353_BURST4_jpg.rf.cd50ef14635fb5c0bdc0da6b297299f6,Rust,Rust,6.721731e-06,0.9999914,1.8233186e-06
+train/Rust_disease/IMG_20210917_095450_jpg.rf.0f6893dc03d6ba9a592911fde7481ba5,Rust,Rust,4.373926e-06,0.99999416,1.4480129e-06
+train/Rust_disease/IMG_20210917_095450_jpg.rf.e0fca1a1a4c7d06f4ae494f3ab61f8d9,Rust,Rust,4.222827e-06,0.9999943,1.4593701e-06
+train/Rust_disease/IMG_20210917_095450_jpg.rf.ec9990f3c92a37539c622304ac7f3498,Rust,Rust,4.165486e-06,0.9999943,1.5965556e-06
+train/Rust_disease/IMG_20210917_095504_jpg.rf.4a124048465939373573d5ceccf4a401,Rust,Rust,3.7339194e-06,0.99999475,1.5175054e-06
+train/Rust_disease/IMG_20210917_095504_jpg.rf.55c91c4f4b2601e439cd65530fc3f99d,Rust,Rust,3.3340152e-06,0.9999949,1.7603373e-06
+train/Rust_disease/IMG_20210917_095504_jpg.rf.bc2e5904b428edf14398dd1d88f363cd,Rust,Rust,3.193792e-06,0.99999523,1.5779568e-06
+train/Rust_disease/IMG_20210917_095547_jpg.rf.0c80b3af0394e506ed72268f53796b66,Rust,Rust,4.2809575e-06,0.9999943,1.4144699e-06
+train/Rust_disease/IMG_20210917_095547_jpg.rf.50f8ebece6f3d8fc36218470e9c99bc8,Rust,Rust,4.3824775e-06,0.99999416,1.4593699e-06
+train/Rust_disease/IMG_20210917_095547_jpg.rf.d3cdd959bd0f3d4e79192d43881beaa6,Rust,Rust,4.583834e-06,0.99999404,1.3235908e-06
+train/Rust_disease/IMG_20210917_095610_jpg.rf.4a5f6d73947e3abb4cce03095785a9ad,Rust,Rust,6.120201e-06,0.9999906,3.3535932e-06
+train/Rust_disease/IMG_20210917_095610_jpg.rf.62a7af37a8a8c046f066d8eb6000384c,Rust,Rust,5.726986e-06,0.9999913,2.9250582e-06
+train/Rust_disease/IMG_20210917_095610_jpg.rf.f6c9180625f158c16c42c4d99899894b,Rust,Rust,5.143679e-06,0.9999924,2.5413374e-06
+train/Rust_disease/IMG_20210917_095611_BURST1_jpg.rf.05529c95f30b328099e1ec4598d0d02e,Rust,Rust,7.00316e-06,0.99999166,1.3549758e-06
+train/Rust_disease/IMG_20210917_095611_BURST1_jpg.rf.bebad7433d6a9c4eccf856a3900cb1b0,Rust,Rust,7.071885e-06,0.99999154,1.344431e-06
+train/Rust_disease/IMG_20210917_095611_BURST1_jpg.rf.c24c73cb76c0c760f41300779a74953f,Rust,Rust,8.992216e-06,0.9999894,1.5717956e-06
+train/Rust_disease/IMG_20210917_095611_BURST2_jpg.rf.4ac8b015a8d75859d920fc11c718aee5,Rust,Rust,1.0616117e-05,0.9999877,1.6797136e-06
+train/Rust_disease/IMG_20210917_095611_BURST2_jpg.rf.603a1b584ff5e0221959c14f154ba3d7,Rust,Rust,6.514929e-06,0.999992,1.4200027e-06
+train/Rust_disease/IMG_20210917_095611_BURST2_jpg.rf.95bac2880ebf50dec281cd97349c42d2,Rust,Rust,1.13671995e-05,0.999987,1.621686e-06
+train/Rust_disease/IMG_20210917_095611_BURST3_jpg.rf.1c967c45cf505d44f71e7c769a57fb63,Rust,Rust,8.664643e-06,0.9999902,1.0552545e-06
+train/Rust_disease/IMG_20210917_095611_BURST3_jpg.rf.ba4f70a4bfbffde5118b7c9e8dba7aef,Rust,Rust,7.4112677e-06,0.99999094,1.5965503e-06
+train/Rust_disease/IMG_20210917_095611_BURST3_jpg.rf.f150611b2d1fe552a025816e961529c1,Rust,Rust,6.787697e-06,0.9999918,1.4311396e-06
+train/Rust_disease/IMG_20210917_095611_BURST4_jpg.rf.a2a55b0d2d10b13c41f261ce78727222,Rust,Rust,8.0448535e-06,0.9999907,1.303066e-06
+train/Rust_disease/IMG_20210917_095611_BURST4_jpg.rf.d65bd6d8beafe615e6bb8505dd908daf,Rust,Rust,6.3392017e-06,0.99999225,1.4593671e-06
+train/Rust_disease/IMG_20210917_095611_BURST4_jpg.rf.e030e8b59a5ba6fe1a84c3a735c88356,Rust,Rust,1.0931734e-05,0.9999875,1.5474243e-06
+train/Rust_disease/IMG_20210917_095616_BURST5_jpg.rf.35b450a256a93461840f17732b3f58ee,Rust,Rust,3.7485318e-06,0.9999943,1.963797e-06
+train/Rust_disease/IMG_20210917_095616_BURST5_jpg.rf.5543393dcd28a4671d8ba3b70e4732f0,Rust,Rust,4.092903e-06,0.9999939,2.0025286e-06
+train/Rust_disease/IMG_20210917_095616_BURST5_jpg.rf.8f5ee8d0975aed5c69e4dc39b4149760,Rust,Rust,3.920762e-06,0.99999416,1.873868e-06
+train/Rust_disease/IMG_20210917_095651_BURST1_jpg.rf.31094d7851a1932499d0d1858dc62587,Rust,Rust,5.194159e-06,0.99999285,1.9033747e-06
+train/Rust_disease/IMG_20210917_095651_BURST1_jpg.rf.84ec3e6bd724471422b4a32f36919064,Rust,Rust,4.442803e-06,0.9999937,1.8592846e-06
+train/Rust_disease/IMG_20210917_095651_BURST1_jpg.rf.b31dbd2b637b4c60e6bcd0dd6491b921,Rust,Rust,7.11344e-06,0.99999106,1.852031e-06
+train/Rust_disease/IMG_20210917_095651_BURST2_jpg.rf.0eb1ed87382178d05cdabbc27ffd5c66,Rust,Rust,6.9622433e-06,0.9999912,1.8811965e-06
+train/Rust_disease/IMG_20210917_095651_BURST2_jpg.rf.c77b148bcdce1ba209156a96b6484849,Rust,Rust,8.04485e-06,0.9999902,1.7880503e-06
+train/Rust_disease/IMG_20210917_095651_BURST2_jpg.rf.d69c94d2c35f752a8b08ff011ae37836,Rust,Rust,5.726991e-06,0.99999213,2.1568044e-06
+train/Rust_disease/IMG_20210917_095651_BURST3_jpg.rf.143b8d592004382ad866f80546aedd54,Rust,Rust,4.3653895e-06,0.9999938,1.8091337e-06
+train/Rust_disease/IMG_20210917_095651_BURST3_jpg.rf.7ff9eb5b7ce8be1b78e450533a303e14,Rust,Rust,6.0963475e-06,0.9999918,2.0904456e-06
+train/Rust_disease/IMG_20210917_095651_BURST3_jpg.rf.cd42ef701584dbb400b3576aab6b3e3e,Rust,Rust,7.071881e-06,0.99999094,1.986939e-06
+train/Rust_disease/IMG_20210917_095736_BURST6_jpg.rf.962070c118a05545859a07ee694e794d,Rust,Rust,3.9980923e-06,0.9999943,1.6666529e-06
+train/Rust_disease/IMG_20210917_095736_BURST6_jpg.rf.f1e9d449e350a99e28795b7bbbde70d0,Rust,Rust,4.092904e-06,0.99999416,1.6928986e-06
+train/Rust_disease/IMG_20210917_095736_BURST6_jpg.rf.f6e7a73cd9b81b2455f34e0fd4ce31c9,Rust,Rust,3.7632044e-06,0.99999464,1.553492e-06
+train/Rust_disease/IMG_20210917_095813_BURST5_jpg.rf.2c5d15d086e96d256abf1813bbe85562,Rust,Rust,9.68499e-06,0.99998856,1.8020711e-06
+train/Rust_disease/IMG_20210917_095813_BURST5_jpg.rf.31bbf26c4a7e64fbe2574ad982d67a39,Rust,Rust,6.0253283e-06,0.9999926,1.3391909e-06
+train/Rust_disease/IMG_20210917_095813_BURST5_jpg.rf.c8451017dd112ce60df95e064cc1fcbf,Rust,Rust,6.6824637e-06,0.9999918,1.5534876e-06
+train/Rust_disease/IMG_20210917_095821_BURST6_jpg.rf.52f0f1fa0d2a766a438c25737d150d4a,Rust,Rust,4.3398877e-06,0.99999416,1.4823516e-06
+train/Rust_disease/IMG_20210917_095821_BURST6_jpg.rf.ae3e883e32b11760880c8a746f38fc65,Rust,Rust,4.037328e-06,0.9999944,1.6028046e-06
+train/Rust_disease/IMG_20210917_095821_BURST6_jpg.rf.eddc2449e5f3773a69d2ebef9257bc91,Rust,Rust,4.2228257e-06,0.9999939,1.8091339e-06
+train/Rust_disease/IMG_20210917_095859_BURST7_jpg.rf.4e19cbca0e9fba0c671ac1c5bbe309a7,Rust,Rust,3.494018e-06,0.999995,1.5534926e-06
+train/Rust_disease/IMG_20210917_095859_BURST7_jpg.rf.91ca4091b24a3765a2f82769df236949,Rust,Rust,3.4533118e-06,0.999995,1.5841323e-06
+train/Rust_disease/IMG_20210917_095859_BURST7_jpg.rf.f8cdaea60eb96c77c3140c9c074394ba,Rust,Rust,3.4940176e-06,0.9999949,1.5779563e-06
+train/Rust_disease/IMG_20210917_100046_jpg.rf.68226930a8d5ebe838dffc410d0d8197,Rust,Rust,4.9854293e-06,0.9999933,1.6601538e-06
+train/Rust_disease/IMG_20210917_100046_jpg.rf.82b411d3167b933f1651b9f1af4137fe,Rust,Rust,4.8414927e-06,0.9999937,1.465081e-06
+train/Rust_disease/IMG_20210917_100046_jpg.rf.a7cdf7e4973da5c4821ba3fa374c6402,Rust,Rust,4.794442e-06,0.99999356,1.6216966e-06
+valid/Healthy/20210825_095630_jpg.rf.b7c1f56803a421296fe49aa28b226fe8,Healthy,Healthy,4.442783e-06,6.4264455e-06,0.99998915
+valid/_Rust_disease/20201022_095615_jpg.rf.87c2697ea601fff9a8669421ba539988,Rust,Rust,6.216585e-06,0.9999914,2.322968e-06
+valid/_Rust_disease/20210917_102240_jpg.rf.c27e5ac465c4720e41b9f8570f189b71,Rust,Rust,3.597895e-06,0.99999464,1.7398283e-06
+valid/_Rust_disease/20210917_102241_jpg.rf.aca835af7d888bcacd7a1c4b637356f1,Rust,Rust,3.5559772e-06,0.9999944,1.9947227e-06
